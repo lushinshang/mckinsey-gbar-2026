@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 610" role="img" aria-label="三速組織與主動資本配置溢價（2025 → 2028）">
+  <title>三速組織與主動資本配置溢價（2025 → 2028）</title>
+  <desc>呈現銀行如何拆成三種創新速度，並靠主動資本配置把 ROE 從 13.0% 推升至 16.7%。</desc>
+  <style>
+    text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
+    .muted { fill: #5c5a54; }
+    .accent { fill: #984b33; }
+    .teal { fill: #2d5a4f; }
+    .navy { fill: #2c4a63; }
+    .white { fill: #ffffff; }
+    
+  @keyframes fadeSlide {
+    from { opacity: 0.35; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseFlow {
+    0% { stroke-dashoffset: 24; }
+    100% { stroke-dashoffset: 0; }
+  }
+  .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
+  .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
+  .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
+  .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
+  .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
+    .flow-line { animation: none; }
+  }
+
+  </style>
+  <rect x="0" y="0" width="1100" height="610" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
+  
+    <text x="40" y="54" font-size="25" font-weight="700">三速組織與主動資本配置溢價（2025 → 2028）</text>
+    <text x="40" y="84" font-size="16" class="muted">銀行不能用同一套治理速度做所有事，資本也不能只等監管與利率順風</text>
+    <g class="anim-1">
+      <rect x="40" y="115" width="320" height="220" rx="12" fill="#ffffff" stroke="#2d5a4f" stroke-width="2"/>
+      <text x="64" y="152" font-size="19" font-weight="700" class="teal">1. Fast（日常業務）</text>
+      <text x="64" y="192" font-size="32" font-weight="700" class="teal">預期成功率 &gt;90%</text>
+      <text x="64" y="232" font-size="16">核心現代化、AI 客服與營運副駕</text>
+      <text x="64" y="264" font-size="16" class="muted">直接嵌入核心流程、低風險高確定性</text>
+    </g>
+    <g class="anim-2">
+      <rect x="390" y="115" width="320" height="220" rx="12" fill="#ffffff" stroke="#cc785c" stroke-width="2"/>
+      <text x="414" y="152" font-size="19" font-weight="700" class="accent">2. Faster（孵化加速）</text>
+      <text x="414" y="192" font-size="32" font-weight="700" class="accent">預期成功率 ~50%</text>
+      <text x="414" y="232" font-size="16">嵌入式金融、AI 理財與 Agentic 商務</text>
+      <text x="414" y="264" font-size="16" class="muted">獨立戰情室運作，採快速試錯與外部結盟</text>
+    </g>
+    <g class="anim-3">
+      <rect x="740" y="115" width="320" height="220" rx="12" fill="#ffffff" stroke="#5b4275" stroke-width="2"/>
+      <text x="764" y="152" font-size="19" font-weight="700" fill="#5b4275">3. Fastest（種子研發）</text>
+      <text x="764" y="192" font-size="32" font-weight="700" fill="#5b4275">預期成功率 ~20%</text>
+      <text x="764" y="232" font-size="16">自主金融、主權 LLM、智慧合約與量子</text>
+      <text x="764" y="264" font-size="16" class="muted">沙盒外小額多案押注，少數突破即改寫賽局</text>
+    </g>
+    <g class="anim-4">
+      <rect x="40" y="365" width="1020" height="190" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>
+      <text x="64" y="404" font-size="19" font-weight="700">資本配置溢價：全球銀行業 2025 → 2028 年 ROE 推估路徑（Ch.3）</text>
+      <rect x="64" y="432" width="230" height="92" rx="10" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
+      <text x="84" y="466" font-size="16" class="muted">2025 基準</text>
+      <text x="84" y="504" font-size="30" font-weight="700">13.0%</text>
+      <path d="M 304 478 L 354 478" stroke="#984b33" stroke-width="3" class="flow-line"/>
+      <rect x="364" y="432" width="290" height="92" rx="10" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
+      <text x="384" y="466" font-size="16" class="muted">2028 被動順風（+2.3 pp）</text>
+      <text x="384" y="504" font-size="30" font-weight="700" class="navy">15.3%</text>
+      <path d="M 664 478 L 714 478" stroke="#cc785c" stroke-width="3" class="flow-line"/>
+      <rect x="724" y="432" width="312" height="92" rx="10" fill="#fff8f4" stroke="#cc785c" stroke-width="2.5"/>
+      <text x="744" y="466" font-size="16" class="accent">主動資本配置溢價（再 +1.4 pp）</text>
+      <text x="744" y="504" font-size="30" font-weight="700" class="accent">16.7%（目標區間 15–18%）</text>
+    </g>
+    <text x="40" y="588" font-size="16" class="muted">資料來源：McKinsey 2026（11 月版 p.12, 33–34）</text>
+    
+</svg>

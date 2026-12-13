@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1180" role="img" aria-label="2026 全球銀行業區域業務模式圖（含台灣）">
+  <title>2026 全球銀行業區域業務模式圖（含台灣）</title>
+  <desc>依麥肯錫 11 月報告 Exhibit 1 轉譯：金融去中介程度與核心銀行成本效率之六大區域分布，標註台灣位置。</desc>
+  <style>
+    text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
+    .muted { fill: #5c5a54; }
+    .accent { fill: #984b33; }
+    .teal { fill: #2d5a4f; }
+    .navy { fill: #2c4a63; }
+    .white { fill: #ffffff; }
+    
+  @keyframes fadeSlide {
+    from { opacity: 0.35; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseFlow {
+    0% { stroke-dashoffset: 24; }
+    100% { stroke-dashoffset: 0; }
+  }
+  .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
+  .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
+  .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
+  .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
+  .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
+    .flow-line { animation: none; }
+  }
+
+  </style>
+  <rect x="0" y="0" width="720" height="1180" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
+  
+    <text x="36" y="56" font-size="30" font-weight="700">2026 全球銀行業區域業務模式圖（含台灣）</text>
+    <text x="36" y="96" font-size="25" class="muted">縱軸：去中介程度（%）｜橫軸：核心成本率（%）</text>
+    
+        <g class="anim-1">
+          <rect x="36" y="140" width="648" height="148" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2.5"/>
+          <circle cx="64" cy="176" r="10" fill="#7a7770"/>
+          <text x="86" y="184" font-size="27" font-weight="700">北美群組</text>
+          <text x="58" y="224" font-size="25" font-weight="600" class="accent">美國（去中介高、成本中等）、加拿大</text>
+          <text x="58" y="262" font-size="25" class="muted">去中介率居全球之冠，仰賴資本市場與財富管理</text>
+        </g>
+        <g class="anim-2">
+          <rect x="36" y="304" width="648" height="148" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2.5"/>
+          <circle cx="64" cy="340" r="10" fill="#1f8ac0"/>
+          <text x="86" y="348" font-size="27" font-weight="700">西歐與澳紐群組</text>
+          <text x="58" y="388" font-size="25" font-weight="600" class="accent">瑞典、芬蘭、澳洲、英國等</text>
+          <text x="58" y="426" font-size="25" class="muted">表外比重接近北美，北歐成本效率表現領先</text>
+        </g>
+        <g class="anim-3">
+          <rect x="36" y="468" width="648" height="148" rx="12" fill="#fff8f4" stroke="#cc785c" stroke-width="2.5"/>
+          <circle cx="64" cy="504" r="10" fill="#984b33"/>
+          <text x="86" y="512" font-size="27" font-weight="700">東亞及太平洋群組（含台灣）</text>
+          <text x="58" y="552" font-size="25" font-weight="600" class="accent">台灣 (約43% / 0.8%)、日本、南韓、新加坡、香港、中國</text>
+          <text x="58" y="590" font-size="25" class="muted">台灣在同區去中介程度最高且成本率僅約 0.8%</text>
+        </g>
+        <g class="anim-4">
+          <rect x="36" y="632" width="648" height="148" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2.5"/>
+          <circle cx="64" cy="668" r="10" fill="#2c5ea8"/>
+          <text x="86" y="676" font-size="27" font-weight="700">拉丁美洲群組</text>
+          <text x="58" y="716" font-size="25" font-weight="600" class="accent">巴西、墨西哥、智利、秘魯</text>
+          <text x="58" y="754" font-size="25" class="muted">消費金融與數位銀行推升動能，但營運成本率較高</text>
+        </g>
+        <g class="anim-1">
+          <rect x="36" y="796" width="648" height="148" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2.5"/>
+          <circle cx="64" cy="832" r="10" fill="#2d8a7e"/>
+          <text x="86" y="840" font-size="27" font-weight="700">歐亞非新興市場群組</text>
+          <text x="58" y="880" font-size="25" font-weight="600" class="accent">印度、印尼、波蘭、土耳其等</text>
+          <text x="58" y="918" font-size="25" class="muted">多數仍以資產負債表存放款為主，具跳躍數位化空間</text>
+        </g>
+        <g class="anim-2">
+          <rect x="36" y="960" width="648" height="148" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2.5"/>
+          <circle cx="64" cy="996" r="10" fill="#222220"/>
+          <text x="86" y="1004" font-size="27" font-weight="700">海灣合作委員會群組</text>
+          <text x="58" y="1044" font-size="25" font-weight="600" class="accent">卡達、阿聯、沙烏地阿拉伯</text>
+          <text x="58" y="1082" font-size="25" class="muted">高度依賴企業放款與表內業務，但維持極低成本率</text>
+        </g>
+    <text x="36" y="1148" font-size="25" class="muted">資料來源：McKinsey 2026（11 月版 Exhibit 1，p.6）</text>
+    
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" role="img" aria-label="八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？">
+  <title>八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</title>
+  <desc>呈現跨產業任務加速與端到端流程卡關的落差，以及銀行機構智慧三層護城河。</desc>
+  <style>
+    text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
+    .muted { fill: #5c5a54; }
+    .accent { fill: #984b33; }
+    .teal { fill: #2d5a4f; }
+    .navy { fill: #2c4a63; }
+    .white { fill: #ffffff; }
+    
+  @keyframes fadeSlide {
+    from { opacity: 0.35; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseFlow {
+    0% { stroke-dashoffset: 24; }
+    100% { stroke-dashoffset: 0; }
+  }
+  .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
+  .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
+  .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
+  .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
+  .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
+    .flow-line { animation: none; }
+  }
+
+  </style>
+  <rect x="0" y="0" width="1100" height="600" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
+  
+    <text x="40" y="54" font-size="25" font-weight="700">八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</text>
+    <text x="40" y="84" font-size="16" class="muted">信用報告幾分鐘寫完，還是要等禮拜四審查委員會開會——零碎省時無法轉成 P&amp;L</text>
+    <g class="anim-1">
+      <rect x="40" y="115" width="320" height="210" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>
+      <text x="64" y="154" font-size="18" font-weight="700">個人生產力（跨產業）</text>
+      <text x="64" y="218" font-size="52" font-weight="700" class="teal">80%</text>
+      <text x="64" y="260" font-size="16">每人每天省 1–2 小時零碎時間</text>
+      <text x="64" y="292" font-size="16" class="muted">但僅 1/4 企業重設計過流程</text>
+    </g>
+    <g class="anim-2">
+      <rect x="390" y="115" width="320" height="210" rx="12" fill="#fff8f4" stroke="#cc785c" stroke-width="2.5"/>
+      <text x="414" y="154" font-size="18" font-weight="700" class="accent">認為顯著貢獻 EBIT（跨產業）</text>
+      <text x="414" y="218" font-size="52" font-weight="700" class="accent">6%</text>
+      <text x="414" y="260" font-size="16">工具各自孤立、缺乏端到端改寫</text>
+      <text x="414" y="292" font-size="16" class="muted">52 個銀行案例估算 10 月回本／2.9x</text>
+    </g>
+    <g class="anim-3">
+      <rect x="740" y="115" width="320" height="210" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2"/>
+      <text x="764" y="154" font-size="18" font-weight="700">組織改造實證差異</text>
+      <text x="764" y="218" font-size="44" font-weight="700" class="navy">40% vs 27%</text>
+      <text x="764" y="260" font-size="16">重設角色者成為頂尖加速器比率</text>
+      <text x="764" y="292" font-size="16" class="muted">從兩週 Sprint 改為 1–2 天＋夜間代理</text>
+    </g>
+    <g class="anim-4">
+      <rect x="40" y="355" width="1020" height="190" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>
+      <text x="64" y="394" font-size="19" font-weight="700">解方：建立銀行自己的「機構智慧（Institutional Intelligence）」三層護城河</text>
+      <rect x="64" y="418" width="300" height="104" rx="8" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
+      <text x="82" y="450" font-size="18" font-weight="700" class="navy">1. 資料（Data）</text>
+      <text x="82" y="482" font-size="16">Customer 360／Credit 360</text>
+      <text x="82" y="506" font-size="16" class="muted">48% 高管認資料就緒度是最大障礙</text>
+      <rect x="394" y="418" width="300" height="104" rx="8" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
+      <text x="412" y="450" font-size="18" font-weight="700" class="teal">2. 脈絡（Context）</text>
+      <text x="412" y="482" font-size="16">帳戶、義務、法規狀態與權限</text>
+      <text x="412" y="506" font-size="16" class="muted">進入模型前先強制驗證同一版本</text>
+      <rect x="724" y="418" width="312" height="104" rx="8" fill="#fff8f4" stroke="#cc785c" stroke-width="2"/>
+      <text x="742" y="450" font-size="18" font-weight="700" class="accent">3. 判斷力編碼（Judgment）</text>
+      <text x="742" y="482" font-size="16">把資深授信官隱性經驗結構化</text>
+      <text x="742" y="506" font-size="16" class="muted">如 DBS 推給 1,500 名企金行員</text>
+    </g>
+    <text x="40" y="578" font-size="16" class="muted">資料來源：McKinsey 2026（11 月版 p.16, 23–26, 29）</text>
+    
+</svg>

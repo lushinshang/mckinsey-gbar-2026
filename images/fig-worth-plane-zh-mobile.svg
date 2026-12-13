@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1105" role="img" aria-label="機器速度風險與「WORTH」單一控制平面">
+  <title>機器速度風險與「WORTH」單一控制平面</title>
+  <desc>說明為何傳統人工抽樣失效，以及 WORTH 五大控制與台灣金管會代理 AI 諮詢三軸控管的對應。</desc>
+  <style>
+    text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
+    .muted { fill: #5c5a54; }
+    .accent { fill: #984b33; }
+    .teal { fill: #2d5a4f; }
+    .navy { fill: #2c4a63; }
+    .white { fill: #ffffff; }
+    
+  @keyframes fadeSlide {
+    from { opacity: 0.35; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseFlow {
+    0% { stroke-dashoffset: 24; }
+    100% { stroke-dashoffset: 0; }
+  }
+  .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
+  .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
+  .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
+  .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
+  .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
+    .flow-line { animation: none; }
+  }
+
+  </style>
+  <rect x="0" y="0" width="720" height="1105" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
+  
+    <text x="36" y="56" font-size="30" font-weight="700">機器速度風險與「WORTH」單一控制平面</text>
+    <text x="36" y="96" font-size="25" class="muted">用政策與控制平面管住機器速度代理</text>
+    
+        <g class="anim-1">
+          <rect x="36" y="130" width="648" height="118" rx="10" fill="#ffffff" stroke="#984b33" stroke-width="2"/>
+          <text x="58" y="172" font-size="26" font-weight="700" fill="#984b33">W — 權限牆（Walls）</text>
+          <text x="58" y="214" font-size="25" class="muted">定義代理能讀寫的資料與工具；高風險動作（如動撥資金）強制人工簽核</text>
+        </g>
+        <g class="anim-2">
+          <rect x="36" y="262" width="648" height="118" rx="10" fill="#ffffff" stroke="#2c4a63" stroke-width="2"/>
+          <text x="58" y="304" font-size="26" font-weight="700" fill="#2c4a63">O — 可觀測與回放（Observability）</text>
+          <text x="58" y="346" font-size="25" class="muted">每次執行全程紀錄可重播，中央可即時限流、暫停或復原</text>
+        </g>
+        <g class="anim-3">
+          <rect x="36" y="394" width="648" height="118" rx="10" fill="#ffffff" stroke="#2d5a4f" stroke-width="2"/>
+          <text x="58" y="436" font-size="26" font-weight="700" fill="#2d5a4f">R — 負責任與韌性 AI（Responsible）</text>
+          <text x="58" y="478" font-size="25" class="muted">輸入輸出皆跑安全、偏誤與合規檢查，失敗時切回安全備援</text>
+        </g>
+        <g class="anim-4">
+          <rect x="36" y="526" width="648" height="118" rx="10" fill="#ffffff" stroke="#8a5a19" stroke-width="2"/>
+          <text x="58" y="568" font-size="26" font-weight="700" fill="#8a5a19">T — Token 經濟治理（Tokenomics）</text>
+          <text x="58" y="610" font-size="25" class="muted">依工作流計價並動態路由；防 AI 維運飆破人力成本 20%</text>
+        </g>
+        <g class="anim-1">
+          <rect x="36" y="658" width="648" height="118" rx="10" fill="#ffffff" stroke="#5b4275" stroke-width="2"/>
+          <text x="58" y="700" font-size="26" font-weight="700" fill="#5b4275">H — 幻覺控制（Hallucination）</text>
+          <text x="58" y="742" font-size="25" class="muted">對照核准來源檢核輸出，沒有明確引用依據一律攔截不放行</text>
+        </g>
+    <g class="anim-4">
+      <rect x="36" y="800" width="648" height="236" rx="12" fill="#f5f0e8" stroke="#cc785c" stroke-width="2"/>
+      <text x="58" y="844" font-size="27" font-weight="700" class="accent">外部風險與台灣法遵對照</text>
+      <text x="58" y="888" font-size="25">• FBI 2025 AI 犯罪損失達 9 億美元</text>
+      <text x="58" y="928" font-size="25">• 消費者多設自動授權上限 500 美元</text>
+      <text x="58" y="968" font-size="25" class="teal">• 金管會 2026/10 視代理為「非人類身分」</text>
+      <text x="58" y="1008" font-size="25" class="muted">  三軸風險「就高不就低」＋零信任控管</text>
+    </g>
+    <text x="36" y="1074" font-size="25" class="muted">資料來源：McKinsey 2026（p.26–28）；金管會 2026-10-13</text>
+    
+</svg>

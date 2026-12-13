@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 610" role="img" aria-label="寬限期消失：為什麼銀行這次不能慢慢跟進？">
+  <title>寬限期消失：為什麼銀行這次不能慢慢跟進？</title>
+  <desc>比較數位銀行 15 年滲透期與生成式 AI 兩年普及、74% AI 用戶流向外部模型的速度落差。</desc>
+  <style>
+    text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
+    .muted { fill: #5c5a54; }
+    .accent { fill: #984b33; }
+    .teal { fill: #2d5a4f; }
+    .navy { fill: #2c4a63; }
+    .white { fill: #ffffff; }
+    
+  @keyframes fadeSlide {
+    from { opacity: 0.35; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseFlow {
+    0% { stroke-dashoffset: 24; }
+    100% { stroke-dashoffset: 0; }
+  }
+  .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
+  .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
+  .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
+  .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
+  .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
+    .flow-line { animation: none; }
+  }
+
+  </style>
+  <rect x="0" y="0" width="1100" height="610" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
+  
+    <text x="40" y="54" font-size="25" font-weight="700">寬限期消失：為什麼銀行這次不能慢慢跟進？</text>
+    <text x="40" y="84" font-size="16" class="muted">過去靠銀髮客群緩慢數位化換來的 15 年緩衝，在 GenAI 與外部代理面前徹底消失</text>
+    <g class="anim-1">
+      <rect x="40" y="115" width="480" height="230" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>
+      <text x="64" y="152" font-size="19" font-weight="700" class="muted">過去：數位銀行「寬限期」</text>
+      <text x="64" y="206" font-size="40" font-weight="700" class="navy">15 年</text>
+      <text x="64" y="246" font-size="17">才讓 45% 美國勞動人口採用數位銀行</text>
+      <text x="64" y="282" font-size="16" class="muted">55 歲以上高價值客群採用慢，銀行可慢慢跟隨</text>
+    </g>
+    <g class="anim-2">
+      <rect x="560" y="115" width="500" height="230" rx="12" fill="#fff8f4" stroke="#cc785c" stroke-width="2.5"/>
+      <text x="584" y="152" font-size="19" font-weight="700" class="accent">現在：GenAI 無寬限期</text>
+      <text x="584" y="206" font-size="40" font-weight="700" class="accent">2 年（45% → 55%）</text>
+      <text x="584" y="246" font-size="17">2024 達 45%、2025 達 55%，跨世代同步上車</text>
+      <text x="584" y="282" font-size="16" class="muted">銀髮與年輕客群落差縮小，拖延等於直接流失</text>
+    </g>
+    <g class="anim-3">
+      <rect x="40" y="375" width="1020" height="175" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2"/>
+      <text x="64" y="414" font-size="19" font-weight="700">結果：決策入口已經離開銀行（46,000 人跨國調查）</text>
+      <rect x="64" y="438" width="680" height="36" rx="8" fill="#cc785c"/>
+      <text x="80" y="463" font-size="17" font-weight="700" class="white">74% 金融 AI 用戶找 ChatGPT／Claude／Gemini</text>
+      <rect x="64" y="486" width="340" height="36" rx="8" fill="#4a6b82"/>
+      <text x="80" y="511" font-size="17" font-weight="700" class="white">37% 使用銀行自家聊天機器人</text>
+      <text x="770" y="468" font-size="17" font-weight="600" class="accent">5–10% 存款搬移 → 獲利恐少 20%</text>
+      <text x="770" y="506" font-size="16" class="muted">約半數表示銀行 AI 不足就改用第三方 App</text>
+    </g>
+    <text x="40" y="584" font-size="16" class="muted">資料來源：McKinsey 2026（5 月版 Exhibit 12–13；11 月版 p.17–22 消費者調查）</text>
+    
+</svg>

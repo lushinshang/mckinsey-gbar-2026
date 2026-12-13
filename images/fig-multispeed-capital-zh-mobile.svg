@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 975" role="img" aria-label="三速組織與主動資本配置溢價（2025 → 2028）">
+  <title>三速組織與主動資本配置溢價（2025 → 2028）</title>
+  <desc>呈現銀行如何拆成三種創新速度，並靠主動資本配置把 ROE 從 13.0% 推升至 16.7%。</desc>
+  <style>
+    text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
+    .muted { fill: #5c5a54; }
+    .accent { fill: #984b33; }
+    .teal { fill: #2d5a4f; }
+    .navy { fill: #2c4a63; }
+    .white { fill: #ffffff; }
+    
+  @keyframes fadeSlide {
+    from { opacity: 0.35; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseFlow {
+    0% { stroke-dashoffset: 24; }
+    100% { stroke-dashoffset: 0; }
+  }
+  .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
+  .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
+  .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
+  .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
+  .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
+    .flow-line { animation: none; }
+  }
+
+  </style>
+  <rect x="0" y="0" width="720" height="975" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
+  
+    <text x="36" y="56" font-size="30" font-weight="700">三速組織與主動資本配置溢價（2025 → 2028）</text>
+    <text x="36" y="96" font-size="25" class="muted">三速治理邊界與主動資本配置路徑</text>
+    <g class="anim-1">
+      <rect x="36" y="130" width="648" height="150" rx="12" fill="#ffffff" stroke="#2d5a4f" stroke-width="2"/>
+      <text x="58" y="174" font-size="27" font-weight="700" class="teal">1. Fast（日常業務）｜成功率 &gt;90%</text>
+      <text x="58" y="216" font-size="25">核心現代化、AI 客服與營運副駕</text>
+      <text x="58" y="254" font-size="25" class="muted">嵌入既有核心流程，高確定性擴散</text>
+    </g>
+    <g class="anim-2">
+      <rect x="36" y="298" width="648" height="150" rx="12" fill="#ffffff" stroke="#cc785c" stroke-width="2"/>
+      <text x="58" y="342" font-size="27" font-weight="700" class="accent">2. Faster（孵化加速）｜成功率 ~50%</text>
+      <text x="58" y="384" font-size="25">嵌入式金融、AI 理財、Agentic 商務</text>
+      <text x="58" y="422" font-size="25" class="muted">獨立戰情室運作，快速試錯與合作</text>
+    </g>
+    <g class="anim-3">
+      <rect x="36" y="466" width="648" height="150" rx="12" fill="#ffffff" stroke="#5b4275" stroke-width="2"/>
+      <text x="58" y="510" font-size="27" font-weight="700" fill="#5b4275">3. Fastest（種子研發）｜成功率 ~20%</text>
+      <text x="58" y="552" font-size="25">自主金融、主權 LLM、智慧合約</text>
+      <text x="58" y="590" font-size="25" class="muted">沙盒外小額實驗，抓少數突破點</text>
+    </g>
+    <g class="anim-4">
+      <rect x="36" y="638" width="648" height="270" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>
+      <text x="58" y="684" font-size="27" font-weight="700">2025 → 2028 年 ROE 推估路徑</text>
+      <text x="58" y="736" font-size="26">2025 基準：13.0%</text>
+      <text x="58" y="786" font-size="26" class="navy">2028 被動順風（+2.3 pp）：15.3%</text>
+      <text x="58" y="838" font-size="28" font-weight="700" class="accent">主動資本配置溢價（再 +1.4 pp）：16.7%</text>
+      <text x="58" y="882" font-size="25" class="muted">RWA 精準化 × 輕資本承作 × 組合輪動</text>
+    </g>
+    <text x="36" y="948" font-size="25" class="muted">資料來源：McKinsey 2026（11 月版 p.12, 33–34）</text>
+    
+</svg>

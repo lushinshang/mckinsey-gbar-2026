@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>當銀行業務跑進「機器速度」，舊流程與舊風控接得住嗎？</title>
+<meta name="description" content="麥肯錫《2026 全球銀行業年度報告：精準與速度》深度導讀">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="當銀行業務跑進「機器速度」，舊流程與舊風控接得住嗎？">
+<meta property="og:description" content="麥肯錫《2026 全球銀行業年度報告：精準與速度》深度導讀">
+<meta property="og:image" content="https://lushinshang.github.io/mckinsey-gbar-2026/images/illustration-agent-intermediary-16x9.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="傳統銀行金庫與現代人之間穿梭的 AI 代理軌道概念圖">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="當銀行業務跑進「機器速度」，舊流程與舊風控接得住嗎？">
+<meta name="twitter:description" content="麥肯錫《2026 全球銀行業年度報告：精準與速度》深度導讀">
+<meta name="twitter:image" content="https://lushinshang.github.io/mckinsey-gbar-2026/images/illustration-agent-intermediary-16x9.webp">
+<meta property="og:url" content="https://lushinshang.github.io/mckinsey-gbar-2026/">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+<style data-theme>
+/* theme: custom */
+:root{--bg:#faf9f5;--surface:#f5f0e8;--ink:#141413;--muted:#5c5a54;--line:#e6dfd8;--accent:#cc785c;--accent-ink:#984b33;--note:#f5f0e8;--code:#ece6d8;--link:#984b33;--card:#ffffff;--card-line:#ebe6df;--shadow:0 6px 24px rgba(40,30,10,.08);--th-signal:var(--accent);--th-on-accent:#111111;}
+@media (prefers-color-scheme: dark){:root{--bg:#181715;--surface:#1f1e1b;--ink:#faf9f5;--muted:#a8a49c;--line:#383530;--accent:#d9896e;--accent-ink:#e49b82;--note:#252320;--code:#33302a;--link:#e49b82;--card:#252320;--card-line:#383530;--shadow:0 6px 24px rgba(0,0,0,.35);--th-signal:var(--accent);--th-on-accent:#111111;}}
+.skip{color:var(--th-on-accent)}
+h1{word-break:keep-all;overflow-wrap:anywhere;}
+</style>
+<style data-polish>
+/* .gh-ui 策略與圖表互動索引（純 CSS 零 JS 篩選＋兩層手風琴） */
+.gh-ui {
+  --gh-canvas: #faf9f5;
+  --gh-surface: #f5f0e8;
+  --gh-card: #ffffff;
+  --gh-ink: #141413;
+  --gh-body: #3d3d3a;
+  --gh-muted: #5c5a54;
+  --gh-hairline: #e6dfd8;
+  --gh-hairline-soft: #ebe6df;
+  --gh-accent: #cc785c;
+  --gh-accent-active: #984b33;
+  --gh-pill-bg: #efe9de;
+  background: var(--gh-canvas);
+  color: var(--gh-body);
+  border: 1px solid var(--gh-hairline);
+  border-radius: 16px;
+  padding: 20px 16px;
+  margin: 28px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Inter", sans-serif;
+  line-height: 1.55;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+.gh-ui *, .gh-ui *::before, .gh-ui *::after { box-sizing: border-box; }
+html[data-theme="dark"] .gh-ui,
+body.night .gh-ui,
+.night .gh-ui,
+.ui-night .gh-ui {
+  --gh-canvas: #181715;
+  --gh-surface: #1f1e1b;
+  --gh-card: #252320;
+  --gh-ink: #faf9f5;
+  --gh-body: #e6dfd8;
+  --gh-muted: #a8a49c;
+  --gh-hairline: #383530;
+  --gh-hairline-soft: #2e2c28;
+  --gh-accent: #d9896e;
+  --gh-accent-active: #e49b82;
+  --gh-pill-bg: #2a2723;
+}
+.gh-hero {
+  background: var(--gh-surface);
+  border: 1px solid var(--gh-hairline);
+  border-radius: 12px;
+  padding: 20px 18px;
+  margin-bottom: 18px;
+}
+.gh-hero h2 {
+  margin: 0 0 8px 0;
+  padding: 0;
+  border: 0;
+  color: var(--gh-ink);
+  font-family: Georgia, "Noto Serif TC", "Songti TC", serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.gh-lead { margin: 0 0 14px 0; color: var(--gh-body); font-size: 14px; }
+.gh-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.gh-stat {
+  background: var(--gh-card);
+  border: 1px solid var(--gh-hairline);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.gh-stat-num {
+  display: block;
+  color: var(--gh-ink);
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.gh-stat-lbl { display: block; color: var(--gh-muted); font-size: 12px; margin-top: 2px; }
+.gh-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.gh-ui a.gh-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background: var(--gh-pill-bg);
+  border: 1px solid var(--gh-hairline);
+  color: var(--gh-ink);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.gh-ui a.gh-pill:hover { border-color: var(--gh-accent); color: var(--gh-accent-active); }
+.gh-pill-cnt { color: var(--gh-muted); font-size: 12px; }
+.gh-section {
+  background: var(--gh-surface);
+  border: 1px solid var(--gh-hairline);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+.gh-section summary.gh-section-head {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--gh-ink);
+}
+.gh-section summary.gh-section-head::-webkit-details-marker { display: none; }
+.gh-sec-main { min-width: 0; }
+.gh-sec-title { display: block; font-size: 16.5px; font-weight: 600; color: var(--gh-ink); line-height: 1.35; }
+.gh-sec-title::before { content: "▸ "; color: var(--gh-accent-active); font-weight: 700; }
+.gh-section[open] > summary .gh-sec-title::before { content: "▾ "; }
+.gh-sec-sub { display: block; font-size: 13px; color: var(--gh-muted); margin-top: 2px; }
+.gh-sec-badge {
+  flex-shrink: 0;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  background: var(--gh-card);
+  border: 1px solid var(--gh-hairline);
+  color: var(--gh-accent-active);
+  font-size: 12px;
+  font-weight: 600;
+}
+.gh-subs { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.gh-sub {
+  background: var(--gh-canvas);
+  border: 1px solid var(--gh-hairline-soft);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.gh-sub[open] { border-color: var(--gh-hairline); }
+.gh-sub summary.gh-sub-head {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--gh-ink);
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.gh-sub summary.gh-sub-head::-webkit-details-marker { display: none; }
+.gh-sub-title { min-width: 0; }
+.gh-sub-title::before { content: "▸ "; color: var(--gh-accent-active); }
+.gh-sub[open] > summary .gh-sub-title::before { content: "▾ "; }
+.gh-sub-cnt { flex-shrink: 0; color: var(--gh-muted); font-size: 12px; font-weight: 500; }
+.gh-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+.gh-sub .gh-grid { margin-top: 10px; }
+@media (min-width: 680px) {
+  .gh-ui { padding: 24px; }
+  .gh-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.gh-card {
+  background: var(--gh-card);
+  border: 1px solid var(--gh-hairline-soft);
+  border-radius: 8px;
+  padding: 13px 14px;
+  min-width: 0;
+  transition: border-color 0.15s ease;
+}
+.gh-card:hover { border-color: var(--gh-accent); }
+.gh-ui a.gh-card-link {
+  display: block;
+  color: var(--gh-accent-active);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  margin-bottom: 6px;
+}
+.gh-ui a.gh-card-link:hover { text-decoration: underline; }
+.gh-card-desc { margin: 0; color: var(--gh-body); font-size: 13.5px; line-height: 1.55; overflow-wrap: anywhere; }
+.gh-back-wrap { margin-top: 10px; text-align: right; }
+.gh-ui a.gh-back { color: var(--gh-muted); font-size: 12px; text-decoration: none; }
+.gh-ui a.gh-back:hover { color: var(--gh-accent-active); }
+.gh-foot { margin: 6px 2px 0 2px; color: var(--gh-muted); font-size: 12px; text-align: center; }
+.gh-flt-anchor { display: block; height: 0; overflow: hidden; scroll-margin-top: 16px; }
+.gh-filter { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--gh-hairline); }
+.gh-filter-lbl { display: block; color: var(--gh-muted); font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+.gh-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.gh-ui a.gh-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: var(--gh-card);
+  border: 1px solid var(--gh-hairline);
+  color: var(--gh-body);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.gh-ui a.gh-chip:hover { border-color: var(--gh-accent); color: var(--gh-accent-active); }
+.gh-ui a.gh-chip-all { background: var(--gh-ink); color: var(--gh-canvas); border-color: var(--gh-ink); }
+.gh-chip-cnt { color: var(--gh-muted); font-size: 11.5px; }
+.gh-ui a.gh-chip-all .gh-chip-cnt { color: var(--gh-hairline); }
+.gh-fbar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--gh-card);
+  border: 1px solid var(--gh-accent);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: var(--gh-ink);
+}
+.gh-fmsg { display: none; }
+.gh-ui a.gh-fclear {
+  padding: 3px 10px;
+  border-radius: 9999px;
+  background: var(--gh-pill-bg);
+  border: 1px solid var(--gh-hairline);
+  color: var(--gh-accent-active);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+@media (prefers-reduced-motion: reduce) { .gh-card { transition: none; } }
+
+#f-exec:target ~ .gh-hero a.gh-chip-all,
+#f-product:target ~ .gh-hero a.gh-chip-all,
+#f-tech:target ~ .gh-hero a.gh-chip-all,
+#f-risk:target ~ .gh-hero a.gh-chip-all,
+#f-capital:target ~ .gh-hero a.gh-chip-all,
+#f-taiwan:target ~ .gh-hero a.gh-chip-all { background: var(--gh-card); color: var(--gh-body); border-color: var(--gh-hairline); }
+
+#f-exec:target ~ .gh-hero a.gh-chip[href="#f-exec"],
+#f-product:target ~ .gh-hero a.gh-chip[href="#f-product"],
+#f-tech:target ~ .gh-hero a.gh-chip[href="#f-tech"],
+#f-risk:target ~ .gh-hero a.gh-chip[href="#f-risk"],
+#f-capital:target ~ .gh-hero a.gh-chip[href="#f-capital"],
+#f-taiwan:target ~ .gh-hero a.gh-chip[href="#f-taiwan"] { background: var(--gh-accent-active); color: #ffffff; border-color: var(--gh-accent-active); }
+
+#f-exec:target ~ .gh-hero a.gh-chip[href="#f-exec"] .gh-chip-cnt,
+#f-product:target ~ .gh-hero a.gh-chip[href="#f-product"] .gh-chip-cnt,
+#f-tech:target ~ .gh-hero a.gh-chip[href="#f-tech"] .gh-chip-cnt,
+#f-risk:target ~ .gh-hero a.gh-chip[href="#f-risk"] .gh-chip-cnt,
+#f-capital:target ~ .gh-hero a.gh-chip[href="#f-capital"] .gh-chip-cnt,
+#f-taiwan:target ~ .gh-hero a.gh-chip[href="#f-taiwan"] .gh-chip-cnt { color: #faf9f5; }
+
+#f-exec:target ~ .gh-fbar,
+#f-product:target ~ .gh-fbar,
+#f-tech:target ~ .gh-fbar,
+#f-risk:target ~ .gh-fbar,
+#f-capital:target ~ .gh-fbar,
+#f-taiwan:target ~ .gh-fbar { display: flex; }
+
+#f-exec:target ~ .gh-fbar .gh-fmsg-exec,
+#f-product:target ~ .gh-fbar .gh-fmsg-product,
+#f-tech:target ~ .gh-fbar .gh-fmsg-tech,
+#f-risk:target ~ .gh-fbar .gh-fmsg-risk,
+#f-capital:target ~ .gh-fbar .gh-fmsg-capital,
+#f-taiwan:target ~ .gh-fbar .gh-fmsg-taiwan { display: inline; }
+
+#f-exec:target ~ .gh-section:not(.t-exec), #f-exec:target ~ .gh-section .gh-sub:not(.t-exec), #f-exec:target ~ .gh-section .gh-card:not(.t-exec), #f-exec:target ~ .gh-section .gh-sec-badge, #f-exec:target ~ .gh-section .gh-sub-cnt { display: none; }
+#f-product:target ~ .gh-section:not(.t-product), #f-product:target ~ .gh-section .gh-sub:not(.t-product), #f-product:target ~ .gh-section .gh-card:not(.t-product), #f-product:target ~ .gh-section .gh-sec-badge, #f-product:target ~ .gh-section .gh-sub-cnt { display: none; }
+#f-tech:target ~ .gh-section:not(.t-tech), #f-tech:target ~ .gh-section .gh-sub:not(.t-tech), #f-tech:target ~ .gh-section .gh-card:not(.t-tech), #f-tech:target ~ .gh-section .gh-sec-badge, #f-tech:target ~ .gh-section .gh-sub-cnt { display: none; }
+#f-risk:target ~ .gh-section:not(.t-risk), #f-risk:target ~ .gh-section .gh-sub:not(.t-risk), #f-risk:target ~ .gh-section .gh-card:not(.t-risk), #f-risk:target ~ .gh-section .gh-sec-badge, #f-risk:target ~ .gh-section .gh-sub-cnt { display: none; }
+#f-capital:target ~ .gh-section:not(.t-capital), #f-capital:target ~ .gh-section .gh-sub:not(.t-capital), #f-capital:target ~ .gh-section .gh-card:not(.t-capital), #f-capital:target ~ .gh-section .gh-sec-badge, #f-capital:target ~ .gh-section .gh-sub-cnt { display: none; }
+#f-taiwan:target ~ .gh-section:not(.t-taiwan), #f-taiwan:target ~ .gh-section .gh-sub:not(.t-taiwan), #f-taiwan:target ~ .gh-section .gh-card:not(.t-taiwan), #f-taiwan:target ~ .gh-section .gh-sec-badge, #f-taiwan:target ~ .gh-section .gh-sub-cnt { display: none; }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="1. 獲利創高之後，銀行的錢從哪裡賺？">1. 獲利創高之後，銀行的錢從哪裡賺？</a></li><li><a href="#sec-2" title="2. 為什麼這一次，銀行沒有 15 年寬限期了？">2. 為什麼這一次，銀行沒有 15 年寬限期了？</a></li><li><a href="#sec-3" title="3. 客戶還在銀行開戶，做決定的已經是外部 AI">3. 客戶還在銀行開戶，做決定的已經是外部 AI</a></li><li><a href="#sec-4" title="4. 八成受訪者說自己變快了，為何只有 6% 認為 AI 顯著貢獻獲利？">4. 八成受訪者說自己變快了，為何只有 6% 認為 AI 顯著貢獻獲利？</a></li><li><a href="#sec-5" title="5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？">5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？</a></li><li><a href="#sec-6" title="6. 三速組織與資本配置的四個槓桿">6. 三速組織與資本配置的四個槓桿</a></li><li><a href="#sec-7" title="7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）">7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）</a></li><li><a href="#sec-8" title="8. 延伸對照：對照台灣金融與資安合規實務">8. 延伸對照：對照台灣金融與資安合規實務</a></li><li><a href="#sec-9" title="製作說明">製作說明</a></li><li><a href="#sec-10" title="來源清單">來源清單</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">整合深度導讀</p>
+<h1>當銀行業務跑進「機器速度」，舊流程與舊風控接得住嗎？</h1>
+<p class="lede">麥肯錫《2026 全球銀行業年度報告：精準與速度》深度導讀</p>
+<p class="byline">整理：2026-12-13　資料截至 2026-12-13</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>本導讀的分析與撰稿由 AI 模型完成，不是人類分析，也沒有經過人工逐句校稿。</p></aside>
+<p>2025 年，全球銀行業賺進 1.3 兆美元淨利，年增 7%，再次拿下所有產業的第一名；銀行帳上還多留了約 9,000 億美元的餘裕自由現金流（5 月預覽版依當時樣本初估為 8,530 億美元）。但打開資本市場的估值表，銀行業的本淨比（P/B）與本益比（P/E）依舊排在所有產業最後一名；依 5 月預覽版數據，有形股東權益報酬率（ROTE）也開始從 2024 年的 12.4% 滑落到 2025 年的 11.8%。</p>
+<p>投資人高興領了股利，卻不買單長期的成長故事。過去銀行靠著「高利率」與「客戶懶得搬家」賺錢；但當 AI 代理把搜尋、比價、轉帳與開發速度全部推向<strong>機器速度（machine speed）</strong>，銀行真正要煩惱的，是原本的審批流程、資安邊界和資本配置撐不撐得住接下來的連鎖衝擊。</p>
+<p>這篇導讀整合麥肯錫 <a href="https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf" target="_blank" rel="noopener noreferrer">2026 年 5 月預覽版（28 頁）</a>與 <a href="https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review#/" target="_blank" rel="noopener noreferrer">2026 年 11 月完整版（51 頁）</a>，沿著「效率加速 → 入口轉移 → 流程斷層 → 風控重寫」拆解報告的實證數據，並在文末補上報告發布後近一個月的產業動向與台灣金融資安對照。</p>
+<h2 id="sec-1">1. 獲利創高之後，銀行的錢從哪裡賺？</h2>
+<p>先把帳面拆開來看。截至 2025 年，全球金融系統中介的資金總量達到 468 兆美元，但<strong>停留在銀行資產負債表內的比重，已經從 2022 年的 44% 降到 2025 年的 40%</strong>。真正撐起獲利成長的，是交易銀行與通路分銷——這兩塊佔銀行總營收 47%，卻貢獻了 <strong>57% 的獲利</strong>；相較之下，傳統資產負債表業務佔營收 53%，僅貢獻 43% 獲利。</p>
+<p>換句話說，銀行最賺錢的那一半，剛好也是新進者最容易切進來的那一半。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-regional-models-zh-mobile.svg"><img src="images/fig-regional-models-zh.svg" alt="2026 全球銀行業區域業務模式圖（含台灣）" width="1100" height="680" loading="lazy" style="--ar-d:1100/680;--ar-m:720/1180" tabindex="0" role="button" aria-label="放大圖片：2026 全球銀行業區域業務模式圖（含台灣）"></picture><figcaption>圖：依麥肯錫 11 月完整版 Exhibit 1（p.6）轉譯之〈2026 全球銀行業區域業務模式圖〉，呈現金融去中介程度與核心成本率的六大區域分布，並標註台灣位置。</figcaption></figure>
+<p>麥肯錫用兩個指標幫全球銀行業畫了一張新地圖（見上圖）：縱軸是「金融去中介程度」（表外零售投資、保險與機構管理資產佔表內外總業務量的比率），橫軸是「核心銀行成本率」（營業費用佔平均資產比率，越往右成本越低）。</p>
+<ul><li><strong>北美與西歐澳紐</strong>：美國去中介程度超過七成（約 72%），仰賴資本市場與財富管理；北歐的瑞典、芬蘭則把表外比重拉高到六成以上，同時維持約 0.85%–1.0% 的低成本率。</li><li><strong>東亞及太平洋（含台灣）</strong>：整體高度依賴資產負債表存放款與企業融資，但營運成本極低。在 11 月版圖中，<strong>台灣的去中介程度是東亞最高（約 43%），核心成本率約 0.8%，低於星、韓，高於日、中</strong>，呈現「成本精簡、表外投資商品比重不低」的結構。</li><li><strong>環球全能銀行退場</strong>：過去十年花旗退出 13 個消費金融市場、匯豐縮減據點，全球前 20 大市值銀行（不含陸銀）中的「全球型全能銀行」從 2005 年 10 家、2015 年 6 家，縮水到 2025 年只剩 <strong>4 家</strong>，改由星展（DBS）、BBVA、OTP 這類區域平台銀行補上。</li></ul>
+<p>與此同時，純網銀（Neobank）與成熟金融科技公司已經跨過實驗期。全球前 1,000 大 Fintech 佔千強銀行與 Fintech 總營收的比例，從 2021 年 10% 升至 2025 年 <strong>17%</strong>，總市值卻已達千強銀行的 <strong>37%</strong>；美國 2025 年銀行執照申請件數也從前一年 1 件跳升到 <strong>21 件</strong>。依 11 月完整版數據，Revolut 客戶達 8,000 萬戶（ROE 約 35%，5 月版揭露員工約 1.2 萬人）、Nubank 客戶達 1.47 億戶（ROE 逾 30%，5 月版揭露員工約 1 萬人），雙雙打破了傳統銀行在規模與獲利能力之間的老曲線。</p>
+<h2 id="sec-2">2. 為什麼這一次，銀行沒有 15 年寬限期了？</h2>
+<p>過去二十年，銀行業在網路與智慧型手機浪潮裡總是走得比零售、媒體慢，卻沒出大事，背後有一個結構性的保護傘——報告稱之為<strong>「技術寬限期悖論（grace period paradox）」</strong>。</p>
+<p>在傳統銀行裡，貢獻最多營收與獲利的是 55 歲以上的高價值客群；這群人數位化速度同樣偏慢，讓銀行可以從容地花 <strong>15 年</strong>才讓 45% 的美國勞動人口轉進數位銀行。但這個緩衝帶把銀行拖進另一個成本泥淖：實體分行只收掉兩到三成，電話客服、網銀、App、AI 聊天機器人卻一層層疊上去。結果美國銀行業的科技支出高於接下來四個產業的總和，2010 至 2022 年的全要素生產力（TFP）卻排在所有產業後段班。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-grace-period-zh-mobile.svg"><img src="images/fig-grace-period-zh.svg" alt="寬限期消失：為什麼銀行這次不能慢慢跟進？" width="1100" height="610" loading="lazy" style="--ar-d:1100/610;--ar-m:720/965" tabindex="0" role="button" aria-label="放大圖片：寬限期消失：為什麼銀行這次不能慢慢跟進？"></picture><figcaption>圖：數位銀行花 15 年才達成的滲透率，生成式 AI 在兩年內跨世代普及，且 74% 金融 AI 用戶直接轉向外部通用模型。</figcaption></figure>
+<p><strong>這一次沒有寬限期了。</strong>生成式 AI 只花兩年就讓 45% 的美國勞動人口採用（2025 年升至 55%），而且年長族群與年輕族群幾乎同步上車。歐洲 2025 年零售銀行調查（n=21,000）也顯示，Fintech 在淨滿意度領先傳統銀行 24 個百分點（39 vs. 15），連長期被銀行視為護城河的「信任分數」也被以 8.3 比 7.9 反超。</p>
+<h2 id="sec-3">3. 客戶還在銀行開戶，做決定的已經是外部 AI</h2>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/illustration-agent-intermediary-9x16.webp"><img src="images/illustration-agent-intermediary-16x9.webp" alt="外部 AI 代理站在客戶與銀行之間" width="1664" height="936" loading="lazy" style="--ar-d:1664/936;--ar-m:936/1664" tabindex="0" role="button" aria-label="放大圖片：外部 AI 代理站在客戶與銀行之間"></picture><figcaption>圖：當外部 AI 代理站在客戶與銀行之間接手比較與決策，傳統金庫正退居背景的資金軌道。</figcaption></figure>
+<p>麥肯錫在 2026 年 6 月針對 13 國、46,000 名零售銀行客戶做的調查，直接畫出入口轉移的幅度：</p>
+<ul><li>92% 受訪者知道生成式 AI，<strong>23% 已經用來處理銀行與理財問題</strong>。</li><li>在這群用 AI 處理財務的人裡面，<strong>74% 直接使用 ChatGPT、Claude 或 Gemini</strong>，是銀行自家聊天機器人（37%）的兩倍。</li><li>在受訪的 AI 使用者裡，<strong>72% 願意授權 AI 代理執行至少一項金融任務</strong>，但大多數人希望代理「動手前先詢問」，且<strong>把自動授權上限壓在 500 美元</strong>。</li><li><strong>信任還在，但耐心有限</strong>：在 AI 使用者當中，62% 仍優先想用主往來銀行提供的 AI 工具；不過約半數坦言，如果自家銀行的 AI 不夠好用，就會改用第三方金融 App。</li></ul>
+<aside class="note"><p>重點：交易最終還是回到銀行帳上結算，但決定「買哪張保單、錢放哪個帳戶」的對話，正在銀行系統外面發生。</p></aside>
+<p>這直接打中銀行最依賴的利潤池。全球零售銀行約有六成營收來自淨利息收入，過去全靠客戶「懶得天天比利率」的惰性紅利；但 AI 代理能即時監測餘額、自動把閒錢掃進高息帳戶，繳費前再自動撥回支票帳戶。報告引述前一年模型指出，只要 <strong>5% 到 10%</strong> 的支票存款因此搬動，全產業存款獲利就可能掉 <strong>20%</strong>。</p>
+<p>更現實的是，部分銀行宣布要「封鎖外部 AI 代理」，但麥肯錫旗下 QuantumBlack 實測發現，現在有些代理已能模擬人類滑鼠點擊行為，連金融機構最新的防禦牆都偵測不到。面對這層新中介，目前浮現兩種早期做法：被動透過 Plaid 這類介面當外部 AI 的<strong>資料來源（Data Source）</strong>，或是像西班牙 BBVA 主動把產品查詢做進 ChatGPT 裡當成<strong>新門市（Storefront）</strong>，同時靠生成式引擎優化（GEO）與銀行系認證機制（例如報告假想的「Sign in with Zelle」）守住入口。</p>
+<p>至於穩定幣，報告則給出相對冷靜的數字對照：市場喊出 2030 年達 4 兆美元的預測，但目前全球流通量約 3,000 億美元、2025 年實質支付活動約 4,000 億美元，與全球整體金流相比仍小；不過隨著使用增加，企業未來可能不必保留那麼多用於跨境支付的現金緩衝。</p>
+<h2 id="sec-4">4. 八成受訪者說自己變快了，為何只有 6% 認為 AI 顯著貢獻獲利？</h2>
+<p>鏡頭轉回銀行內部。麥肯錫追蹤 52 個 Agentic AI 案例，估算出的回報數字很誘人：平均投資回收期約 <strong>10 個月</strong>、三年期 ROI 約 <strong>2.9 倍</strong>——例如某銀行投 3,000 萬美元用代理做主機程式碼現代化，預計年省 2,500 萬美元；另一家投 3,200 萬美元自動化內控系統，預計年省 5,000 萬美元。</p>
+<p>但換成跨產業的「2026 State of AI」調查，卻出現一個明顯落差：<strong>80% 跨產業受訪者看到個人生產力提升，卻只有 6% 認為 AI 對息前稅前利潤（EBIT）產生顯著貢獻。</strong></p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-value-gap-zh-mobile.svg"><img src="images/fig-value-gap-zh.svg" alt="八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？" width="1100" height="600" loading="lazy" style="--ar-d:1100/600;--ar-m:720/875" tabindex="0" role="button" aria-label="放大圖片：八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？"></picture><figcaption>圖：個人省下的零碎時間若沒有接上流程重設，就進不了損益表；銀行真正的門檻在於建置機構智慧三層護城河。</figcaption></figure>
+<p>原因出在「單點加速」與「組織節奏」脫節：</p>
+<ol class="takeaways"><li><strong>零碎時間不能變現</strong>：代理把單項作業時間壓縮約 60%，但員工每天省下一兩小時零碎時間，沒辦法直接轉成成本下降。</li><li><strong>報告變快，委員會還是禮拜四才開</strong>：授信備忘錄幾分鐘寫完，依然得卡在每週一次的人工審查會。跨產業中僅約四分之一導入生成式 AI 的企業真正重設計過營運流程。</li><li><strong>只考勤不看業務結果</strong>：許多銀行只追蹤「多少員工用了 AI」，沒有重組角色。麥肯錫 2026 年 5 月針對 334 位產品與工程主管的調查顯示，<strong>有重設角色與工作流的團隊，成為頂尖加速器的比例達 40%，沒改組織的團隊只有 27%</strong>。</li></ol>
+<p>當所有銀行都能買到同一顆前沿大模型，報告用 F1 車隊比喻：就算大家用同一具賓士引擎，決定冠軍的是底盤、遙測數據與進站換胎速度。對銀行來說，這座底盤叫做<strong>「機構智慧（Institutional Intelligence）」</strong>的三層結構：</p>
+<ul><li><strong>資料層（Data）</strong>：Customer 360、Credit 360 這類代理可直接調用的可靠資料產品（48% 受訪銀行高管把「資料就緒度」排在導入障礙第一名）。</li><li><strong>脈絡層（Context）</strong>：在資料送進模型之前，先把客戶帳戶、法律義務與存取權限映射清楚，讓所有代理看到同一套事實。</li><li><strong>判斷力編碼（Judgment, encoded）</strong>：把資深授信官沒寫進作業手冊的經驗轉成可重用規格——例如星展銀行（DBS）2026 年 8 月把這三層架構推給約 1,500 名企業金融行員，讓代理直接草擬可送審的授信報告。</li></ul>
+<p>組織節奏也得跟著改。領先銀行把兩週一次的 Sprint 與繁瑣會議儀式，縮成 1 到 2 天的短循環搭配代理夜間執行，並成立專門拆解端到端任務的<strong>「Agentic Mission Factory（代理任務工廠）」</strong>，甚至必須重新評估「一人代理公司（one-person agentic company）」——這類靠少數人類把關、其餘交給代理運作的極簡新創，未來同時會是銀行的企金客戶、對手與內部挑戰者單位的藍圖。</p>
+<h2 id="sec-5">5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？</h2>
+<p>當代理開始夜間自動寫程式、跨系統查帳甚至發起支付，風險與成本的性質也跟著突變。</p>
+<p>首先是算力帳單。麥肯錫指出，代理式工作負載會讓 <strong>token、算力與 AI 維運支出最高達到人力成本的 20%</strong>。許多人想靠「把簡單問題導向小模型」省錢，卻容易撞上一個架構悖論：<strong>要判斷這筆查詢簡不簡單，往往得先用昂貴的前沿大模型看過才知道</strong>，這時再轉給小模型可能就不划算。這需要用 AI FinOps 管帳，再靠架構設計解決模型路由的品質與成本取捨。</p>
+<p>更迫切的是安全邊界。<strong>FBI 在 2025 年首度將 AI 相關犯罪單獨列項統計，回報損失約 9 億美元。</strong>過去的對話詐騙受限於駭客人工精力，現在機器的邊際對話成本不到一美分，攻擊方可能同時發動百萬條個人化對話，防禦方卻還用人工速度回應。而在銀行內部，一個擁有帳戶或支付「寫入權限」的代理，本質上就是新型態的內部人——但現行替人類員工設計的四眼覆核（four-eyes）與事後抽樣稽核，完全追不上機器速度。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-worth-plane-zh-mobile.svg"><img src="images/fig-worth-plane-zh.svg" alt="機器速度風險與「WORTH」單一控制平面" width="1100" height="615" loading="lazy" style="--ar-d:1100/615;--ar-m:720/1105" tabindex="0" role="button" aria-label="放大圖片：機器速度風險與「WORTH」單一控制平面"></picture><figcaption>圖：將權限、可觀測性、負責任 AI、Token 成本與幻覺控制整合成單一控制平面 WORTH，並對照外部犯罪與台灣監理框架。</figcaption></figure>
+<p>報告建議用一個包覆銀行 8 層技術架構（L1–L8，涵蓋 <code>L4E Harness engineering</code>）的單一控制平面，把成本、安全與合規管起來——<strong>WORTH</strong>：</p>
+<ul><li><strong>W（Walls 權限牆）</strong>：嚴格區分讀取與寫入權限，讀帳可以自動做，動撥資金或高風險變更必須等人類簽核。</li><li><strong>O（Observability &amp; orchestration 可觀測與協調）</strong>：每一次代理執行都要留下完整日誌與可重播軌跡，中央控制台隨時能限流或復原。</li><li><strong>R（Responsible &amp; resilient AI 負責任與韌性 AI）</strong>：輸入與輸出皆經合規、偏誤與安全檢核，一旦控制失效立即切回安全備援。</li><li><strong>T（Tokenomics 經濟治理）</strong>：每條工作流按 token、模型與工具呼叫計價，在品質達標的前提下路由到最省成本的模型。</li><li><strong>H（Hallucination control 幻覺控制）</strong>：輸出前對照核准來源檢查，找不到依據與引用的回答一律攔截不放行。</li></ul>
+<h2 id="sec-6">6. 三速組織與資本配置的四個槓桿</h2>
+<p>銀行不可能、也不該把所有部門都推到新創的速度。報告從 2016–2025 年全球近 30 萬項金融產品整理出的趨勢顯示，銀行與 Fintech 約 <strong>70%</strong> 的新點子集中在熱門領域，其中約 <strong>10%</strong> 屬於動能高、滲透低且實績有限的區間，AI 與數位資產明顯偏在這一塊——如果用同一套節奏管核心帳務與高風險實驗，不是拖死創新，就是燒掉核心穩定性。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-multispeed-capital-zh-mobile.svg"><img src="images/fig-multispeed-capital-zh.svg" alt="三速組織與主動資本配置溢價（2025 → 2028）" width="1100" height="610" loading="lazy" style="--ar-d:1100/610;--ar-m:720/975" tabindex="0" role="button" aria-label="放大圖片：三速組織與主動資本配置溢價（2025 → 2028）"></picture><figcaption>圖：銀行應依不確定性分拆為三種運行速度，並靠主動資本配置在 2028 年爭取額外 1.4 個百分點 ROE 溢價。</figcaption></figure>
+<p>因此，銀行需要<strong>「三速組織（Multispeed Banking）」</strong>：</p>
+<ul><li><strong>Fast（日常業務，報告預期成功率 &gt;90%）</strong>：核心系統現代化、客服與營運副駕，直接嵌進既有流程與合規框架內加速。</li><li><strong>Faster（孵化與加速器，預期成功率約 50%）</strong>：獨立戰情室與外部結盟，開發嵌入式金融、Agentic 商務、AI 理財顧問與代幣化商品，失敗就快速止血。</li><li><strong>Fastest（種子與研發，預期成功率約 20%）</strong>：在核心正式環境護城河之外的沙盒進行小額多案押注，探索自主金融、主權 LLM、智慧合約與量子計算應用。</li></ul>
+<p>而在業務全面 AI 化的同時，報告第 3 章點出一項報告認為銀行能做、也該做得比 AI 新創更好的核心能力：<strong>資本管理</strong>。</p>
+<p>過去十年，全球銀行業 ROE 從 10% 升到 13%，營收與成本改善貢獻了 2.0 個百分點，風險密度下降貢獻 1.8 個百分點，提高資本比率則拖累 1.2 個百分點；但接下來，監管與 AI 正在重寫各產品線的風險報酬結構。麥肯錫估算，2025 到 2028 年，全球銀行業平均 ROE 光靠產業與監管順風，就有機會升至 <strong>15.3%</strong>（+2.3 個百分點）；而透過<strong>修正既有投組的風險權數資產（RWA）精準度、新承作定價結構化、主動輪動資本到高報酬領域，以及用 AI 擴張報酬</strong>的銀行，可望再多拿 <strong>1.4 個百分點 ROE 溢價，達到 16.7%</strong>（報告預估區間為 15–18%）。在英國這個主要市場裡唯一預期下滑的地區，這筆主動溢價甚至足以抵銷原本的衰退幅度。</p>
+<h2 id="sec-7">7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）</h2>
+<p>這份完整報告於 2026 年 11 月 17 日發布後不到一個月，支付生態與監理機關的動作正好印證了報告的兩條預警：</p>
+<ol class="takeaways"><li><strong>支付基建迅速接軌「代理商業」</strong>：主要卡組織與支付平台已把重心從研究轉向基礎建設——Visa 透過 <a href="https://usa.visa.com/about-visa/newsroom/press-releases.html" target="_blank" rel="noopener noreferrer">Visa Intelligent Commerce</a> 與 Agentic Ready 計畫讓發卡、收單與商戶測試代理發起的交易驗證與代幣化，Stripe 與 Mastercard、OpenAI 也相繼推進代理金流與錢包授權架構。</li><li><strong>監理機關正式出手問責</strong>：2026 年 12 月 3 日，<a href="https://www.dfs.ny.gov/industry_guidance/industry_letters" target="_blank" rel="noopener noreferrer">紐約州金融服務署（NYDFS）</a>正式發布面向消費者的 Agentic AI 徵詢意見書（<em>Request for Information Regarding Consumer-Facing Agentic AI</em>），公開徵求意見至 2027 年 2 月 16 日，要求受監理機構針對代理誤判或未經授權交易的責任歸屬、消費者授權驗證與網路安全防護提出回饋。銀行界剛喊出「要跟上代理速度」，監理的審查尺已經同步架上檯面。</li></ol>
+<h2 id="sec-8">8. 延伸對照：對照台灣金融與資安合規實務</h2>
+<p>把麥肯錫這份報告拉回台灣的金融與資安現場，兩個結構對照特別值得注意：</p>
+<ul><li><strong>台灣在區域座標上的機會與壓力</strong>：從 11 月版的〈2026 全球銀行業區域業務模式圖〉來看，台灣約 43% 去中介度與約 0.8% 核心成本率，代表台灣銀行業底盤精簡、表外財富管理比重在東亞並不低。一旦外部通用 AI（ChatGPT／Claude／Gemini）或跨國數位平台開始替台灣用戶比價定存、換匯、信用卡回饋甚至基金費用，這群已經習慣做表外理財的客群，轉移門檻可能不高；不過這次消費者調查的 13 國不含台灣，實際轉換率仍待本地觀察。</li><li><strong>WORTH 控制平面與金管會 2026/10 諮詢文件有幾處相通</strong>：其實台灣監理端走得並不慢——<a href="https://www.fsc.gov.tw/ch/index.jsp" target="_blank" rel="noopener noreferrer">金管會於 2026 年 10 月 13 日發布《金融業運用代理AI安全諮詢文件》</a>徵求外界意見，核心方向與麥肯錫 WORTH 恰好互相呼應：</li></ul>
+<p>1. <strong>把代理 AI 視為「具行動能力的非人類身分」</strong>：對應 WORTH 的 <code>Walls</code> 與 <code>Observability</code>，參考零信任原則（不預設信任、持續驗證、最小權限、全程可追溯）。 2. <strong>三軸風險分級採「就高不就低」</strong>：從「資料敏感度」「動作影響」「能力邊界／可擴散性」三個維度定級。筆者的做法建議是：把報告裡的「消費者多數希望自動授權停在 500 美元」放進這套分級來看——唯讀查詢與草擬分析可放在低風險區；一旦代理要跨系統呼叫工具、改動資料或觸發金流，就必須拉高到強制人工覆核與獨立監控的高風險層級。</p>
+<p>台灣金融機構接下來要練的，是流程改快了，零信任和追溯紀錄還守得住。</p>
+<div class="gh-ui" id="gh-top">
+<div class="gh-flt-anchor" id="f-exec"></div>
+<div class="gh-flt-anchor" id="f-product"></div>
+<div class="gh-flt-anchor" id="f-tech"></div>
+<div class="gh-flt-anchor" id="f-risk"></div>
+<div class="gh-flt-anchor" id="f-capital"></div>
+<div class="gh-flt-anchor" id="f-taiwan"></div>
+<header class="gh-hero">
+<h2>報告重點與策略索引</h2>
+<p class="gh-lead">依角色或議題快速篩選麥肯錫《2026 全球銀行業年度報告》的關鍵數據、圖表與台灣對照（純 CSS 零 JS，點擊卡片直接跳轉對應章節）。</p>
+<div class="gh-stats">
+<div class="gh-stat"><span class="gh-stat-num">1.3 兆美元</span><span class="gh-stat-lbl">2025 全球銀行淨利</span></div>
+<div class="gh-stat"><span class="gh-stat-num">74%</span><span class="gh-stat-lbl">AI 金融用戶用外部模型</span></div>
+<div class="gh-stat"><span class="gh-stat-num">+1.4 pp</span><span class="gh-stat-lbl">主動資本配置 ROE 溢價</span></div>
+</div>
+<nav class="gh-nav" aria-label="索引主題跳轉">
+<a class="gh-pill" href="#idx-macro"><span>🗺️ 區域版圖與入口外移</span><span class="gh-pill-cnt">4</span></a>
+<a class="gh-pill" href="#idx-ai"><span>⚙️ 機構智慧與 WORTH</span><span class="gh-pill-cnt">4</span></a>
+<a class="gh-pill" href="#idx-cap"><span>🏦 三速組織與資本</span><span class="gh-pill-cnt">2</span></a>
+<a class="gh-pill" href="#idx-tw"><span>🇹🇼 後續與台灣對照</span><span class="gh-pill-cnt">2</span></a>
+</nav>
+<div class="gh-filter" aria-label="依角色與議題篩選">
+<span class="gh-filter-lbl">🔍 依角色或議題快速篩選：</span>
+<div class="gh-chips">
+<a class="gh-chip gh-chip-all" href="#gh-top"><span>全部</span><span class="gh-chip-cnt">12</span></a>
+<a class="gh-chip" href="#f-exec"><span>董事會／高階</span><span class="gh-chip-cnt">5</span></a>
+<a class="gh-chip" href="#f-product"><span>業務／產品</span><span class="gh-chip-cnt">4</span></a>
+<a class="gh-chip" href="#f-tech"><span>AI／技術架構</span><span class="gh-chip-cnt">4</span></a>
+<a class="gh-chip" href="#f-risk"><span>風控／資安法遵</span><span class="gh-chip-cnt">4</span></a>
+<a class="gh-chip" href="#f-capital"><span>資本管理</span><span class="gh-chip-cnt">3</span></a>
+<a class="gh-chip" href="#f-taiwan"><span>台灣／12 月後續</span><span class="gh-chip-cnt">3</span></a>
+</div>
+</div>
+</header>
+<div class="gh-fbar">
+<span class="gh-fmsg gh-fmsg-exec">🔍 目前篩選：<strong>董事會／高階</strong>（點開下方保留的主題檢視）</span>
+<span class="gh-fmsg gh-fmsg-product">🔍 目前篩選：<strong>業務／產品</strong>（點開下方保留的主題檢視）</span>
+<span class="gh-fmsg gh-fmsg-tech">🔍 目前篩選：<strong>AI／技術架構</strong>（點開下方保留的主題檢視）</span>
+<span class="gh-fmsg gh-fmsg-risk">🔍 目前篩選：<strong>風控／資安法遵</strong>（點開下方保留的主題檢視）</span>
+<span class="gh-fmsg gh-fmsg-capital">🔍 目前篩選：<strong>資本管理</strong>（點開下方保留的主題檢視）</span>
+<span class="gh-fmsg gh-fmsg-taiwan">🔍 目前篩選：<strong>台灣／12 月後續</strong>（點開下方保留的主題檢視）</span>
+<a class="gh-fclear" href="#gh-top">✕ 清除篩選</a>
+</div>
+
+<details class="gh-section t-exec t-product t-capital t-taiwan" id="idx-macro" open>
+<summary class="gh-section-head">
+<div class="gh-sec-main">
+<span class="gh-sec-title">🗺️ 區域版圖、寬限期與外部 AI 入口</span>
+<span class="gh-sec-sub">獲利結構位移、11 月更新版區域圖（含台灣）與 46,000 人調查</span>
+</div>
+<span class="gh-sec-badge">4 筆</span>
+</summary>
+<div class="gh-grid">
+<article class="gh-card t-exec t-capital"><a class="gh-card-link" href="#sec-1">獲利創高卻估值偏低（第 1 節） ↗</a><p class="gh-card-desc">全球金融資金 468 兆美元，表內比重降為 40%；交易與分銷貢獻 57% 獲利，但全行業 P/B 仍居末段。</p></article>
+<article class="gh-card t-exec t-taiwan"><a class="gh-card-link" href="#sec-1">2026 全球銀行業區域業務模式圖（含台灣） ↗</a><p class="gh-card-desc">11 月 Exhibit 1：台灣去中介程度約 43%（東亞最高）、核心成本率約 0.8%（低於星韓、高於日中）。</p></article>
+<article class="gh-card t-exec t-product"><a class="gh-card-link" href="#sec-2">15 年寬限期結束（第 2 節） ↗</a><p class="gh-card-desc">過去靠 55 歲以上客群換取 15 年數位緩衝；GenAI 兩年內跨世代普及（45%→55%），不再有緩衝時間。</p></article>
+<article class="gh-card t-product t-tech"><a class="gh-card-link" href="#sec-3">74% 客戶先找外部 AI（第 3 節） ↗</a><p class="gh-card-desc">23% 消費者用 GenAI 處理財務，74% 用 ChatGPT/Claude/Gemini；72% 願授權代理，但多設上限 500 美元。</p></article>
+</div>
+<div class="gh-back-wrap"><a class="gh-back" href="#gh-top">↑ 回到索引頂部</a></div>
+</details>
+
+<details class="gh-section t-exec t-product t-tech t-risk" id="idx-ai" open>
+<summary class="gh-section-head">
+<div class="gh-sec-main">
+<span class="gh-sec-title">⚙️ 機構智慧、Tokenomics 與 WORTH 控制平面</span>
+<span class="gh-sec-sub">從 80% 個人效率到 6% EBIT 的流程斷層，與機器速度資安防禦</span>
+</div>
+<span class="gh-sec-badge">4 筆</span>
+</summary>
+<div class="gh-grid">
+<article class="gh-card t-product t-tech"><a class="gh-card-link" href="#sec-4">52 個代理案例 ROI 基準（第 4 節） ↗</a><p class="gh-card-desc">麥肯錫估算平均 10 個月回收、三年期 ROI 約 2.9 倍；但跨產業僅 6% 認為 AI 顯著貢獻 EBIT，主因未重設流程。</p></article>
+<article class="gh-card t-tech"><a class="gh-card-link" href="#sec-4">機構智慧三層護城河（第 4 節） ↗</a><p class="gh-card-desc">Data（48% 高管認最大障礙）→ Context → Judgment, encoded（如 DBS 企金系統），搭配 Agentic Mission Factory。</p></article>
+<article class="gh-card t-tech t-risk"><a class="gh-card-link" href="#sec-5">Tokenomics 與機器速度威脅（第 5 節） ↗</a><p class="gh-card-desc">AI 維運最高可達人力成本 20%；FBI 2025 首度統計 AI 犯罪損失約 9 億美元，寫入權限代理等同新型內部人。</p></article>
+<article class="gh-card t-risk t-tech"><a class="gh-card-link" href="#sec-5">WORTH 單一控制平面（第 5 節） ↗</a><p class="gh-card-desc">Walls 權限牆、Observability 可重播復原、Responsible AI、Tokenomics、Hallucination 無引用攔截。</p></article>
+</div>
+<div class="gh-back-wrap"><a class="gh-back" href="#gh-top">↑ 回到索引頂部</a></div>
+</details>
+
+<details class="gh-section t-exec t-capital" id="idx-cap" open>
+<summary class="gh-section-head">
+<div class="gh-sec-main">
+<span class="gh-sec-title">🏦 三速組織與資本配置溢價</span>
+<span class="gh-sec-sub">核心／孵化／種子研發治理分流，與 2028 年 ROE 16.7% 路徑</span>
+</div>
+<span class="gh-sec-badge">2 筆</span>
+</summary>
+<div class="gh-grid">
+<article class="gh-card t-exec"><a class="gh-card-link" href="#sec-6">三速組織架構（第 6 節） ↗</a><p class="gh-card-desc">依預期成功率分流：Fast（>90% 核心現代化）、Faster（~50% 戰情室孵化）、Fastest（~20% 沙盒外種子研發）。</p></article>
+<article class="gh-card t-capital t-exec"><a class="gh-card-link" href="#sec-6">主動資本配置 +1.4 pp ROE（第 6 節） ↗</a><p class="gh-card-desc">2025→2028 年全球平均 ROE 順風可望達 15.3%，主動優化 RWA 與組合輪動者可達 16.7%（區間 15–18%）。</p></article>
+</div>
+<div class="gh-back-wrap"><a class="gh-back" href="#gh-top">↑ 回到索引頂部</a></div>
+</details>
+
+<details class="gh-section t-risk t-product t-taiwan" id="idx-tw" open>
+<summary class="gh-section-head">
+<div class="gh-sec-main">
+<span class="gh-sec-title">🇹🇼 12 月後續與台灣金融資安對照</span>
+<span class="gh-sec-sub">NYDFS 徵詢意見、支付基建與金管會代理 AI 安全諮詢</span>
+</div>
+<span class="gh-sec-badge">2 筆</span>
+</summary>
+<div class="gh-grid">
+<article class="gh-card t-product t-taiwan"><a class="gh-card-link" href="#sec-7">12 月後續：NYDFS 與支付基建（第 7 節） ↗</a><p class="gh-card-desc">NYDFS 2026-12-03 發布消費者代理 AI RFI；Visa、Stripe 與 Mastercard 同步推進代理交易代幣化與驗證。</p></article>
+<article class="gh-card t-risk t-taiwan"><a class="gh-card-link" href="#sec-8">台灣金管會 2026/10 諮詢文件對照（第 8 節） ↗</a><p class="gh-card-desc">將代理 AI 視為「非人類身分」納入零信任，採三軸「就高不就低」分級，與 WORTH 控制平面互相呼應。</p></article>
+</div>
+<div class="gh-back-wrap"><a class="gh-back" href="#gh-top">↑ 回到索引頂部</a></div>
+</details>
+
+<p class="gh-foot">純 CSS 零 JS 互動索引・支援手機直屏與深色模式</p>
+</div>
+<h2 id="sec-9">製作說明</h2>
+<p>本導讀由 AI 模型完成，不是人類分析，未經人工逐句校稿：Codex（<code>gpt-6.1-terra</code>）統籌證據帳本、撰寫主文與繪圖／生圖，Claude Code（<code>sonnet</code>）與 AGY 協助事實查證與總編輯審查。內容整合 2026 年 5 月預覽版與 11 月完整版兩份英文 PDF（其中 5 月版部分 2025 財報僅涵蓋約 60% 已公布樣本），部分細節已節略；圖表係依原報告數據與視覺位置轉譯為台灣繁體中文，僅供研究導讀使用。</p>
+<h2 id="sec-10">來源清單</h2>
+<ul class="sources"><li><a href="https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review#/" target="_blank" rel="noopener noreferrer">Global Banking Annual Review 2026: Precision with speed</a>，McKinsey &amp; Company，2026-11-17（含 51 頁完整版報告與互動圖表）。</li><li><a href="https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf" target="_blank" rel="noopener noreferrer">Global Banking Annual Review 2026: Precision with speed (May 2026 Preview, 28 pp.)</a>，McKinsey &amp; Company，2026-05。</li><li><a href="https://www.dfs.ny.gov/industry_guidance/industry_letters" target="_blank" rel="noopener noreferrer">NYDFS Industry Letters — Request for Information Regarding Consumer-Facing Agentic AI</a>，New York State Department of Financial Services，2026-12-03。</li><li><a href="https://usa.visa.com/about-visa/newsroom/press-releases.html" target="_blank" rel="noopener noreferrer">Visa Newsroom — Visa Intelligent Commerce / Agentic Ready</a>，Visa，2026-11。</li><li><a href="https://www.fsc.gov.tw/ch/index.jsp" target="_blank" rel="noopener noreferrer">金融監督管理委員會全球資訊網（2026-10-13《金融業運用代理AI安全諮詢文件》）</a>，中華民國金融監督管理委員會，2026-10-13。</li></ul>
+</article></main>
+<footer>
+<p>本導讀由 AI 模型完成（Codex 統籌撰稿與繪圖、Claude Sonnet 與 AGY 協助查證及總編輯審查），不是人類分析，未經人工逐句校稿。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img')||box.appendChild(document.createElement('img')), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>
