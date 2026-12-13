@@ -17,14 +17,19 @@
     0% { stroke-dashoffset: 24; }
     100% { stroke-dashoffset: 0; }
   }
+  @keyframes pulseRing {
+    0%, 100% { stroke-opacity: 1; }
+    50% { stroke-opacity: 0.35; }
+  }
   .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
   .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
   .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
   .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
   .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  .pulse-ring { animation: pulseRing 1.8s ease-in-out infinite; }
   @media (prefers-reduced-motion: reduce) {
     .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
-    .flow-line { animation: none; }
+    .flow-line, .pulse-ring { animation: none; }
   }
 
   </style>
@@ -63,8 +68,8 @@
       <text x="754" y="176" font-size="19" font-weight="700" class="accent">為什麼不能用舊風控？</text>
       <text x="754" y="220" font-size="16" font-weight="600">• 外部攻擊已達機器速度</text>
       <text x="754" y="248" font-size="16" class="muted">FBI 2025 首度統計 AI 犯罪損失 9 億美元</text>
-      <text x="754" y="294" font-size="16" font-weight="600">• 內部寫入權限＝新型內部人</text>
-      <text x="754" y="322" font-size="16" class="muted">多數使用者設自動授權上限 500 美元</text>
+      <text x="754" y="294" font-size="16" font-weight="600">• 內部寫入權限代理＝新型內部人</text>
+      <text x="754" y="322" font-size="16" class="muted">受訪 AI 使用者多希望自動授權上限 500 美元</text>
       <line x1="754" y1="354" x2="1036" y2="354" stroke="#e6dfd8" stroke-width="1.5"/>
       <text x="754" y="392" font-size="18" font-weight="700" class="teal">對照台灣金管會 2026/10 諮詢</text>
       <text x="754" y="426" font-size="16">將代理 AI 視為「非人類身分」</text>
@@ -72,6 +77,7 @@
       <text x="754" y="486" font-size="16" class="muted">資料敏感度 × 動作影響 × 能力邊界</text>
       <text x="754" y="520" font-size="16" class="muted">納入零信任持續驗證與完整軌跡</text>
     </g>
+    <path d="M 700 220 L 730 220 M 700 440 L 730 440" stroke="#cc785c" stroke-width="3" class="flow-line"/>
     <text x="40" y="592" font-size="16" class="muted">資料來源：McKinsey 2026（11 月版 p.26–28）；FBI 2025 IC3；台灣金管會 2026-10-13 諮詢文件</text>
     
 </svg>

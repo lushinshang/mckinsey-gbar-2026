@@ -17,14 +17,19 @@
     0% { stroke-dashoffset: 24; }
     100% { stroke-dashoffset: 0; }
   }
+  @keyframes pulseRing {
+    0%, 100% { stroke-opacity: 1; }
+    50% { stroke-opacity: 0.35; }
+  }
   .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
   .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
   .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
   .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
   .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  .pulse-ring { animation: pulseRing 1.8s ease-in-out infinite; }
   @media (prefers-reduced-motion: reduce) {
     .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
-    .flow-line { animation: none; }
+    .flow-line, .pulse-ring { animation: none; }
   }
 
   </style>
@@ -48,14 +53,15 @@
     </g>
     <g class="anim-3">
       <rect x="40" y="375" width="1020" height="175" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2"/>
-      <text x="64" y="414" font-size="19" font-weight="700">結果：決策入口已經離開銀行（46,000 人跨國調查）</text>
+      <text x="64" y="414" font-size="19" font-weight="700">結果：決策入口開始外移（46,000 人跨國調查）</text>
       <rect x="64" y="438" width="680" height="36" rx="8" fill="#cc785c"/>
       <text x="80" y="463" font-size="17" font-weight="700" class="white">74% 金融 AI 用戶找 ChatGPT／Claude／Gemini</text>
       <rect x="64" y="486" width="340" height="36" rx="8" fill="#4a6b82"/>
       <text x="80" y="511" font-size="17" font-weight="700" class="white">37% 使用銀行自家聊天機器人</text>
-      <text x="770" y="468" font-size="17" font-weight="600" class="accent">5–10% 存款搬移 → 獲利恐少 20%</text>
+      <text x="770" y="468" font-size="17" font-weight="600" class="accent">5–10% 支票存款搬移 → 存款獲利恐少 20%</text>
       <text x="770" y="506" font-size="16" class="muted">約半數表示銀行 AI 不足就改用第三方 App</text>
     </g>
+    <path d="M 520 230 L 560 230" stroke="#cc785c" stroke-width="3" class="flow-line"/>
     <text x="40" y="584" font-size="16" class="muted">資料來源：McKinsey 2026（5 月版 Exhibit 12–13；11 月版 p.17–22 消費者調查）</text>
     
 </svg>

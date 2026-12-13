@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 875" role="img" aria-label="八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？">
-  <title>八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 875" role="img" aria-label="跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？">
+  <title>跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</title>
   <desc>呈現跨產業任務加速與端到端流程卡關的落差，以及銀行機構智慧三層護城河。</desc>
   <style>
     text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
@@ -17,20 +17,25 @@
     0% { stroke-dashoffset: 24; }
     100% { stroke-dashoffset: 0; }
   }
+  @keyframes pulseRing {
+    0%, 100% { stroke-opacity: 1; }
+    50% { stroke-opacity: 0.35; }
+  }
   .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
   .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
   .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
   .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
   .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  .pulse-ring { animation: pulseRing 1.8s ease-in-out infinite; }
   @media (prefers-reduced-motion: reduce) {
     .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
-    .flow-line { animation: none; }
+    .flow-line, .pulse-ring { animation: none; }
   }
 
   </style>
   <rect x="0" y="0" width="720" height="875" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
   
-    <text x="36" y="56" font-size="30" font-weight="700">八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</text>
+    <text x="36" y="56" font-size="30" font-weight="700">跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</text>
     <text x="36" y="96" font-size="25" class="muted">單點任務加速 ≠ 整條流程獲利</text>
     <g class="anim-1">
       <rect x="36" y="130" width="312" height="200" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>

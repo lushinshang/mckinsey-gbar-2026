@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" role="img" aria-label="八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？">
-  <title>八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" role="img" aria-label="跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？">
+  <title>跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</title>
   <desc>呈現跨產業任務加速與端到端流程卡關的落差，以及銀行機構智慧三層護城河。</desc>
   <style>
     text { font-family: "Noto Sans TC", "PingFang TC", -apple-system, sans-serif; fill: #141413; }
@@ -17,20 +17,25 @@
     0% { stroke-dashoffset: 24; }
     100% { stroke-dashoffset: 0; }
   }
+  @keyframes pulseRing {
+    0%, 100% { stroke-opacity: 1; }
+    50% { stroke-opacity: 0.35; }
+  }
   .anim-1 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.1s forwards; }
   .anim-2 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.45s forwards; }
   .anim-3 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 0.8s forwards; }
   .anim-4 { opacity: 0.35; animation: fadeSlide 0.5s ease-out 1.15s forwards; }
   .flow-line { stroke-dasharray: 6 6; animation: pulseFlow 1.6s linear infinite; }
+  .pulse-ring { animation: pulseRing 1.8s ease-in-out infinite; }
   @media (prefers-reduced-motion: reduce) {
     .anim-1, .anim-2, .anim-3, .anim-4 { opacity: 1; transform: none; animation: none; }
-    .flow-line { animation: none; }
+    .flow-line, .pulse-ring { animation: none; }
   }
 
   </style>
   <rect x="0" y="0" width="1100" height="600" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
   
-    <text x="40" y="54" font-size="25" font-weight="700">八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</text>
+    <text x="40" y="54" font-size="25" font-weight="700">跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</text>
     <text x="40" y="84" font-size="16" class="muted">信用報告幾分鐘寫完，還是要等禮拜四審查委員會開會——零碎省時無法轉成 P&amp;L</text>
     <g class="anim-1">
       <rect x="40" y="115" width="320" height="210" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>
@@ -44,7 +49,7 @@
       <text x="414" y="154" font-size="18" font-weight="700" class="accent">認為顯著貢獻 EBIT（跨產業）</text>
       <text x="414" y="218" font-size="52" font-weight="700" class="accent">6%</text>
       <text x="414" y="260" font-size="16">工具各自孤立、缺乏端到端改寫</text>
-      <text x="414" y="292" font-size="16" class="muted">52 個銀行案例估算 10 月回本／2.9x</text>
+      <text x="414" y="292" font-size="16" class="muted">52 個銀行案例估算約 10 個月回本／2.9x</text>
     </g>
     <g class="anim-3">
       <rect x="740" y="115" width="320" height="210" rx="12" fill="#ffffff" stroke="#e6dfd8" stroke-width="2"/>
@@ -69,6 +74,7 @@
       <text x="742" y="482" font-size="16">把資深授信官隱性經驗結構化</text>
       <text x="742" y="506" font-size="16" class="muted">如 DBS 推給 1,500 名企金行員</text>
     </g>
+    <path d="M 364 470 L 394 470 M 694 470 L 724 470" stroke="#cc785c" stroke-width="3" class="flow-line"/>
     <text x="40" y="578" font-size="16" class="muted">資料來源：McKinsey 2026（11 月版 p.16, 23–26, 29）</text>
     
 </svg>
