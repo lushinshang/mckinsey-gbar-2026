@@ -407,6 +407,76 @@ body.night .gh-ui,
 #f-capital:target ~ .gh-section:not(.t-capital), #f-capital:target ~ .gh-section .gh-sub:not(.t-capital), #f-capital:target ~ .gh-section .gh-card:not(.t-capital), #f-capital:target ~ .gh-section .gh-sec-badge, #f-capital:target ~ .gh-section .gh-sub-cnt { display: none; }
 #f-taiwan:target ~ .gh-section:not(.t-taiwan), #f-taiwan:target ~ .gh-section .gh-sub:not(.t-taiwan), #f-taiwan:target ~ .gh-section .gh-card:not(.t-taiwan), #f-taiwan:target ~ .gh-section .gh-sec-badge, #f-taiwan:target ~ .gh-section .gh-sub-cnt { display: none; }
 
+/* .mck-zh-chart 繁中互動式 SVG 圖表 */
+.mck-zh-chart {
+  background: var(--card, #ffffff);
+  border: 1px solid var(--line, #e6dfd8);
+  border-radius: 14px;
+  padding: 18px 16px;
+  margin: 22px 0;
+  color: var(--ink, #141413);
+  box-sizing: border-box;
+}
+.mck-zh-chart *, .mck-zh-chart *::before, .mck-zh-chart *::after { box-sizing: border-box; }
+.mck-ch-head { margin-bottom: 12px; }
+.mck-ch-title { font-size: 17px; font-weight: 700; color: var(--ink, #141413); margin: 0 0 4px 0; line-height: 1.35; }
+.mck-ch-sub { font-size: 13.5px; color: var(--muted, #5c5a54); margin: 0; line-height: 1.45; }
+.mck-ch-bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 12px 0; }
+.mck-ch-btn {
+  appearance: none;
+  border: 1px solid var(--line, #e6dfd8);
+  background: var(--surface, #f5f0e8);
+  color: var(--ink, #141413);
+  border-radius: 9999px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: 1.3;
+}
+.mck-ch-btn:hover { border-color: var(--accent, #cc785c); color: var(--accent-ink, #984b33); }
+.mck-ch-btn.active { background: var(--accent-ink, #984b33); color: #ffffff; border-color: var(--accent-ink, #984b33); }
+.mck-ch-svg-wrap { width: 100%; overflow: hidden; }
+.mck-ch-svg-wrap svg { display: block; width: 100%; height: auto; }
+.mck-ch-svg-wrap svg text { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", sans-serif; fill: var(--ink, #141413); }
+.mck-ch-svg-wrap svg .mck-muted { fill: var(--muted, #5c5a54); }
+.mck-ch-svg-wrap svg .mck-grid { stroke: var(--line, #e6dfd8); stroke-width: 1; }
+.mck-ch-svg-wrap svg .mck-hit { cursor: pointer; transition: opacity 0.15s ease, transform 0.15s ease; }
+.mck-ch-svg-wrap svg .mck-dim { opacity: 0.2; }
+.mck-ch-info {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface, #f5f0e8);
+  border: 1px solid var(--line, #e6dfd8);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink, #141413);
+  min-height: 44px;
+}
+.mck-ch-foot { margin-top: 8px; font-size: 12px; color: var(--muted, #5c5a54); line-height: 1.4; }
+.mck-speed-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 680px) {
+  .mck-zh-chart { padding: 22px; }
+  .mck-speed-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.mck-speed-card {
+  border: 2px solid var(--line, #e6dfd8);
+  border-radius: 12px;
+  padding: 14px;
+  background: var(--surface, #f5f0e8);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  color: var(--ink, #141413);
+}
+.mck-speed-card.active { background: var(--card, #ffffff); box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+.mck-speed-card ul { margin: 8px 0 0 18px; padding: 0; font-size: 13px; color: var(--muted, #5c5a54); }
+.mck-speed-card li { margin-bottom: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .mck-ch-svg-wrap svg .mck-hit { transition: none; }
+}
+
 </style>
 </head>
 <body>
@@ -427,18 +497,20 @@ body.night .gh-ui,
 <h2 id="sec-1">1. 獲利創高之後，銀行的錢從哪裡賺？</h2>
 <p>先把帳面拆開來看。截至 2025 年，全球金融系統中介的資金總量達到 468 兆美元，但<strong>停留在銀行資產負債表內的比重，已經從 2022 年的 44% 降到 2025 年的 40%</strong>。真正撐起獲利成長的，是交易銀行與通路分銷——這兩塊佔銀行總營收 47%，卻貢獻了 <strong>57% 的獲利</strong>；相較之下，傳統資產負債表業務佔營收 53%，僅貢獻 43% 獲利。</p>
 <p>麻煩的是，新進者切的也正是這幾塊。</p>
-<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-regional-models-zh-mobile.svg"><img src="images/fig-regional-models-zh.svg" alt="2026 全球銀行業區域業務模式圖（含台灣）" width="1100" height="680" loading="lazy" style="--ar-d:1100/680;--ar-m:720/1180" tabindex="0" role="button" aria-label="放大圖片：2026 全球銀行業區域業務模式圖（含台灣）"></picture><figcaption>圖：依麥肯錫 11 月完整版 Exhibit 1（p.6）轉譯之〈2026 全球銀行業區域業務模式圖〉，呈現金融去中介程度與核心成本率的六大區域分布，並標註台灣位置。</figcaption></figure>
+<div class="mck-zh-chart" data-chart="g7q4m2xe"></div>
 <p>麥肯錫用兩個指標幫全球銀行業畫了一張新地圖（見上圖）：縱軸是「金融去中介程度」（表外零售投資、保險與機構管理資產佔表內外總業務量的比率），橫軸是「核心銀行成本率」（營業費用佔平均資產比率，越往右成本越低）。</p>
-<ul><li><strong>北美與西歐澳紐</strong>：美國去中介程度超過七成（約 72%），仰賴資本市場與財富管理；北歐的瑞典、芬蘭則把表外比重拉高到六成以上，同時維持約 0.85%–1.0% 的低成本率。</li><li><strong>東亞及太平洋（含台灣）</strong>：整體高度依賴資產負債表存放款與企業融資，但營運成本極低。在 11 月版圖中，<strong>台灣的去中介程度是東亞最高（約 43%），核心成本率約 0.8%，低於星、韓，高於日、中</strong>，呈現「成本精簡、表外投資商品比重不低」的結構。</li><li><strong>環球全能銀行退場</strong>：過去十年花旗退出 13 個消費金融市場、匯豐縮減據點，全球前 20 大市值銀行（不含陸銀）中的「全球型全能銀行」從 2005 年 10 家、2015 年 6 家，縮水到 2025 年只剩 <strong>4 家</strong>，改由星展（DBS）、BBVA、OTP 這類區域平台銀行補上。</li></ul>
+<ul><li><strong>北美與西歐澳紐</strong>：美國去中介程度超過七成（72.0%），仰賴資本市場與財富管理；北歐的瑞典、芬蘭則把表外比重拉高到六成以上，同時維持約 0.89%–0.98% 的低成本率。</li><li><strong>東亞及太平洋（含台灣）</strong>：整體高度依賴資產負債表存放款與企業融資，但營運成本極低。在 11 月版圖的精確數據中，<strong>台灣的去中介程度是東亞最高（44.3%），核心成本率僅 0.79%，低於星、韓，高於日、中</strong>，呈現「成本精簡、表外投資商品比重不低」的結構。</li><li><strong>環球全能銀行退場</strong>：過去十年花旗退出 13 個消費金融市場、匯豐縮減據點，全球前 20 大市值銀行（不含陸銀）中的「全球型全能銀行」從 2005 年 10 家、2015 年 6 家，縮水到 2025 年只剩 <strong>4 家</strong>，改由星展（DBS）、BBVA、OTP 這類區域平台銀行補上。</li></ul>
 <p>與此同時，純網銀（Neobank）與成熟金融科技公司已經跨過實驗期。全球前 1,000 大 Fintech 佔千強銀行與 Fintech 總營收的比例，從 2021 年 10% 升至 2025 年 <strong>17%</strong>，總市值卻已達千強銀行的 <strong>37%</strong>；美國 2025 年銀行執照申請件數也從前一年 1 件跳升到 <strong>21 件</strong>。依 11 月完整版數據，Revolut 客戶達 8,000 萬戶（ROE 約 35%，5 月版揭露員工約 1.2 萬人）、Nubank 客戶達 1.47 億戶（ROE 逾 30%，5 月版揭露員工約 1 萬人），客戶做到這麼大，ROE 還能有三成以上。</p>
+<div class="mck-zh-chart" data-chart="x4t9h2mf"></div>
 <h2 id="sec-2">2. 為什麼這一次，銀行沒有 15 年寬限期了？</h2>
 <p>過去二十年，銀行業在網路與智慧型手機浪潮裡總是走得比零售、媒體慢，卻沒出大事，背後有一個結構性的保護傘——報告稱之為<strong>「技術寬限期悖論（grace period paradox）」</strong>。</p>
 <p>在傳統銀行裡，貢獻最多營收與獲利的是 55 歲以上的高價值客群；這群人數位化速度同樣偏慢，讓銀行可以從容地花 <strong>15 年</strong>才讓 45% 的美國勞動人口轉進數位銀行。但這個緩衝帶把銀行拖進另一個成本泥淖：實體分行只收掉兩到三成，電話客服、網銀、App、AI 聊天機器人卻一層層疊上去。結果美國銀行業的科技支出高於接下來四個產業的總和，2010 至 2022 年的全要素生產力（TFP）卻排在所有產業後段班。</p>
-<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-grace-period-zh-mobile.svg"><img src="images/fig-grace-period-zh.svg" alt="寬限期消失：為什麼銀行這次不能慢慢跟進？" width="1100" height="610" loading="lazy" style="--ar-d:1100/610;--ar-m:720/965" tabindex="0" role="button" aria-label="放大圖片：寬限期消失：為什麼銀行這次不能慢慢跟進？"></picture><figcaption>圖：數位銀行花 15 年才達成的滲透率，生成式 AI 在兩年內跨世代普及，且 74% 金融 AI 用戶會使用外部通用模型（自家聊天機器人為 37%）。</figcaption></figure>
+<div class="mck-zh-chart" data-chart="k3r8v5ny"></div>
 <p><strong>這一次沒有寬限期了。</strong>生成式 AI 只花兩年就讓 45% 的美國勞動人口採用（2025 年升至 55%），而且年長族群與年輕族群幾乎同步上車。歐洲 2025 年零售銀行調查（n=21,000）也顯示，Fintech 在淨滿意度領先傳統銀行 24 個百分點（39 vs. 15），連長期被銀行視為護城河的「信任分數」也被以 8.3 比 7.9 反超。</p>
 <h2 id="sec-3">3. 客戶還在銀行開戶，做決定的已經是外部 AI</h2>
 <figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/illustration-agent-intermediary-9x16.webp"><img src="images/illustration-agent-intermediary-16x9.webp" alt="外部 AI 代理站在客戶與銀行之間" width="1664" height="936" loading="lazy" style="--ar-d:1664/936;--ar-m:936/1664" tabindex="0" role="button" aria-label="放大圖片：外部 AI 代理站在客戶與銀行之間"></picture><figcaption>圖：當外部 AI 代理站在客戶與銀行之間接手比較與決策，傳統金庫正退居背景的資金軌道。</figcaption></figure>
 <p>麥肯錫在 2026 年 6 月針對 13 國、46,000 名零售銀行客戶做的調查，直接畫出入口轉移的幅度：</p>
+<div class="mck-zh-chart" data-chart="b4n8w3ct"></div>
 <ul><li>92% 受訪者知道生成式 AI，<strong>23% 已經用來處理銀行與理財問題</strong>。</li><li>在這群用 AI 處理財務的人裡面，<strong>74% 直接使用 ChatGPT、Claude 或 Gemini</strong>，是銀行自家聊天機器人（37%）的兩倍。</li><li>在受訪的 AI 使用者裡，<strong>72% 願意授權 AI 代理執行至少一項金融任務</strong>，但大多數人希望代理「動手前先詢問」，且<strong>把自動授權上限壓在 500 美元</strong>。</li><li><strong>信任還在，但耐心有限</strong>：在 AI 使用者當中，62% 仍優先想用主往來銀行提供的 AI 工具；不過約半數坦言，如果自家銀行的 AI 不夠好用，就會改用第三方金融 App。</li></ul>
 <aside class="note"><p>重點：交易最終還是回到銀行帳上結算，但決定「買哪張保單、錢放哪個帳戶」的對話，正在銀行系統外面發生。</p></aside>
 <p>這直接打中銀行最依賴的利潤池。全球零售銀行約有六成營收來自淨利息收入，過去全靠客戶「懶得天天比利率」的惰性紅利；但 AI 代理能即時監測餘額、自動把閒錢掃進高息帳戶，繳費前再自動撥回支票帳戶。報告引述前一年模型指出，只要 <strong>5% 到 10%</strong> 的支票存款因此搬動，全產業存款獲利就可能掉 <strong>20%</strong>。</p>
@@ -463,20 +535,38 @@ body.night .gh-ui,
 <ul><li><strong>W（Walls 權限牆）</strong>：嚴格區分讀取與寫入權限，讀帳可以自動做，動撥資金或高風險變更必須等人類簽核。</li><li><strong>O（Observability &amp; orchestration 可觀測與協調）</strong>：每一次代理執行都要留下完整日誌與可重播軌跡，中央控制台隨時能限流或復原。</li><li><strong>R（Responsible &amp; resilient AI 負責任與韌性 AI）</strong>：輸入與輸出皆經合規、偏誤與安全檢核，一旦控制失效立即切回安全備援。</li><li><strong>T（Tokenomics 經濟治理）</strong>：每條工作流按 token、模型與工具呼叫計價，在品質達標的前提下路由到最省成本的模型。</li><li><strong>H（Hallucination control 幻覺控制）</strong>：輸出前對照核准來源檢查，找不到依據與引用的回答一律攔截不放行。</li></ul>
 <h2 id="sec-6">6. 三速組織與資本配置的四個槓桿</h2>
 <p>銀行不可能、也不該把所有部門都推到新創的速度。報告從 2016–2025 年全球近 30 萬項金融產品整理出的趨勢顯示，銀行與 Fintech 約 <strong>70%</strong> 的新點子集中在熱門領域，其中約 <strong>10%</strong> 屬於動能高、滲透低且實績有限的區間，AI 與數位資產明顯偏在這一塊——如果用同一套節奏管核心帳務與高風險實驗，不是拖死創新，就是燒掉核心穩定性。</p>
-<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-multispeed-capital-zh-mobile.svg"><img src="images/fig-multispeed-capital-zh.svg" alt="三速組織與主動資本配置溢價（2025 → 2028）" width="1100" height="610" loading="lazy" style="--ar-d:1100/610;--ar-m:720/975" tabindex="0" role="button" aria-label="放大圖片：三速組織與主動資本配置溢價（2025 → 2028）"></picture><figcaption>圖：銀行應依不確定性分拆為三種運行速度，並靠主動資本配置在 2028 年爭取額外 1.4 個百分點 ROE 溢價。</figcaption></figure>
+<div class="mck-zh-chart" data-chart="p6w2c9ha"></div>
 <p>因此，銀行需要<strong>「三速組織（Multispeed Banking）」</strong>：</p>
 <ul><li><strong>Fast（日常業務，報告預期成功率 &gt;90%）</strong>：核心系統現代化、客服與營運副駕，直接嵌進既有流程與合規框架內加速。</li><li><strong>Faster（孵化與加速器，預期成功率約 50%）</strong>：獨立戰情室與外部結盟，開發嵌入式金融、Agentic 商務、AI 理財顧問與代幣化商品，失敗就快速止血。</li><li><strong>Fastest（種子與研發，預期成功率約 20%）</strong>：在核心正式環境護城河之外的沙盒內進行小額多案押注，探索自主金融、主權 LLM、智慧合約與量子計算應用。</li></ul>
 <p>而在業務全面 AI 化的同時，第 3 章認為，有件事銀行能做、也該做得比 AI 新創好：<strong>資本管理</strong>。</p>
+<div class="mck-zh-chart" data-chart="u9p6w3rb"></div>
 <p>過去十年，全球銀行業 ROE 從 10% 升到 13%，營收與成本改善貢獻了 2.0 個百分點，風險密度下降貢獻 1.8 個百分點，提高資本比率則拖累 1.2 個百分點。</p>
 <p>但接下來，監管與 AI 正在重寫各產品線的風險報酬結構。麥肯錫估算，2025 到 2028 年，全球銀行業平均 ROE 光靠產業與監管順風，就有機會升至 <strong>15.3%</strong>（+2.3 個百分點）；而透過以下四個槓桿主動管理資本的銀行，可望再多拿 <strong>1.4 個百分點 ROE 溢價，達到 16.7%</strong>（報告預估區間為 15–18%）：</p>
 <ol class="takeaways"><li>修正既有投組的風險權數資產（RWA）精準度。</li><li>新承作透過定價與結構化內建資本效率。</li><li>主動把資本輪動到高報酬產品與區域。</li><li>用 AI 工具擴大報酬率。</li></ol>
 <p>主要市場裡只有英國預期下滑，而這筆溢價足以把跌幅補回來。</p>
+<details class="gh-section" style="margin:22px 0">
+<summary class="gh-section-head">
+<div class="gh-sec-main">
+<span class="gh-sec-title">📊 展開第 3 章其餘 6 張資本配置與風險密度互動圖表（Exhibit 2, 4, 5, 7, 8, 10）</span>
+<span class="gh-sec-sub">2015–25 ROE 瀑布圖、各產品線 NRoRWA 差距、風險密度離散度、2028 效率前緣與主動報酬對照</span>
+</div>
+<span class="gh-sec-badge">6 張互動圖</span>
+</summary>
+<div style="margin-top:14px">
+<div class="mck-zh-chart" data-chart="gb3rw07k"></div>
+<div class="mck-zh-chart" data-chart="gb3d4k7x"></div>
+<div class="mck-zh-chart" data-chart="gb4rq8x2"></div>
+<div class="mck-zh-chart" data-chart="gb5sl3k9"></div>
+<div class="mck-zh-chart" data-chart="gb7bx4m9"></div>
+<div class="mck-zh-chart" data-chart="gb8pp3m1"></div>
+</div>
+</details>
 <h2 id="sec-7">7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）</h2>
 <p>這份完整報告於 2026 年 11 月 17 日發布後不到一個月，市場與監理端有兩件事和報告的提醒對得上：</p>
 <ol class="takeaways"><li><strong>支付基建迅速接軌「代理商業」</strong>：主要卡組織與支付平台已把重心從研究轉向基礎建設——Visa 透過 <a href="https://usa.visa.com/about-visa/newsroom/press-releases.html" target="_blank" rel="noopener noreferrer">Visa Intelligent Commerce</a> 與 Agentic Ready 計畫讓發卡、收單與商戶測試代理發起的交易驗證與代幣化，Stripe 與 Mastercard、OpenAI 也相繼推進代理金流與錢包授權架構。</li><li><strong>監理機關開始徵詢意見</strong>：2026 年 12 月 3 日，<a href="https://www.dfs.ny.gov/industry_guidance/industry_letters" target="_blank" rel="noopener noreferrer">紐約州金融服務署（NYDFS）</a>正式發布面向消費者的 Agentic AI 徵詢意見書（<em>Request for Information Regarding Consumer-Facing Agentic AI</em>），公開徵求意見至 2027 年 2 月 16 日，要求受監理機構針對代理誤判或未經授權交易的責任歸屬、消費者授權驗證與網路安全防護提出回饋。</li></ol>
 <h2 id="sec-8">8. 延伸對照：對照台灣金融與資安合規實務</h2>
 <p>把麥肯錫這份報告拉回台灣的金融與資安現場，兩個結構對照特別值得注意：</p>
-<ul><li><strong>台灣在區域座標上的機會與壓力</strong>：從 11 月版的〈2026 全球銀行業區域業務模式圖〉來看，台灣約 43% 去中介度與約 0.8% 核心成本率，代表台灣銀行業底盤精簡、表外財富管理比重在東亞並不低。一旦外部通用 AI（ChatGPT／Claude／Gemini）或跨國數位平台開始替台灣用戶比價定存、換匯、信用卡回饋甚至基金費用，這群已經習慣做表外理財的客群，轉移門檻可能不高；不過這次消費者調查的 13 國不含台灣，實際轉換率仍待本地觀察。</li><li><strong>WORTH 控制平面與金管會 2026/10 諮詢文件有幾處相通</strong>：其實台灣監理端走得並不慢——<a href="https://www.fsc.gov.tw/ch/index.jsp" target="_blank" rel="noopener noreferrer">金管會於 2026 年 10 月 13 日發布《金融業運用代理AI安全諮詢文件》</a>徵求外界意見，核心方向與麥肯錫 WORTH 恰好互相呼應：</li></ul>
+<ul><li><strong>台灣在區域座標上的機會與壓力</strong>：從 11 月版的〈2026 全球銀行業區域業務模式圖〉來看，台灣去中介程度達 44.3%、核心成本率僅 0.79%，代表台灣銀行業底盤精簡、表外財富管理比重在東亞並不低。一旦外部通用 AI（ChatGPT／Claude／Gemini）或跨國數位平台開始替台灣用戶比價定存、換匯、信用卡回饋甚至基金費用，這群已經習慣做表外理財的客群，轉移門檻可能不高；不過這次消費者調查的 13 國不含台灣，實際轉換率仍待本地觀察。</li><li><strong>WORTH 控制平面與金管會 2026/10 諮詢文件有幾處相通</strong>：其實台灣監理端走得並不慢——<a href="https://www.fsc.gov.tw/ch/index.jsp" target="_blank" rel="noopener noreferrer">金管會於 2026 年 10 月 13 日發布《金融業運用代理AI安全諮詢文件》</a>徵求外界意見，核心方向與麥肯錫 WORTH 恰好互相呼應：</li></ul>
 <p>1. <strong>把代理 AI 視為「具行動能力的非人類身分」</strong>：對應 WORTH 的 <code>Walls</code> 與 <code>Observability</code>，參考零信任原則（不預設信任、持續驗證、最小權限、全程可追溯）。 2. <strong>三軸風險分級採「就高不就低」</strong>：從「資料敏感度」「動作影響」「能力邊界／可擴散性」三個維度定級。筆者的做法建議是：把報告裡的「消費者多數希望自動授權停在 500 美元」放進這套分級來看——唯讀查詢與草擬分析可放在低風險區；一旦代理要跨系統呼叫工具、改動資料或觸發金流，就必須拉高到強制人工覆核與獨立監控的高風險層級。</p>
 <p>台灣金融機構接下來得練的是：流程改快之後，零信任和追溯紀錄還守得住。</p>
 <div class="gh-ui" id="gh-top">
@@ -615,6 +705,632 @@ body.night .gh-ui,
     if(e.key==='Tab'){e.preventDefault();btn.focus();}
   });
 })();
+</script>
+<script data-polish>
+(function() {
+  var D = {"g7q4m2xe": {"enclosure": {"we": "M522.63,181.95c-48.74,7-144.81,23.59-173.05,60.53-43.52,56.92-31.66,152.97,41.02,197.57,73.61,45.17,135.62,49.62,227.45,30.42,66.64-26.3,51.14-34.27,62.24-85.93,13.54-63.03-6.33-149.19-38.86-171.41-37.23-25.42-72.59-35.44-118.79-31.19Z", "see": "M236.11,670.35c-13.28,85.7,94.18,69.68,150.02,39.05,103.29-56.64,154.23-113.93,181-216.98,5.7-21.94-3.13-40.81-22.24-52.36-26.7-36.76-117.25-39.5-163.88-41.39-50.72-2.05-80.25,77.86-94.85,120.6-18.66,46.15-42.39,102.93-50.05,151.09Z", "latam": "M268.14,272.14c-79.03-24.34-151.11,35-161.37,104.87-8.07,54.97-4.61,177.58,5.25,236.59,4.89,29.26,47.93,35.33,63.83,27.96,45.88-21.27,18.04-126.38,115.71-195.88,38.05-40.42,120.59-35.88,131.53-89.38,5.35-26.19-119.09-72.48-138.93-77.9,0,0-16.02-6.27-16.02-6.27Z", "na": "M319.75,145.95c-24.06,6.8-45.54,31.74-13.12,42.88,0,0,21.34,14.6,26.21,20.62,24.54,30.33,64.71,49.6,97.98,74.37,9.51,7.08,29.27,4.6,39.28,0,24.76-11.36,21.49-33.05,16.34-53.43-7.14-12.3-48.45-57.76-61.01-68.15-19.9-16.45-65.39-22.62-105.68-16.28Z", "eap": "M606.69,364.35c-30.42,2.01-58.5,8.39-88.76,26.24-28.95,17.07-38.54,20.87-22.25,48.5,20.72,14.56,65.13,48.78,80.45,66.73,11.65,10.35,27.51,19.74,45.75,20.74,14.34.51,36.85,1.43,47.49-8.57,18.56-34.2,19.65-90.62,5.64-125.87-11.5-29.65-35.17-29.15-68.32-27.76Z", "gcc": "M569.88,548.11c-15.53,26.47-77.54,88.73-63.93,109.23,0,0,26.37,18.8,26.37,18.8,24.66,17.69,99.9,27.17,121.2,2.3,7.57-8.83,27.1-53.67,23.17-76.87-.72-14.52-2.65-46.97-17.7-56.6-16.78-10.74-68.04-20.17-89.11,3.14Z"}, "regions": [{"key": "na", "name": "北美", "color": "#7a7770"}, {"key": "latam", "name": "拉丁美洲", "color": "#2c5ea8"}, {"key": "we", "name": "西歐、澳紐", "color": "#1f8ac0"}, {"key": "eap", "name": "東亞及太平洋", "color": "#984b33"}, {"key": "see", "name": "歐亞非部分國家", "color": "#2d8a7e"}, {"key": "gcc", "name": "海灣合作委員會", "color": "#222220"}], "data": [{"en": "US", "zh": "美國", "x": 2.241, "y": 71.98, "r": "na", "solo": false}, {"en": "Canada", "zh": "加拿大", "x": 1.549, "y": 60.13, "r": "na", "solo": false}, {"en": "Brazil", "zh": "巴西", "x": 2.846, "y": 56.18, "r": "latam", "solo": false}, {"en": "Chile", "zh": "智利", "x": 1.879, "y": 47.32, "r": "latam", "solo": false}, {"en": "Colombia", "zh": "哥倫比亞", "x": 2.825, "y": 36.7, "r": "latam", "solo": false}, {"en": "Mexico", "zh": "墨西哥", "x": 3.772, "y": 44.27, "r": "latam", "solo": false}, {"en": "Peru", "zh": "秘魯", "x": 3.504, "y": 17.47, "r": "latam", "solo": false}, {"en": "Australia", "zh": "澳洲", "x": 1.091, "y": 51.42, "r": "we", "solo": false}, {"en": "Belgium", "zh": "比利時", "x": 1.031, "y": 41.73, "r": "we", "solo": false}, {"en": "Denmark", "zh": "丹麥", "x": 0.724, "y": 42.1, "r": "we", "solo": false}, {"en": "Finland", "zh": "芬蘭", "x": 0.887, "y": 59.63, "r": "we", "solo": false}, {"en": "France", "zh": "法國", "x": 1.236, "y": 40.16, "r": "we", "solo": false}, {"en": "Germany", "zh": "德國", "x": 1.14, "y": 45.58, "r": "we", "solo": false}, {"en": "Ireland", "zh": "愛爾蘭", "x": 1.466, "y": 38.1, "r": "we", "solo": false}, {"en": "Italy", "zh": "義大利", "x": 1.535, "y": 47.78, "r": "we", "solo": false}, {"en": "Netherlands", "zh": "荷蘭", "x": 1.185, "y": 58.82, "r": "we", "solo": false}, {"en": "New Zealand", "zh": "紐西蘭", "x": 1.55, "y": 54, "r": "we", "solo": false}, {"en": "Norway", "zh": "挪威", "x": 0.819, "y": 38.23, "r": "we", "solo": false}, {"en": "Sweden", "zh": "瑞典", "x": 0.98, "y": 66.06, "r": "we", "solo": false}, {"en": "Switzerland", "zh": "瑞士", "x": 1.581, "y": 59.73, "r": "we", "solo": false}, {"en": "UK", "zh": "英國", "x": 1.184, "y": 48.6, "r": "we", "solo": false}, {"en": "China", "zh": "中國", "x": 0.589, "y": 28.76, "r": "eap", "solo": false}, {"en": "Hong Kong", "zh": "香港", "x": 0.986, "y": 35.51, "r": "eap", "solo": false}, {"en": "Japan", "zh": "日本", "x": 0.621, "y": 39.43, "r": "eap", "solo": false}, {"en": "South Korea", "zh": "南韓", "x": 1.183, "y": 38.32, "r": "eap", "solo": false}, {"en": "Malaysia", "zh": "馬來西亞", "x": 1.119, "y": 40.65, "r": "eap", "solo": false}, {"en": "Singapore", "zh": "新加坡", "x": 0.982, "y": 37.78, "r": "eap", "solo": false}, {"en": "Taiwan", "zh": "台灣", "x": 0.787, "y": 44.3, "r": "eap", "solo": false}, {"en": "Austria", "zh": "奧地利", "x": 1.629, "y": 32.27, "r": "see", "solo": false}, {"en": "Czechia", "zh": "捷克", "x": 1.09, "y": 21.79, "r": "see", "solo": false}, {"en": "India", "zh": "印度", "x": 2.226, "y": 37.28, "r": "see", "solo": false}, {"en": "Indonesia", "zh": "印尼", "x": 2.664, "y": 19.4, "r": "see", "solo": false}, {"en": "Morocco", "zh": "摩洛哥", "x": 1.783, "y": 27.84, "r": "see", "solo": false}, {"en": "Philippines", "zh": "菲律賓", "x": 2.512, "y": 9.33, "r": "see", "solo": false}, {"en": "Poland", "zh": "波蘭", "x": 1.899, "y": 17.95, "r": "see", "solo": false}, {"en": "Portugal", "zh": "葡萄牙", "x": 1.359, "y": 22.9, "r": "see", "solo": false}, {"en": "Romania", "zh": "羅馬尼亞", "x": 2.364, "y": 29.17, "r": "see", "solo": false}, {"en": "Russia", "zh": "俄羅斯", "x": 1.7, "y": 13, "r": "see", "solo": false}, {"en": "Slovakia", "zh": "斯洛伐克", "x": 1.065, "y": 36.01, "r": "see", "solo": false}, {"en": "Slovenia", "zh": "斯洛維尼亞", "x": 1.919, "y": 23.01, "r": "see", "solo": false}, {"en": "Spain", "zh": "西班牙", "x": 1.331, "y": 30.73, "r": "see", "solo": false}, {"en": "Türkiye", "zh": "土耳其", "x": 2.766, "y": 2.3, "r": "see", "solo": false}, {"en": "Qatar", "zh": "卡達", "x": 0.728, "y": 22.49, "r": "gcc", "solo": false}, {"en": "Saudi Arabia", "zh": "沙烏地阿拉伯", "x": 0.99, "y": 9.5, "r": "gcc", "solo": false}, {"en": "UAE", "zh": "阿聯", "x": 0.964, "y": 11.88, "r": "gcc", "solo": false}, {"en": "South Africa", "zh": "南非", "x": 2.819, "y": 61.88, "r": "out", "solo": true}, {"en": "Vietnam", "zh": "越南", "x": 1.132, "y": 5.14, "r": "out", "solo": true}]}, "x4t9h2mf": {"named": [{"n": "Wio", "ax": 23.905, "ay": 113, "x": 24, "y": 113, "per": "2023–25"}, {"n": "微眾銀行 (WeBank)", "ax": 20.42, "ay": 60.652, "x": 20, "y": 61, "per": "2016–20"}, {"n": "Revolut", "ax": 33.007, "ay": 50, "x": 33, "y": 50, "per": "2021–25"}, {"n": "Nubank", "ax": 37.088, "ay": 38.999, "x": 37, "y": 39, "per": "2021–25"}, {"n": "Wise", "ax": 17.005, "ay": 30.999, "x": 17, "y": 31, "per": "2021–25"}, {"n": "Robinhood", "ax": 70.013, "ay": 9.999, "x": 70, "y": 10, "per": "2021–24"}], "peers": [[-4.298, 10.999], [2.734, 1], [3.424, 2], [9.443, 3.999], [-8.167, 1], [-3.908, 18.998], [2.302, -6], [11.884, 7], [1.402, 8], [-4.898, 10.999], [4.504, 9], [7.824, 15], [6.404, 1], [3.602, 13.001], [2.702, 8], [-0.037, -3.001], [0.903, 7], [7.503, 7], [8.673, 9], [1.503, 9], [9.413, 1], [-1.997, 9], [14.145, 3.999], [-0.118, 11.998], [-3.377, -8.002], [-5.399, 0], [9.304, 7], [1.402, 2.999], [5.353, -1.002], [6.203, 13.001], [3.944, 2], [-4.598, 6.001], [3.302, 11.998], [4.403, 10.999], [-2.197, 9.999], [-2.499, 7], [0.643, 2.999], [-7.398, -4.001], [13.304, 30], [-6.089, -9.002], [4.403, 13.001], [-4.197, 8], [-2.297, 0], [2.503, 3.999], [1.304, 3.999], [8.113, 8], [-0.838, 2], [6.704, 3.999], [12.083, 10.999], [2.052, 8], [0.402, 4.998], [1.402, 4.998], [7.004, 6.001], [-0.018, 4.998], [1.524, 1], [-1.637, 3.999], [2.023, 1], [4.433, 10.999], [2.002, 8], [-0.838, 2], [-1.328, 3.999], [-0.718, 2], [-0.538, 4.998], [-0.318, 1], [-1.077, 2], [-2.067, 2.999], [-1.507, 2], [-1.878, 2], [-0.838, 2], [-0.817, 2.999], [-1.597, -1.002], [6.834, 6.001], [5.104, 7], [0.423, 2.999], [3.204, 0], [-0.127, 8], [5.523, -1.002], [4.804, 2], [2.604, 4.998], [8.004, 9], [3.904, 2], [1.612, 13.001], [0.184, 4.998], [-1.408, 1], [2.604, 9], [9.304, 11.998], [-12.408, 0], [-1.098, 14], [8.944, -8.002], [8.034, 2.999], [9.703, 10.999], [4.602, 2.999], [-3.799, 7], [8.103, -3.001], [-0.297, 4.998], [3.204, 10.999], [-2.799, 7], [2.023, 4.998], [-8.298, 0], [1.903, 3.999], [3.302, 7], [2.604, 9.999], [0.993, 6.001], [-1.597, 1], [-0.148, 7], [6.503, 10.999], [-1.098, -2.002], [7.553, -3.001], [3.504, 2.999], [1.603, 9.999], [3.103, 9.999], [1.394, 2], [4.902, 11.998], [-1.597, 2], [5.624, 8], [6.704, 10.999], [-1.897, 9], [-1.979, 2], [3.904, 16.999], [5.903, 9], [-6.397, 0], [2.593, 2], [-0.097, 6.001], [-0.397, 1], [-0.347, 1], [4.623, -3.001], [2.702, 1], [1.503, 0], [1.803, 3.999], [2.604, 0], [1.004, 1], [0.603, 9], [2.514, 2.999], [3.103, 20.001], [0.542, 8], [5.154, 2], [1.004, -1.002], [1.503, 1], [-1.798, 18.998], [-0.427, 7], [-12.44, -4.001], [13.344, -1.002], [0.523, 3.999], [0.263, 7], [12.524, 8], [2.782, 3.999]]}, "k3r8v5ny": [{"n": "55 歲以上", "x": 30, "y": 45, "rev": 449, "ax": 29.233, "ay": 44.839, "color": "#984b33"}, {"n": "45–54 歲", "x": 55, "y": 20, "rev": 169, "ax": 54.458, "ay": 19.793, "color": "#2c5ea8"}, {"n": "35–44 歲", "x": 66, "y": 18, "rev": 169, "ax": 66.264, "ay": 18.452, "color": "#2d8a7e"}, {"n": "35 歲以下", "x": 76, "y": 17, "rev": 187, "ax": 75.744, "ay": 17.021, "color": "#5b4275"}], "b4n8w3ct": [{"zh": "全球平均", "aware": 92, "use": 58, "banking": 23, "sample": null, "avg": true}, {"zh": "印度", "aware": 95, "use": 81, "banking": 53, "sample": 2500, "avg": false}, {"zh": "巴西", "aware": 96, "use": 72, "banking": 36, "sample": 2700, "avg": false}, {"zh": "墨西哥", "aware": 94, "use": 70, "banking": 35, "sample": 2900, "avg": false}, {"zh": "西班牙", "aware": 95, "use": 62, "banking": 26, "sample": 3300, "avg": false}, {"zh": "英國", "aware": 94, "use": 57, "banking": 25, "sample": 3700, "avg": false}, {"zh": "澳洲", "aware": 94, "use": 57, "banking": 23, "sample": 3600, "avg": false}, {"zh": "美國", "aware": 92, "use": 55, "banking": 20, "sample": 4000, "avg": false}, {"zh": "義大利", "aware": 93, "use": 54, "banking": 20, "sample": 4000, "avg": false}, {"zh": "加拿大", "aware": 92, "use": 53, "banking": 18, "sample": 4000, "avg": false}, {"zh": "荷蘭", "aware": 91, "use": 55, "banking": 18, "sample": 3900, "avg": false}, {"zh": "葡萄牙", "aware": 95, "use": 67, "banking": 16, "sample": 3200, "avg": false}, {"zh": "法國", "aware": 88, "use": 48, "banking": 15, "sample": 4500, "avg": false}, {"zh": "德國", "aware": 87, "use": 50, "banking": 13, "sample": 4400, "avg": false}], "p6w2c9ha": [{"speed": "Fast（日常業務）", "level": "熟悉／漸進式", "rate": ">90%", "color": "#2d5a4f", "desc": "專注 ROI 明確且經實證的用例，透過敏捷小組嵌入核心流程並全行擴展，低風險、高執行確定性。", "items": ["數位資產基礎應用", "代理式營運（客服與作業副駕）", "核心系統現代化", "端到端客戶旅程優化", "全通路服務"]}, {"speed": "Faster（孵化與加速）", "level": "陌生／策略性", "rate": "~50%", "color": "#cc785c", "desc": "獨立戰情室、孵化器與加速器，在類創投節奏下於核心外快速測試新商業模式，串接外部夥伴並建立規模化路徑。", "items": ["AI 人生財務顧問", "代理式商業（Agentic commerce）", "代理對代理交易", "銀行公用事業化", "次世代代幣化", "訂閱／生活風格金融", "智慧支付軌道"]}, {"speed": "Fastest（種子／研發）", "level": "高度不確定／突破性", "rate": "~20%", "color": "#5b4275", "desc": "以小額種子資金進行實驗室測試與多案押注，失敗率高，但少數突破性成功足以改寫銀行架構。", "items": ["自主金融（Autonomous finance）", "量子計算金融應用", "無感生物辨識支付", "全原生 AI 銀行模式", "全球跨產業平台", "主權大型語言模型", "智慧合約"]}], "u9p6w3rb": {"base": 13.0, "passive": 15.3, "active": 16.7, "passiveDelta": "+2.3 pp（區間 1.0–3.5 pp）", "activeDelta": "+1.4 pp（區間 1.0–1.5 pp）"}, "gb3rw07k": [{"label": "2015 年 ROE", "type": "total", "val": 10.0}, {"label": "提高資本比率", "type": "dec", "delta": -1.2}, {"label": "降低風險密度", "type": "inc", "delta": 1.8}, {"label": "降低備抵呆帳", "type": "inc", "delta": 0.3}, {"label": "營收與成本改善", "type": "inc", "delta": 2.0}, {"label": "2025 年 ROE", "type": "total", "val": 13.0}], "gb3d4k7x": {"regions": [{"k": "uk", "n": "英國"}, {"k": "eu", "n": "歐洲"}, {"k": "jp", "n": "日本"}, {"k": "ca", "n": "加拿大"}], "products": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "data": {"consumer": {"uk": [0.1, 0.8, 0.9], "eu": [-0.6, 1.1, 0.4], "jp": [-1.3, 2, 0.7], "ca": [-0.6, 1.1, 0.5]}, "mortgages": {"uk": [-0.8, 1, 0.2], "eu": [-0.9, 1.3, 0.4], "jp": [-1, 1.6, 0.7], "ca": [-0.5, 2.5, 2.1]}, "wholesale": {"uk": [-0.7, 0.5, -0.3], "eu": [-0.6, 0.8, 0.2], "jp": [-1.5, 0.9, -0.6], "ca": [-0.5, 0.3, -0.2]}, "wealth": {"uk": [-2.6, 2.8, 0.1], "eu": [-2.2, 2.1, -0.1], "jp": [-2.6, 1.5, -1], "ca": [-2.3, 2.7, 0.4]}, "trading": {"uk": [-2, 2.5, 0.4], "eu": [-1.8, 1.9, 0.1], "jp": [-2.3, 1.5, -0.8], "ca": [-2.3, 2.5, 0.1]}}}, "gb4rq8x2": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "sectors": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "index": {"consumer": {"q1": [-7, -3, -34, -28, -10], "q3": [20, 7, 35, 42, 4]}, "mortgages": {"q1": [-11, -13, -45, -30, -8], "q3": [13, 29, 53, 26, 8]}, "wholesale": {"q1": [-4, -11, -25, -32, -18], "q3": [11, 19, 24, 53, 5]}, "wealth": {"q1": [-6, -4, -22, -1, -17], "q3": [5, 14, 14, 4, 19]}, "trading": {"q1": [-8, -14, -29, -16, -5], "q3": [9, 36, 49, 23, 0]}}, "avg": {"consumer": [85, 63, 49, 23, 48], "mortgages": [48, 23, 19, 15, 16], "wholesale": [73, 54, 48, 29, 63], "wealth": [1, 2, 1, 3, 4], "trading": [32, 22, 21, 22, 19]}}, "gb5sl3k9": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "sectors": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "data": {"consumer": {"a": [85, 63, 49, 23, 48], "b": [79, 62, 49, 23, 48]}, "mortgages": {"a": [48, 23, 19, 15, 16], "b": [38, 23, 19, 15, 16]}, "wholesale": {"a": [73, 54, 48, 29, 63], "b": [64, 63, 48, 29, 63]}, "trading": {"a": [32, 22, 21, 22, 19], "b": [37, 27, 24, 22, 19]}, "wealth": {"a": [1.1, 1.9, 0.8, 3.3, 4.1], "b": [0.9, 2.2, 0.8, 3.3, 4.1]}}}, "gb7bx4m9": {"markets": ["美國", "英國", "歐洲", "日本", "加拿大"], "products": ["消費金融", "零售房貸", "企業與批發金融", "財富與資產管理", "交易資產與衍生品"], "rows": [{"p": 0, "m": 0, "ax": 85, "ay": 2.6, "az": 1849, "bx": 79.3, "by": 3, "bz": 1708}, {"p": 0, "m": 1, "ax": 63, "ay": 3, "az": 287, "bx": 61.7, "by": 3.8, "bz": 323}, {"p": 0, "m": 2, "ax": 49, "ay": 2.5, "az": 969, "bx": 48.6, "by": 3.3, "bz": 1118}, {"p": 0, "m": 3, "ax": 23, "ay": 2.7, "az": 257, "bx": 23.4, "by": 4, "bz": 287}, {"p": 0, "m": 4, "ax": 48, "ay": 2.6, "az": 341, "bx": 48.3, "by": 3, "bz": 314}, {"p": 1, "m": 0, "ax": 48, "ay": 1.7, "az": 964, "bx": 38.1, "by": 2.1, "bz": 756}, {"p": 1, "m": 1, "ax": 23, "ay": 1.9, "az": 572, "bx": 22.7, "by": 2.2, "bz": 644}, {"p": 1, "m": 2, "ax": 19, "ay": 2.1, "az": 1272, "bx": 19.3, "by": 2.7, "bz": 1459}, {"p": 1, "m": 3, "ax": 15, "ay": 2.4, "az": 77, "bx": 15.1, "by": 2.5, "bz": 86}, {"p": 1, "m": 4, "ax": 16, "ay": 3.8, "az": 277, "bx": 16.2, "by": 3.7, "bz": 258}, {"p": 2, "m": 0, "ax": 73, "ay": 2.1, "az": 3595, "bx": 63.9, "by": 2.8, "bz": 3122}, {"p": 2, "m": 1, "ax": 54, "ay": 2.2, "az": 618, "bx": 63.3, "by": 1.9, "bz": 833}, {"p": 2, "m": 2, "ax": 48, "ay": 2.3, "az": 5707, "bx": 47.7, "by": 2.4, "bz": 6779}, {"p": 2, "m": 3, "ax": 29, "ay": 1.5, "az": 1528, "bx": 29, "by": 1.6, "bz": 1706}, {"p": 2, "m": 4, "ax": 63, "ay": 1.9, "az": 1214, "bx": 62.7, "by": 2.1, "bz": 1133}, {"p": 3, "m": 0, "ax": 1.1, "ay": 3.4, "az": 923, "bx": 0.9, "by": 4, "bz": 813}, {"p": 3, "m": 1, "ax": 1.9, "ay": 3.5, "az": 331, "bx": 2.2, "by": 3.2, "bz": 259}, {"p": 3, "m": 2, "ax": 0.8, "ay": 3.3, "az": 330, "bx": 0.8, "by": 3.6, "bz": 291}, {"p": 3, "m": 3, "ax": 3.3, "ay": 2.3, "az": 530, "bx": 3.3, "by": 2.5, "bz": 519}, {"p": 3, "m": 4, "ax": 4.1, "ay": 3.8, "az": 222, "bx": 4.1, "by": 4, "bz": 216}, {"p": 4, "m": 0, "ax": 32, "ay": 2.5, "az": 2090, "bx": 36.7, "by": 3, "bz": 3009}, {"p": 4, "m": 1, "ax": 22, "ay": 2.9, "az": 481, "bx": 26.5, "by": 3.2, "bz": 889}, {"p": 4, "m": 2, "ax": 21, "ay": 2.7, "az": 455, "bx": 24.5, "by": 3, "bz": 748}, {"p": 4, "m": 3, "ax": 22, "ay": 1.7, "az": 442, "bx": 22.2, "by": 2.4, "bz": 612}, {"p": 4, "m": 4, "ax": 19, "ay": 2.6, "az": 154, "bx": 18.6, "by": 4.2, "bz": 154}]}, "gb8pp3m1": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "data": [{"y2025": 2.3, "passive": 3, "active": 3.2}, {"y2025": 2.8, "passive": 2.6, "active": 2.9}, {"y2025": 2.6, "passive": 2.9, "active": 3.2}, {"y2025": 1.7, "passive": 2, "active": 2.2}, {"y2025": 2.7, "passive": 2.9, "active": 3.2}]}};
+  var NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, text) {
+    var n = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k) { n.setAttribute(k, attrs[k]); });
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+  function h(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+  function isMob() { return window.innerWidth < 680; }
+
+  function makeBox(host, title, sub, foot) {
+    host.innerHTML = "";
+    var head = h("div", "mck-ch-head");
+    head.appendChild(h("div", "mck-ch-title", title));
+    if (sub) head.appendChild(h("p", "mck-ch-sub", sub));
+    host.appendChild(head);
+    var bar = h("div", "mck-ch-bar");
+    host.appendChild(bar);
+    var wrap = h("div", "mck-ch-svg-wrap");
+    host.appendChild(wrap);
+    var info = h("div", "mck-ch-info", "點擊或滑鼠移到圖表元素上，即可檢視精確數據。");
+    info.setAttribute("role", "status");
+    host.appendChild(info);
+    if (foot) host.appendChild(h("div", "mck-ch-foot", foot));
+    return { bar: bar, wrap: wrap, info: info };
+  }
+
+  // 1. g7q4m2xe: 2026 全球銀行業區域業務模式圖（47 國精確座標）
+  function render_g7q4m2xe(host) {
+    var ui = makeBox(host,
+      "2026 全球銀行業區域業務模式圖（47 國精確座標，含台灣）",
+      "縱軸：金融去中介程度（%）｜橫軸：核心銀行成本率（越往右效率越高）。點選上方群組或圓點可查看各國精確數值。",
+      "資料來源：S&P Capital IQ；McKinsey Panorama（11 月完整版 Exhibit 1，p.6）"
+    );
+    var cfg = D.g7q4m2xe;
+    var activeReg = "all";
+    var selCountry = "Taiwan";
+
+    function btn(lbl, key) {
+      var b = h("button", "mck-ch-btn" + (activeReg === key ? " active" : ""), lbl);
+      b.type = "button";
+      b.addEventListener("click", function() { activeReg = key; draw(); });
+      return b;
+    }
+    ui.bar.appendChild(btn("全部區域 (47)", "all"));
+    cfg.regions.forEach(function(r) { ui.bar.appendChild(btn(r.name, r.key)); });
+    var twBtn = h("button", "mck-ch-btn", "📍 標出台灣");
+    twBtn.type = "button";
+    twBtn.addEventListener("click", function() { activeReg = "eap"; selCountry = "Taiwan"; draw(); });
+    ui.bar.appendChild(twBtn);
+
+    function showInfo(pt) {
+      var rname = pt.solo ? "獨立離群值" : (cfg.regions.filter(function(r) { return r.key === pt.r; })[0] || {name: pt.r}).name;
+      ui.info.innerHTML = "<strong>" + pt.zh + "（" + pt.en + "）</strong>｜區域：" + rname +
+        "｜金融去中介程度：<strong>" + pt.y.toFixed(1) + "%</strong>｜核心銀行成本率：<strong>" + pt.x.toFixed(2) + "%</strong>";
+    }
+
+    function draw() {
+      Array.prototype.forEach.call(ui.bar.querySelectorAll(".mck-ch-btn"), function(b, idx) {
+        var keys = ["all"].concat(cfg.regions.map(function(r) { return r.key; })).concat(["__tw"]);
+        b.classList.toggle("active", keys[idx] === activeReg);
+      });
+      var mob = isMob();
+      var W = mob ? 360 : 860, H = mob ? 350 : 480;
+      var pl = mob ? 42 : 72, pr = mob ? 18 : 28, pt = 20, pb = mob ? 48 : 56;
+      var pw = W - pl - pr, ph = H - pt - pb;
+      function px(v) { return pl + (4.0 - v) / 4.0 * pw; }
+      function py(v) { return pt + (75.0 - v) / 75.0 * ph; }
+      var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+
+      [0, 25, 50, 75].forEach(function(v) {
+        var y = py(v);
+        svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid" }));
+        svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": mob ? 11 : 13, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+      });
+      [4, 3, 2, 1, 0].forEach(function(v) {
+        var x = px(v);
+        svg.appendChild(el("line", { x1: x, y1: pt, x2: x, y2: pt + ph, class: "mck-grid" }));
+        svg.appendChild(el("text", { x: x, y: pt + ph + 18, "font-size": mob ? 11 : 13, "text-anchor": "middle", class: "mck-muted" }, v.toFixed(1) + "%"));
+      });
+      svg.appendChild(el("text", { x: pl + pw / 2, y: H - 8, "font-size": mob ? 11.5 : 13.5, "font-weight": "600", "text-anchor": "middle" }, "核心銀行成本率（%）→ 越往右效率越高"));
+
+      var colMap = { out: "#888" };
+      cfg.regions.forEach(function(r) { colMap[r.key] = r.color; });
+
+      cfg.data.forEach(function(d) {
+        var matchReg = (activeReg === "all" || d.r === activeReg);
+        var isTw = d.en === "Taiwan";
+        var isSel = d.en === selCountry;
+        var cx = px(d.x), cy = py(d.y);
+        if (isTw) {
+          svg.appendChild(el("circle", { cx: cx, cy: cy, r: mob ? 11 : 14, fill: "none", stroke: "#cc785c", "stroke-width": 2, "stroke-dasharray": "3 3", class: matchReg ? "" : "mck-dim" }));
+        }
+        var c = el("circle", {
+          cx: cx, cy: cy, r: isSel ? (mob ? 7.5 : 9) : (mob ? 5 : 6.5),
+          fill: d.solo ? "#ffffff" : colMap[d.r],
+          stroke: d.solo ? "#666666" : "#ffffff",
+          "stroke-width": isSel ? 2.5 : 1.5,
+          class: "mck-hit" + (matchReg ? "" : " mck-dim"),
+          tabindex: "0", role: "button",
+          "aria-label": d.zh + " 去中介 " + d.y + "% 成本率 " + d.x + "%"
+        });
+        function pick() { selCountry = d.en; showInfo(d); draw(); }
+        c.addEventListener("mouseenter", function() { showInfo(d); });
+        c.addEventListener("click", pick);
+        c.addEventListener("keydown", function(e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+        svg.appendChild(c);
+
+        if (isTw || isSel || (!mob && ["US", "Sweden", "Japan", "China", "Brazil", "UK", "Singapore", "India", "Saudi Arabia"].indexOf(d.en) >= 0 && matchReg)) {
+          svg.appendChild(el("text", {
+            x: cx + (d.x < 0.7 ? -10 : 10), y: cy + (isTw ? -10 : 4),
+            "font-size": isTw ? (mob ? 12.5 : 14) : (mob ? 11 : 12.5),
+            "font-weight": isTw || isSel ? "700" : "500",
+            "text-anchor": d.x < 0.7 ? "end" : "start",
+            fill: isTw ? "#984b33" : ""
+          }, d.zh));
+        }
+      });
+      ui.wrap.innerHTML = "";
+      ui.wrap.appendChild(svg);
+      var found = cfg.data.filter(function(d) { return d.en === selCountry; })[0];
+      if (found) showInfo(found);
+    }
+    draw();
+  }
+
+  // 2. x4t9h2mf: 六家打破常規者
+  function render_x4t9h2mf(host) {
+    var ui = makeBox(host,
+      "六家打破常規的金融機構：ROE 變化 vs. 總資產複合成長率",
+      "灰色點群為傳統同業；藍色突出點位顯示純網銀／金融科技在規模與報酬率上的突破（點選可查看個別數據）。",
+      "註：Robinhood 為 2021–24；WeBank 為 2016–20；Wio 為 2023–25；其餘為 2021–25。資料來源：年報；S&P Global"
+    );
+    ui.bar.style.display = "none";
+    var mob = isMob(), W = mob ? 360 : 860, H = mob ? 320 : 430;
+    var pl = mob ? 42 : 68, pr = 20, pt = 20, pb = 48;
+    var pw = W - pl - pr, ph = H - pt - pb;
+    function px(v) { return pl + (v + 20) / 95 * pw; }
+    function py(v) { return pt + (120 - v) / 140 * ph; }
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+    [-20, 0, 20, 40, 60, 80, 100, 120].forEach(function(v) {
+      var y = py(v);
+      svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid" }));
+      if (v % 40 === 0 || v === 0 || v === -20) svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": mob ? 11 : 12.5, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+    });
+    [-20, 0, 20, 40, 60].forEach(function(v) {
+      var x = px(v);
+      svg.appendChild(el("line", { x1: x, y1: pt, x2: x, y2: pt + ph, class: "mck-grid" }));
+      svg.appendChild(el("text", { x: x, y: pt + ph + 18, "font-size": mob ? 11 : 12.5, "text-anchor": "middle", class: "mck-muted" }, (v > 0 ? "+" : "") + v));
+    });
+    svg.appendChild(el("text", { x: pl + pw / 2, y: H - 8, "font-size": mob ? 11.5 : 13, "font-weight": "600", "text-anchor": "middle" }, "ROE 變化（百分點）"));
+    D.x4t9h2mf.peers.forEach(function(p) {
+      svg.appendChild(el("circle", { cx: px(p[0]), cy: py(p[1]), r: mob ? 3 : 4, fill: "#b5b0a8", opacity: "0.7" }));
+    });
+    D.x4t9h2mf.named.forEach(function(d) {
+      var cx = px(d.ax), cy = py(d.ay);
+      var c = el("circle", { cx: cx, cy: cy, r: mob ? 6.5 : 8, fill: "#2c5ea8", stroke: "#ffffff", "stroke-width": 2, class: "mck-hit", tabindex: "0", role: "button" });
+      function show() {
+        ui.info.innerHTML = "<strong>" + d.n + "</strong>（期間：" + d.per + "）｜ROE 變化：<strong>+" + d.x + " 個百分點</strong>｜總資產 CAGR：<strong>" + d.y + "%</strong>";
+      }
+      c.addEventListener("mouseenter", show);
+      c.addEventListener("click", show);
+      svg.appendChild(c);
+      svg.appendChild(el("text", { x: cx + (d.x > 60 ? -10 : 10), y: cy + 4, "font-size": mob ? 11 : 13, "font-weight": "700", "text-anchor": d.x > 60 ? "end" : "start", fill: "#2c5ea8" }, d.n.split(" ")[0]));
+    });
+    ui.wrap.appendChild(svg);
+    ui.info.innerHTML = "<strong>Revolut（2021–25）</strong>｜ROE 變化：<strong>+33 個百分點</strong>｜總資產 CAGR：<strong>50%</strong>（點擊其他藍點可切換比較）";
+  }
+
+  // 3. k3r8v5ny: 技術寬限期悖論氣泡圖
+  function render_k3r8v5ny(host) {
+    var ui = makeBox(host,
+      "技術寬限期悖論：美國行動銀行各年齡層採用率 vs. 營收佔比（2023）",
+      "氣泡大小代表風險成本前零售銀行營收（十億美元）。55 歲以上高價值客群過去採用慢，替銀行爭取了緩衝期。",
+      "資料來源：2023 FDIC 調查（2024-11 發布）；McKinsey Panorama（11 月完整版 Ch.1 Exhibit 4）"
+    );
+    ui.bar.style.display = "none";
+    var mob = isMob(), W = mob ? 360 : 860, H = mob ? 300 : 380;
+    var pl = mob ? 44 : 68, pr = 24, pt = 20, pb = 48;
+    var pw = W - pl - pr, ph = H - pt - pb;
+    function px(v) { return pl + v / 100 * pw; }
+    function py(v) { return pt + (50 - v) / 50 * ph; }
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+    [0, 10, 20, 30, 40, 50].forEach(function(v) {
+      var y = py(v);
+      svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid" }));
+      svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": mob ? 11 : 12.5, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+    });
+    [0, 20, 40, 60, 80, 100].forEach(function(v) {
+      var x = px(v);
+      svg.appendChild(el("line", { x1: x, y1: pt, x2: x, y2: pt + ph, class: "mck-grid" }));
+      svg.appendChild(el("text", { x: x, y: pt + ph + 18, "font-size": mob ? 11 : 12.5, "text-anchor": "middle", class: "mck-muted" }, v + "%"));
+    });
+    svg.appendChild(el("text", { x: pl + pw / 2, y: H - 8, "font-size": mob ? 11.5 : 13, "font-weight": "600", "text-anchor": "middle" }, "以行動銀行為主要通路之該年齡層比例（%）"));
+    D.k3r8v5ny.forEach(function(d) {
+      var r = (mob ? 1.45 : 2.3) * Math.sqrt(d.rev);
+      var cx = px(d.ax), cy = py(d.ay);
+      var c = el("circle", { cx: cx, cy: cy, r: r, fill: d.color, "fill-opacity": "0.78", stroke: "#ffffff", "stroke-width": 2, class: "mck-hit", tabindex: "0", role: "button" });
+      function show() {
+        ui.info.innerHTML = "<strong>" + d.n + "</strong>｜行動銀行為主力比例：<strong>" + d.x + "%</strong>｜佔行動銀行營收：<strong>" + d.y + "%</strong>｜風險前零售營收：<strong>$" + d.rev + "B（億美元）</strong>";
+      }
+      c.addEventListener("mouseenter", show);
+      c.addEventListener("click", show);
+      svg.appendChild(c);
+      svg.appendChild(el("text", { x: cx, y: cy - r - 6, "font-size": mob ? 11 : 13, "font-weight": "700", "text-anchor": "middle" }, d.n + " ($" + d.rev + "B)"));
+    });
+    ui.wrap.appendChild(svg);
+    ui.info.innerHTML = "<strong>55 歲以上</strong>｜行動銀行為主力僅 <strong>30%</strong>，卻貢獻 <strong>45%</strong> 營收（<strong>$449B 億美元</strong>）";
+  }
+
+  // 4. b4n8w3ct: 13 國消費者 GenAI 認知、使用與銀行財務使用
+  function render_b4n8w3ct(host) {
+    var ui = makeBox(host,
+      "13 國消費者對生成式 AI 的認知、一般使用與銀行財務使用（2026）",
+      "2026 年 6 月針對 46,000 名零售銀行客戶調查。點選國家列可檢視該國樣本數與三項指標。",
+      "資料來源：McKinsey Global Banking Annual Review Consumer Survey 2026（13 國，n ≈ 46,000）"
+    );
+    ui.bar.style.display = "none";
+    var rows = D.b4n8w3ct;
+    var mob = isMob(), W = mob ? 360 : 860, rh = mob ? 28 : 30, pt = 34, pl = mob ? 76 : 110, pr = 20;
+    var H = pt + rows.length * rh + 28, pw = W - pl - pr;
+    function px(v) { return pl + v / 100 * pw; }
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+    // Legend
+    [["#984b33", "用於銀行財務"], ["#2c5ea8", "用於任何目的"], ["#8f8b82", "知曉 GenAI"]].forEach(function(lg, idx) {
+      var lx = pl + idx * (mob ? 92 : 140);
+      svg.appendChild(el("circle", { cx: lx, cy: 14, r: 5, fill: lg[0] }));
+      svg.appendChild(el("text", { x: lx + 9, y: 18, "font-size": mob ? 11 : 12.5, "font-weight": "600" }, lg[1]));
+    });
+    [0, 20, 40, 60, 80, 100].forEach(function(v) {
+      var x = px(v);
+      svg.appendChild(el("line", { x1: x, y1: pt, x2: x, y2: H - 22, class: "mck-grid" }));
+      svg.appendChild(el("text", { x: x, y: H - 6, "font-size": 11, "text-anchor": "middle", class: "mck-muted" }, v + "%"));
+    });
+    rows.forEach(function(d, i) {
+      var y = pt + i * rh + rh / 2;
+      svg.appendChild(el("line", { x1: px(d.banking), y1: y, x2: px(d.aware), y2: y, stroke: "#d6cfc7", "stroke-width": 2 }));
+      svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": mob ? 11.5 : 13, "font-weight": d.avg ? "700" : "500", "text-anchor": "end" }, d.zh));
+      [[d.aware, "#8f8b82"], [d.use, "#2c5ea8"], [d.banking, "#984b33"]].forEach(function(ptv) {
+        var c = el("circle", { cx: px(ptv[0]), cy: y, r: mob ? 5 : 6, fill: ptv[1], stroke: "#ffffff", "stroke-width": 1.5, class: "mck-hit" });
+        function show() {
+          ui.info.innerHTML = "<strong>" + d.zh + "</strong>" + (d.sample ? "（樣本數 n ≈ " + d.sample + "）" : "（13 國整體平均）") +
+            "｜知曉：<strong>" + d.aware + "%</strong>｜一般使用：<strong>" + d.use + "%</strong>｜用於銀行任務：<strong>" + d.banking + "%</strong>";
+        }
+        c.addEventListener("mouseenter", show);
+        c.addEventListener("click", show);
+        svg.appendChild(c);
+      });
+    });
+    ui.wrap.appendChild(svg);
+    ui.info.innerHTML = "<strong>全球平均</strong>｜知曉：<strong>92%</strong>｜一般使用：<strong>58%</strong>｜用於銀行任務：<strong>23%</strong>（印度高達 53%，德國為 13%）";
+  }
+
+  // 5. p6w2c9ha: 三速組織互動卡片
+  function render_p6w2c9ha(host) {
+    var ui = makeBox(host,
+      "三速銀行組織架構：依據不確定性匹配治理節奏",
+      "點擊任一速度層級卡片，檢視對應的典型專案、組織機制與報告預期成功率。",
+      "資料來源：McKinsey Global Banking Annual Review 2026（11 月完整版 Ch.1 Exhibit 7）"
+    );
+    ui.bar.style.display = "none";
+    var grid = h("div", "mck-speed-grid");
+    var active = 0;
+    function draw() {
+      grid.innerHTML = "";
+      D.p6w2c9ha.forEach(function(col, idx) {
+        var card = h("button", "mck-speed-card" + (active === idx ? " active" : ""));
+        card.type = "button";
+        card.style.borderColor = active === idx ? col.color : "";
+        card.innerHTML = "<div style='font-size:15px;font-weight:700;color:" + col.color + "'>" + col.speed + "</div>" +
+          "<div style='font-size:22px;font-weight:700;margin:4px 0'>" + col.rate + " <span style='font-size:12px;font-weight:500'>預期成功率</span></div>" +
+          "<div style='font-size:12.5px;margin-bottom:6px'>特性：" + col.level + "</div>" +
+          "<ul>" + col.items.map(function(it) { return "<li>" + it + "</li>"; }).join("") + "</ul>";
+        card.addEventListener("click", function() { active = idx; draw(); });
+        grid.appendChild(card);
+      });
+      var sel = D.p6w2c9ha[active];
+      ui.info.innerHTML = "<strong>" + sel.speed + "</strong>（預期成功率 " + sel.rate + "）：" + sel.desc;
+    }
+    ui.wrap.appendChild(grid);
+    draw();
+  }
+
+  // 6. u9p6w3rb: 2025 -> 2028 ROE 推估路徑
+  function render_u9p6w3rb(host) {
+    var ui = makeBox(host,
+      "2025 → 2028 全球銀行業 ROE 推估路徑：被動順風 vs. 主動資本配置溢價",
+      "點擊柱體區段檢視被動產業順風與主動資本配置帶來的額外報酬差距。",
+      "資料來源：S&P Capital IQ；McKinsey 分析（11 月完整版 Ch.3 Exhibit 1，p.34）"
+    );
+    ui.bar.style.display = "none";
+    var mob = isMob(), W = mob ? 360 : 760, H = 300, pl = 52, pr = 20, pt = 28, pb = 42, ph = H - pt - pb;
+    function py(v) { return pt + (20 - v) / 20 * ph; }
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+    [0, 5, 10, 15, 20].forEach(function(v) {
+      var y = py(v);
+      svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid" }));
+      svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": 12, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+    });
+    var bw = mob ? 68 : 110, x1 = pl + (mob ? 40 : 120), x2 = pl + (mob ? 185 : 420);
+    // 2025 bar
+    var r25 = el("rect", { x: x1, y: py(13), width: bw, height: py(0) - py(13), rx: 6, fill: "#8f8b82", class: "mck-hit" });
+    r25.addEventListener("click", function() { ui.info.innerHTML = "<strong>2025 年全球銀行業基準 ROE：13.0%</strong>"; });
+    svg.appendChild(r25);
+    svg.appendChild(el("text", { x: x1 + bw / 2, y: py(13) - 8, "font-size": 14, "font-weight": "700", "text-anchor": "middle" }, "13.0%"));
+    svg.appendChild(el("text", { x: x1 + bw / 2, y: H - 14, "font-size": 13, "font-weight": "600", "text-anchor": "middle" }, "2025"));
+
+    // 2028 stacked
+    var segs = [
+      { y0: 0, y1: 13.0, col: "#8f8b82", msg: "2025 基準水準：13.0%" },
+      { y0: 13.0, y1: 15.3, col: "#2c5ea8", msg: "被動順風（產業與監管順風）：" + D.u9p6w3rb.passiveDelta + " → 推升至 15.3%" },
+      { y0: 15.3, y1: 16.7, col: "#cc785c", msg: "主動資本配置溢價：" + D.u9p6w3rb.activeDelta + " → 推升至 16.7%（區間 15–18%）" }
+    ];
+    segs.forEach(function(s) {
+      var r = el("rect", { x: x2, y: py(s.y1), width: bw, height: py(s.y0) - py(s.y1), fill: s.col, stroke: "#ffffff", "stroke-width": 1.5, class: "mck-hit" });
+      r.addEventListener("click", function() { ui.info.innerHTML = "<strong>2028 推估</strong>｜" + s.msg; });
+      r.addEventListener("mouseenter", function() { ui.info.innerHTML = "<strong>2028 推估</strong>｜" + s.msg; });
+      svg.appendChild(r);
+    });
+    svg.appendChild(el("text", { x: x2 + bw / 2, y: py(16.7) - 8, "font-size": 14, "font-weight": "700", "text-anchor": "middle", fill: "#984b33" }, "16.7%"));
+    svg.appendChild(el("text", { x: x2 + bw / 2, y: H - 14, "font-size": 13, "font-weight": "600", "text-anchor": "middle" }, "2028 (推估)"));
+    ui.wrap.appendChild(svg);
+    ui.info.innerHTML = "<strong>2028 推估</strong>｜被動順風可達 <strong>15.3%</strong>，主動配置資本可再多拿 <strong>+1.4 個百分點</strong> 達 <strong>16.7%</strong>。";
+  }
+
+  // 7. gb3rw07k: 2015–25 ROE 變化瀑布圖
+  function render_gb3rw07k(host) {
+    var ui = makeBox(host,
+      "2015–2025 年全球銀行業 ROE 變化拆解（254 家大型銀行樣本）",
+      "過去十年 ROE 從 10.0% 升至 13.0%，降低風險密度（+1.8 pp）幾乎追平營收與成本改善（+2.0 pp）。",
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 2，p.35）"
+    );
+    ui.bar.style.display = "none";
+    var bars = D.gb3rw07k, mob = isMob(), W = mob ? 360 : 840, H = 310, pl = 46, pr = 16, pt = 28, pb = 62, ph = H - pt - pb;
+    function py(v) { return pt + (15 - v) / 15 * ph; }
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+    [0, 5, 10, 15].forEach(function(v) {
+      var y = py(v);
+      svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid" }));
+      svg.appendChild(el("text", { x: pl - 6, y: y + 4, "font-size": 11.5, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+    });
+    var run = 0, step = (W - pl - pr) / bars.length, bw = step * 0.62;
+    bars.forEach(function(b, i) {
+      var x = pl + i * step + (step - bw) / 2;
+      var yTop, yBot, col, lblVal;
+      if (b.type === "total") { yTop = b.val; yBot = 0; run = b.val; col = "#2c4a63"; lblVal = b.val.toFixed(1) + "%"; }
+      else if (b.type === "dec") { yTop = run; yBot = run + b.delta; run = yBot; col = "#984b33"; lblVal = b.delta.toFixed(1); }
+      else { yBot = run; yTop = run + b.delta; run = yTop; col = "#2d5a4f"; lblVal = "+" + b.delta.toFixed(1); }
+      var r = el("rect", { x: x, y: py(yTop), width: bw, height: Math.max(2, py(yBot) - py(yTop)), rx: 4, fill: col, class: "mck-hit" });
+      r.addEventListener("click", function() { ui.info.innerHTML = "<strong>" + b.label + "</strong>：" + lblVal + " 個百分點"; });
+      r.addEventListener("mouseenter", function() { ui.info.innerHTML = "<strong>" + b.label + "</strong>：" + lblVal + " 個百分點"; });
+      svg.appendChild(r);
+      svg.appendChild(el("text", { x: x + bw / 2, y: py(yTop) - 6, "font-size": mob ? 11 : 13, "font-weight": "700", "text-anchor": "middle" }, lblVal));
+      svg.appendChild(el("text", { x: x + bw / 2, y: pt + ph + 18, "font-size": mob ? 9.5 : 12, "text-anchor": "middle" }, b.label.slice(0, mob ? 5 : 12)));
+    });
+    ui.wrap.appendChild(svg);
+  }
+
+  // 8. gb3d4k7x: 各產品線相較美國的 NRoRWA 差距（2025）
+  function render_gb3d4k7x(host) {
+    var ui = makeBox(host,
+      "各產品線相較美國的標準化風險資產報酬率（NRoRWA）差距（2025）",
+      "切換不同產品線，比較英國、歐洲、日本與加拿大相較美國的「報酬貢獻」與「風險密度貢獻」。",
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 4，p.37）"
+    );
+    var cfg = D.gb3d4k7x, cur = "consumer";
+    cfg.products.forEach(function(p) {
+      var b = h("button", "mck-ch-btn" + (cur === p.k ? " active" : ""), p.n);
+      b.type = "button";
+      b.addEventListener("click", function() { cur = p.k; draw(); });
+      ui.bar.appendChild(b);
+    });
+    function draw() {
+      Array.prototype.forEach.call(ui.bar.querySelectorAll(".mck-ch-btn"), function(b, idx) {
+        b.classList.toggle("active", cfg.products[idx].k === cur);
+      });
+      var mob = isMob(), W = mob ? 360 : 820, H = 290, pl = 52, pr = 20, pt = 28, pb = 42, ph = H - pt - pb;
+      function py(v) { return pt + (3 - v) / 6 * ph; }
+      var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+      [-3, -2, -1, 0, 1, 2, 3].forEach(function(v) {
+        var y = py(v);
+        svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid", "stroke-width": v === 0 ? 1.8 : 1 }));
+        svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": 11.5, "text-anchor": "end", class: "mck-muted" }, (v > 0 ? "+" : "") + v));
+      });
+      var pdata = cfg.data[cur], step = (W - pl - pr) / cfg.regions.length, bw = mob ? 18 : 28;
+      cfg.regions.forEach(function(reg, i) {
+        var vals = pdata[reg.k]; // [ret, den, tot]
+        var gx = pl + i * step + step * 0.2;
+        [["報酬貢獻", vals[0], "#2c5ea8", 0], ["密度貢獻", vals[1], "#2d8a7e", bw + 4], ["總差距", vals[2], "#cc785c", (bw + 4) * 2]].forEach(function(bar) {
+          var v = bar[1], y1 = py(Math.max(0, v)), y2 = py(Math.min(0, v));
+          var r = el("rect", { x: gx + bar[3], y: y1, width: bw, height: Math.max(2, y2 - y1), rx: 3, fill: bar[2], class: "mck-hit" });
+          function show() {
+            ui.info.innerHTML = "<strong>" + reg.n + "</strong>｜報酬貢獻：" + vals[0] + " pp｜風險密度貢獻：" + vals[1] + " pp｜總計相較美國：<strong>" + (vals[2] > 0 ? "+" : "") + vals[2] + " pp</strong>";
+          }
+          r.addEventListener("click", show);
+          r.addEventListener("mouseenter", show);
+          svg.appendChild(r);
+        });
+        svg.appendChild(el("text", { x: gx + bw * 1.5, y: H - 14, "font-size": 12.5, "font-weight": "600", "text-anchor": "middle" }, reg.n));
+      });
+      ui.wrap.innerHTML = "";
+      ui.wrap.appendChild(svg);
+      ui.info.innerHTML = "藍：報酬貢獻｜綠：風險密度貢獻｜橘：總 NRoRWA 差距（百分點），點擊任一柱體查看數字。";
+    }
+    draw();
+  }
+
+  // 9. gb4rq8x2: 同規則下風險密度離散度（前 25% vs 中位數）
+  function render_gb4rq8x2(host) {
+    var ui = makeBox(host,
+      "相同監管規則下，各市場風險密度的離散度（2025）",
+      "可切換檢視「相較中位數的離散度（%）」或「各市場平均風險密度（%）」，前 25% 銀行常比中位數低 20–50%。",
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 5）"
+    );
+    var cfg = D.gb4rq8x2, mode = "index";
+    [["index", "風險密度離散度（0=中位數）"], ["avg", "平均風險密度（%）"]].forEach(function(m) {
+      var b = h("button", "mck-ch-btn" + (mode === m[0] ? " active" : ""), m[1]);
+      b.type = "button";
+      b.addEventListener("click", function() { mode = m[0]; draw(); });
+      ui.bar.appendChild(b);
+    });
+    function draw() {
+      Array.prototype.forEach.call(ui.bar.querySelectorAll(".mck-ch-btn"), function(b, i) {
+        b.classList.toggle("active", (i === 0 ? "index" : "avg") === mode);
+      });
+      var mob = isMob(), W = mob ? 360 : 820, H = 290, pl = 48, pr = 16, pt = 28, pb = 48, ph = H - pt - pb;
+      var ymin = mode === "index" ? -60 : 0, ymax = mode === "index" ? 60 : 100;
+      function py(v) { return pt + (ymax - v) / (ymax - ymin) * ph; }
+      var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+      (mode === "index" ? [-50, 0, 50] : [0, 25, 50, 75, 100]).forEach(function(v) {
+        var y = py(v);
+        svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid", "stroke-width": v === 0 ? 1.8 : 1 }));
+        svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": 11.5, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+      });
+      var step = (W - pl - pr) / cfg.sectors.length, cols = ["#2c4a63", "#2c5ea8", "#1f8ac0", "#984b33", "#2d8a7e"];
+      cfg.sectors.forEach(function(sec, si) {
+        var gx = pl + si * step;
+        cfg.countries.forEach(function(cn, ci) {
+          var x = gx + 12 + ci * ((step - 24) / 5);
+          if (mode === "index") {
+            var q1 = cfg.index[sec.k].q1[ci], q3 = cfg.index[sec.k].q3[ci];
+            svg.appendChild(el("line", { x1: x, y1: py(q3), x2: x, y2: py(q1), stroke: cols[ci], "stroke-width": 2.5 }));
+            var c1 = el("circle", { cx: x, cy: py(q1), r: 4.5, fill: cols[ci], class: "mck-hit" });
+            var c3 = el("circle", { cx: x, cy: py(q3), r: 4.5, fill: "#ffffff", stroke: cols[ci], "stroke-width": 2, class: "mck-hit" });
+            function show() { ui.info.innerHTML = "<strong>" + sec.n + " — " + cn + "</strong>｜前 25% 較中位數：<strong>" + q1 + "%</strong>｜後 25% 較中位數：<strong>+" + q3 + "%</strong>"; }
+            c1.addEventListener("click", show); c3.addEventListener("click", show);
+            c1.addEventListener("mouseenter", show); c3.addEventListener("mouseenter", show);
+            svg.appendChild(c1); svg.appendChild(c3);
+          } else {
+            var av = cfg.avg[sec.k][ci];
+            var r = el("rect", { x: x - 5, y: py(av), width: 10, height: py(0) - py(av), rx: 2, fill: cols[ci], class: "mck-hit" });
+            function showA() { ui.info.innerHTML = "<strong>" + sec.n + " — " + cn + "</strong>｜平均標準化風險密度：<strong>" + av + "%</strong>"; }
+            r.addEventListener("click", showA); r.addEventListener("mouseenter", showA);
+            svg.appendChild(r);
+          }
+        });
+        svg.appendChild(el("text", { x: gx + step / 2, y: H - 14, "font-size": mob ? 10 : 12, "font-weight": "600", "text-anchor": "middle" }, sec.n.slice(0, mob ? 4 : 10)));
+      });
+      ui.wrap.innerHTML = "";
+      ui.wrap.appendChild(svg);
+    }
+    draw();
+  }
+
+  // 10. gb5sl3k9: 監管變化對 2025 vs 2028 標準化風險密度的影響（斜率圖）
+  function render_gb5sl3k9(host) {
+    var ui = makeBox(host,
+      "監管變動對各產品線標準化風險密度的影響（2025 vs. 2028 推估）",
+      "切換產品線，觀察歐美英日加在 2025 與 2028 年間的風險密度變化趨勢。",
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 7）"
+    );
+    var cfg = D.gb5sl3k9, cur = "consumer";
+    cfg.sectors.forEach(function(s) {
+      var b = h("button", "mck-ch-btn" + (cur === s.k ? " active" : ""), s.n);
+      b.type = "button";
+      b.addEventListener("click", function() { cur = s.k; draw(); });
+      ui.bar.appendChild(b);
+    });
+    function draw() {
+      Array.prototype.forEach.call(ui.bar.querySelectorAll(".mck-ch-btn"), function(b, i) { b.classList.toggle("active", cfg.sectors[i].k === cur); });
+      var mob = isMob(), W = mob ? 360 : 760, H = 290, pl = 60, pr = 80, pt = 28, pb = 40, ph = H - pt - pb;
+      function py(v) { return pt + (100 - v) / 100 * ph; }
+      var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+      [0, 20, 40, 60, 80, 100].forEach(function(v) {
+        var y = py(v);
+        svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid" }));
+        svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": 11.5, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+      });
+      var x1 = pl + 40, x2 = W - pr - 40, cols = ["#2c4a63", "#2c5ea8", "#1f8ac0", "#984b33", "#2d8a7e"], sd = cfg.data[cur];
+      svg.appendChild(el("text", { x: x1, y: H - 12, "font-size": 13, "font-weight": "700", "text-anchor": "middle" }, "2025"));
+      svg.appendChild(el("text", { x: x2, y: H - 12, "font-size": 13, "font-weight": "700", "text-anchor": "middle" }, "2028 (推估)"));
+      cfg.countries.forEach(function(cn, ci) {
+        var va = sd.a[ci], vb = sd.b[ci];
+        var ln = el("line", { x1: x1, y1: py(va), x2: x2, y2: py(vb), stroke: cols[ci], "stroke-width": 2.5, class: "mck-hit" });
+        var c1 = el("circle", { cx: x1, cy: py(va), r: 5, fill: cols[ci], class: "mck-hit" });
+        var c2 = el("circle", { cx: x2, cy: py(vb), r: 5, fill: cols[ci], class: "mck-hit" });
+        function show() { ui.info.innerHTML = "<strong>" + cn + "</strong>｜2025 年：<strong>" + va + "%</strong> → 2028 推估：<strong>" + vb + "%</strong>"; }
+        [ln, c1, c2].forEach(function(n) { n.addEventListener("click", show); n.addEventListener("mouseenter", show); svg.appendChild(n); });
+        svg.appendChild(el("text", { x: x2 + 10, y: py(vb) + 4, "font-size": 12, "font-weight": "600", fill: cols[ci] }, cn + " " + vb + "%"));
+      });
+      ui.wrap.innerHTML = "";
+      ui.wrap.appendChild(svg);
+    }
+    draw();
+  }
+
+  // 11. gb7bx4m9: 2028 效率前緣拉寬（NRWA 氣泡圖）
+  function render_gb7bx4m9(host) {
+    var ui = makeBox(host,
+      "2028 年銀行業報酬前緣拉寬：標準化風險密度 vs. 風險調整後報酬",
+      "切換 2025 與 2028 推估，觀察多數市場與產品線報酬上升，但領先者與落後者的差距也同步拉大（氣泡大小為 NRWA 規模）。",
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 8）"
+    );
+    var yr = "2028";
+    [["2025", "2025 實際基準"], ["2028", "2028 推估"]].forEach(function(y) {
+      var b = h("button", "mck-ch-btn" + (yr === y[0] ? " active" : ""), y[1]);
+      b.type = "button";
+      b.addEventListener("click", function() { yr = y[0]; draw(); });
+      ui.bar.appendChild(b);
+    });
+    function draw() {
+      Array.prototype.forEach.call(ui.bar.querySelectorAll(".mck-ch-btn"), function(b, i) { b.classList.toggle("active", (i === 0 ? "2025" : "2028") === yr); });
+      var mob = isMob(), W = mob ? 360 : 840, H = 320, pl = 48, pr = 20, pt = 24, pb = 46, ph = H - pt - pb, pw = W - pl - pr;
+      function px(v) { return pl + v / 95 * pw; }
+      function py(v) { return pt + (5.5 - v) / 6.0 * ph; }
+      var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+      [0, 2, 4].forEach(function(v) {
+        var y = py(v);
+        svg.appendChild(el("line", { x1: pl, y1: y, x2: W - pr, y2: y, class: "mck-grid" }));
+        svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": 11.5, "text-anchor": "end", class: "mck-muted" }, v + "%"));
+      });
+      [0, 20, 40, 60, 80].forEach(function(v) {
+        var x = px(v);
+        svg.appendChild(el("line", { x1: x, y1: pt, x2: x, y2: pt + ph, class: "mck-grid" }));
+        svg.appendChild(el("text", { x: x, y: pt + ph + 18, "font-size": 11.5, "text-anchor": "middle", class: "mck-muted" }, v + "%"));
+      });
+      svg.appendChild(el("text", { x: pl + pw / 2, y: H - 8, "font-size": 12.5, "font-weight": "600", "text-anchor": "middle" }, "標準化風險密度（%）"));
+      var cols = ["#2c4a63", "#1f8ac0", "#2d8a7e", "#984b33", "#5b4275"];
+      D.gb7bx4m9.rows.forEach(function(r) {
+        var x = yr === "2025" ? r.ax : r.bx, y = yr === "2025" ? r.ay : r.by, z = yr === "2025" ? r.az : r.bz;
+        var rad = Math.max(4, Math.sqrt(z) * (mob ? 0.35 : 0.55));
+        var c = el("circle", { cx: px(x), cy: py(y), r: rad, fill: cols[r.p], "fill-opacity": "0.68", stroke: "#ffffff", "stroke-width": 1.2, class: "mck-hit" });
+        function show() {
+          ui.info.innerHTML = "<strong>" + D.gb7bx4m9.markets[r.m] + " — " + D.gb7bx4m9.products[r.p] + "（" + yr + "）</strong>｜風險密度：" + x + "%｜風險調整後報酬：" + y + "%｜NRWA 規模：$" + z + "B";
+        }
+        c.addEventListener("click", show); c.addEventListener("mouseenter", show);
+        svg.appendChild(c);
+      });
+      ui.wrap.innerHTML = "";
+      ui.wrap.appendChild(svg);
+    }
+    draw();
+  }
+
+  // 12. gb8pp3m1: 主動資本管理釋放額外 20–30 bps
+  function render_gb8pp3m1(host) {
+    var ui = makeBox(host,
+      "主動資本管理在各市場帶來的額外報酬（2025 vs. 2028 推估）",
+      "比較 2025 基準、2028 被動順風與 2028 主動資本配置的風險調整後報酬率（%）。",
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 10）"
+    );
+    ui.bar.style.display = "none";
+    var cfg = D.gb8pp3m1, mob = isMob(), W = mob ? 360 : 820, rh = 38, pt = 34, pl = 74, pr = 24, H = pt + cfg.countries.length * rh + 30, pw = W - pl - pr;
+    function px(v) { return pl + (v - 1.5) / 2.0 * pw; }
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H });
+    [["#8f8b82", "2025 基準"], ["#2c5ea8", "2028 被動順風"], ["#cc785c", "2028 主動配置"]].forEach(function(lg, idx) {
+      var lx = pl + idx * (mob ? 95 : 140);
+      svg.appendChild(el("circle", { cx: lx, cy: 14, r: 5, fill: lg[0] }));
+      svg.appendChild(el("text", { x: lx + 9, y: 18, "font-size": mob ? 11 : 12.5, "font-weight": "600" }, lg[1]));
+    });
+    [1.5, 2.0, 2.5, 3.0, 3.5].forEach(function(v) {
+      var x = px(v);
+      svg.appendChild(el("line", { x1: x, y1: pt, x2: x, y2: H - 24, class: "mck-grid" }));
+      svg.appendChild(el("text", { x: x, y: H - 6, "font-size": 11.5, "text-anchor": "middle", class: "mck-muted" }, v.toFixed(1) + "%"));
+    });
+    cfg.data.forEach(function(d, i) {
+      var y = pt + i * rh + rh / 2, cn = cfg.countries[i];
+      var minV = Math.min(d.y2025, d.passive, d.active), maxV = Math.max(d.y2025, d.passive, d.active);
+      svg.appendChild(el("line", { x1: px(minV), y1: y, x2: px(maxV), y2: y, stroke: "#d6cfc7", "stroke-width": 2.5 }));
+      svg.appendChild(el("text", { x: pl - 8, y: y + 4, "font-size": 13, "font-weight": "600", "text-anchor": "end" }, cn));
+      [[d.y2025, "#8f8b82"], [d.passive, "#2c5ea8"], [d.active, "#cc785c"]].forEach(function(p) {
+        var c = el("circle", { cx: px(p[0]), cy: y, r: 6.5, fill: p[1], stroke: "#ffffff", "stroke-width": 1.5, class: "mck-hit" });
+        function show() { ui.info.innerHTML = "<strong>" + cn + "</strong>｜2025 基準：<strong>" + d.y2025 + "%</strong>｜2028 被動：<strong>" + d.passive + "%</strong>｜2028 主動資本配置：<strong>" + d.active + "%</strong>"; }
+        c.addEventListener("click", show); c.addEventListener("mouseenter", show);
+        svg.appendChild(c);
+      });
+    });
+    ui.wrap.appendChild(svg);
+    ui.info.innerHTML = "英國 2028 被動預期由 2.8% 滑落至 2.6%，但靠主動資本配置可拉回至 <strong>2.9%</strong>。";
+  }
+
+  var RENDERERS = {
+    g7q4m2xe: render_g7q4m2xe,
+    x4t9h2mf: render_x4t9h2mf,
+    k3r8v5ny: render_k3r8v5ny,
+    b4n8w3ct: render_b4n8w3ct,
+    p6w2c9ha: render_p6w2c9ha,
+    u9p6w3rb: render_u9p6w3rb,
+    gb3rw07k: render_gb3rw07k,
+    gb3d4k7x: render_gb3d4k7x,
+    gb4rq8x2: render_gb4rq8x2,
+    gb5sl3k9: render_gb5sl3k9,
+    gb7bx4m9: render_gb7bx4m9,
+    gb8pp3m1: render_gb8pp3m1
+  };
+
+  function boot() {
+    var nodes = document.querySelectorAll(".mck-zh-chart[data-chart]");
+    Array.prototype.forEach.call(nodes, function(el) {
+      var k = el.getAttribute("data-chart");
+      if (RENDERERS[k]) RENDERERS[k](el);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+
 </script>
 </body>
 </html>
