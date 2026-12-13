@@ -799,6 +799,26 @@ body.night .gh-ui,
       var colMap = { out: "#888" };
       cfg.regions.forEach(function(r) { colMap[r.key] = r.color; });
 
+      // Draw McKinsey's exact 6 hand-drawn dashed regional enclosures mapped to plot box
+      var sx = pw / (689.56 - 91.62), sy = ph / (735.77 - 137.84);
+      var encG = el("g", { transform: "translate(" + (pl - 91.62 * sx) + "," + (pt - 137.84 * sy) + ") scale(" + sx + "," + sy + ")" });
+      cfg.regions.forEach(function(r) {
+        var matchReg = (activeReg === "all" || r.key === activeReg);
+        var pathD = cfg.enclosure[r.key];
+        if (!pathD) return;
+        encG.appendChild(el("path", {
+          d: pathD,
+          fill: r.color,
+          "fill-opacity": (activeReg === r.key) ? "0.08" : "0.03",
+          stroke: r.color,
+          "stroke-width": (activeReg === r.key) ? "2" : "1.4",
+          "stroke-dasharray": "5 4",
+          "vector-effect": "non-scaling-stroke",
+          class: matchReg ? "" : "mck-dim"
+        }));
+      });
+      svg.appendChild(encG);
+
       cfg.data.forEach(function(d) {
         var matchReg = (activeReg === "all" || d.r === activeReg);
         var isTw = d.en === "Taiwan";
