@@ -57,7 +57,7 @@
       <text x="78" y="506" font-size="25" class="muted">Customer／Credit 360（48% 認最大障礙）</text>
       <rect x="58" y="548" width="604" height="106" rx="10" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
       <text x="78" y="590" font-size="26" font-weight="700" class="teal">2. 脈絡（Context）</text>
-      <text x="78" y="630" font-size="25" class="muted">權限與法規狀態在進模型前先強制校驗</text>
+      <text x="78" y="630" font-size="25" class="muted">資料進模型前先套用權限與脈絡</text>
       <rect x="58" y="672" width="604" height="106" rx="10" fill="#fff8f4" stroke="#cc785c" stroke-width="2"/>
       <text x="78" y="714" font-size="26" font-weight="700" class="accent">3. 判斷力編碼（Judgment）</text>
       <text x="78" y="754" font-size="25" class="muted">結構化資深專家經驗（如 DBS 企金案例）</text>

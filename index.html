@@ -133,7 +133,7 @@ footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid 
 h1{word-break:keep-all;overflow-wrap:anywhere;}
 </style>
 <style data-polish>
-/* .gh-ui 策略與圖表互動索引（純 CSS 零 JS 篩選＋兩層手風琴） */
+/* .gh-ui 策略與圖表互動索引（標籤篩選＋兩層手風琴） */
 .gh-ui {
   --gh-canvas: #faf9f5;
   --gh-surface: #f5f0e8;
@@ -481,7 +481,7 @@ body.night .gh-ui,
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
-<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="1. 獲利創高之後，銀行的錢從哪裡賺？">1. 獲利創高之後，銀行的錢從哪裡賺？</a></li><li><a href="#sec-2" title="2. 為什麼這一次，銀行沒有 15 年寬限期了？">2. 為什麼這一次，銀行沒有 15 年寬限期了？</a></li><li><a href="#sec-3" title="3. 客戶還在銀行開戶，做決定的已經是外部 AI">3. 客戶還在銀行開戶，做決定的已經是外部 AI</a></li><li><a href="#sec-4" title="4. 跨產業八成受訪者變快了，為何只有 6% 認為 AI 顯著貢獻獲利？">4. 跨產業八成受訪者變快了，為何只有 6% 認為 AI 顯著貢獻獲利？</a></li><li><a href="#sec-5" title="5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？">5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？</a></li><li><a href="#sec-6" title="6. 三速組織與資本配置的四個槓桿">6. 三速組織與資本配置的四個槓桿</a></li><li><a href="#sec-7" title="7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）">7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）</a></li><li><a href="#sec-8" title="8. 延伸對照：對照台灣金融與資安合規實務">8. 延伸對照：對照台灣金融與資安合規實務</a></li><li><a href="#sec-9" title="製作說明">製作說明</a></li><li><a href="#sec-10" title="來源清單">來源清單</a></li></ul></nav>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="1. 獲利創高之後，銀行的錢從哪裡賺？">1. 獲利創高之後，銀行的錢從哪裡賺？</a></li><li><a href="#sec-2" title="2. 為什麼這一次，銀行沒有 15 年寬限期了？">2. 為什麼這一次，銀行沒有 15 年寬限期了？</a></li><li><a href="#sec-3" title="3. 客戶還在銀行開戶，做決定的已經是外部 AI">3. 客戶還在銀行開戶，做決定的已經是外部 AI</a></li><li><a href="#sec-4" title="4. 跨產業八成受訪者變快了，為何只有 6% 認為 AI 顯著貢獻獲利？">4. 跨產業八成受訪者變快了，為何只有 6% 認為 AI 顯著貢獻獲利？</a></li><li><a href="#sec-5" title="5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？">5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？</a></li><li><a href="#sec-6" title="6. 三速組織與資本配置的四個槓桿">6. 三速組織與資本配置的四個槓桿</a></li><li><a href="#sec-7" title="7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）">7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）</a></li><li><a href="#sec-8" title="8. 延伸對照：台灣金融與資安合規實務">8. 延伸對照：台灣金融與資安合規實務</a></li><li><a href="#sec-9" title="製作說明">製作說明</a></li><li><a href="#sec-10" title="來源清單">來源清單</a></li></ul></nav>
 <div class="page">
 <header class="hero">
 <p class="eyebrow">整合深度導讀</p>
@@ -494,81 +494,6 @@ body.night .gh-ui,
 <p>2025 年，全球銀行業賺進 1.3 兆美元淨利，年增 7%，再次拿下所有產業的第一名；銀行帳上還多留了約 9,000 億美元的餘裕自由現金流（5 月預覽版依當時樣本初估為 8,530 億美元）。但打開資本市場的估值表，銀行業的本淨比（P/B）與本益比（P/E）依舊排在所有產業最後一名；依 5 月預覽版數據，有形股東權益報酬率（ROTE）也開始從 2024 年的 12.4% 滑落到 2025 年的 11.8%。</p>
 <p>投資人高興領了股利，卻不買單長期的成長故事。過去銀行靠著「高利率」與「客戶懶得搬家」賺錢；但當 AI 代理把搜尋、比價、轉帳與開發速度全部推向<strong>機器速度（machine speed）</strong>，銀行真正要煩惱的，是原本的審批流程、資安邊界和資本配置撐不撐得住接下來的連鎖衝擊。</p>
 <p>這篇導讀整合麥肯錫 <a href="https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf" target="_blank" rel="noopener noreferrer">2026 年 5 月預覽版（28 頁）</a>與 <a href="https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review#/" target="_blank" rel="noopener noreferrer">2026 年 11 月完整版（51 頁）</a>，沿著「效率加速 → 入口轉移 → 流程斷層 → 風控重寫」拆解報告的實證數據，並在文末補上報告發布後近一個月的產業動向與台灣金融資安對照。</p>
-<h2 id="sec-1">1. 獲利創高之後，銀行的錢從哪裡賺？</h2>
-<p>先把帳面拆開來看。截至 2025 年，全球金融系統中介的資金總量達到 468 兆美元，但<strong>停留在銀行資產負債表內的比重，已經從 2022 年的 44% 降到 2025 年的 40%</strong>。真正撐起獲利成長的，是交易銀行與通路分銷——這兩塊佔銀行總營收 47%，卻貢獻了 <strong>57% 的獲利</strong>；相較之下，傳統資產負債表業務佔營收 53%，僅貢獻 43% 獲利。</p>
-<p>麻煩的是，新進者切的也正是這幾塊。</p>
-<div class="mck-zh-chart" data-chart="g7q4m2xe"></div>
-<p>麥肯錫用兩個指標幫全球銀行業畫了一張新地圖（見上圖）：縱軸是「金融去中介程度」（表外零售投資、保險與機構管理資產佔表內外總業務量的比率），橫軸是「核心銀行成本率」（營業費用佔平均資產比率，越往右成本越低）。</p>
-<ul><li><strong>北美與西歐澳紐</strong>：美國去中介程度超過七成（72.0%），仰賴資本市場與財富管理；北歐的瑞典、芬蘭則把表外比重拉高到六成以上，同時維持約 0.89%–0.98% 的低成本率。</li><li><strong>東亞及太平洋（含台灣）</strong>：整體高度依賴資產負債表存放款與企業融資，但營運成本極低。在 11 月版圖的精確數據中，<strong>台灣的去中介程度是東亞最高（44.3%），核心成本率僅 0.79%，低於星、韓，高於日、中</strong>，呈現「成本精簡、表外投資商品比重不低」的結構。</li><li><strong>環球全能銀行退場</strong>：過去十年花旗退出 13 個消費金融市場、匯豐縮減據點，全球前 20 大市值銀行（不含陸銀）中的「全球型全能銀行」從 2005 年 10 家、2015 年 6 家，縮水到 2025 年只剩 <strong>4 家</strong>，改由星展（DBS）、BBVA、OTP 這類區域平台銀行補上。</li></ul>
-<p>與此同時，純網銀（Neobank）與成熟金融科技公司已經跨過實驗期。全球前 1,000 大 Fintech 佔千強銀行與 Fintech 總營收的比例，從 2021 年 10% 升至 2025 年 <strong>17%</strong>，總市值卻已達千強銀行的 <strong>37%</strong>；美國 2025 年銀行執照申請件數也從前一年 1 件跳升到 <strong>21 件</strong>。依 11 月完整版數據，Revolut 客戶達 8,000 萬戶（ROE 約 35%，5 月版揭露員工約 1.2 萬人）、Nubank 客戶達 1.47 億戶（ROE 逾 30%，5 月版揭露員工約 1 萬人），客戶做到這麼大，ROE 還能有三成以上。</p>
-<div class="mck-zh-chart" data-chart="x4t9h2mf"></div>
-<h2 id="sec-2">2. 為什麼這一次，銀行沒有 15 年寬限期了？</h2>
-<p>過去二十年，銀行業在網路與智慧型手機浪潮裡總是走得比零售、媒體慢，卻沒出大事，背後有一個結構性的保護傘——報告稱之為<strong>「技術寬限期悖論（grace period paradox）」</strong>。</p>
-<p>在傳統銀行裡，貢獻最多營收與獲利的是 55 歲以上的高價值客群；這群人數位化速度同樣偏慢，讓銀行可以從容地花 <strong>15 年</strong>才讓 45% 的美國勞動人口轉進數位銀行。但這個緩衝帶把銀行拖進另一個成本泥淖：實體分行只收掉兩到三成，電話客服、網銀、App、AI 聊天機器人卻一層層疊上去。結果美國銀行業的科技支出高於接下來四個產業的總和，2010 至 2022 年的全要素生產力（TFP）卻排在所有產業後段班。</p>
-<div class="mck-zh-chart" data-chart="k3r8v5ny"></div>
-<p><strong>這一次沒有寬限期了。</strong>生成式 AI 只花兩年就讓 45% 的美國勞動人口採用（2025 年升至 55%），而且年長族群與年輕族群幾乎同步上車。歐洲 2025 年零售銀行調查（n=21,000）也顯示，Fintech 在淨滿意度領先傳統銀行 24 個百分點（39 vs. 15），連長期被銀行視為護城河的「信任分數」也被以 8.3 比 7.9 反超。</p>
-<h2 id="sec-3">3. 客戶還在銀行開戶，做決定的已經是外部 AI</h2>
-<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/illustration-agent-intermediary-9x16.webp"><img src="images/illustration-agent-intermediary-16x9.webp" alt="外部 AI 代理站在客戶與銀行之間" width="1664" height="936" loading="lazy" style="--ar-d:1664/936;--ar-m:936/1664" tabindex="0" role="button" aria-label="放大圖片：外部 AI 代理站在客戶與銀行之間"></picture><figcaption>圖：當外部 AI 代理站在客戶與銀行之間接手比較與決策，傳統金庫正退居背景的資金軌道。</figcaption></figure>
-<p>麥肯錫在 2026 年 6 月針對 13 國、46,000 名零售銀行客戶做的調查，直接畫出入口轉移的幅度：</p>
-<div class="mck-zh-chart" data-chart="b4n8w3ct"></div>
-<ul><li>92% 受訪者知道生成式 AI，<strong>23% 已經用來處理銀行與理財問題</strong>。</li><li>在這群用 AI 處理財務的人裡面，<strong>74% 直接使用 ChatGPT、Claude 或 Gemini</strong>，是銀行自家聊天機器人（37%）的兩倍。</li><li>在受訪的 AI 使用者裡，<strong>72% 願意授權 AI 代理執行至少一項金融任務</strong>，但大多數人希望代理「動手前先詢問」，且<strong>把自動授權上限壓在 500 美元</strong>。</li><li><strong>信任還在，但耐心有限</strong>：在 AI 使用者當中，62% 仍優先想用主往來銀行提供的 AI 工具；不過約半數坦言，如果自家銀行的 AI 不夠好用，就會改用第三方金融 App。</li></ul>
-<aside class="note"><p>重點：交易最終還是回到銀行帳上結算，但決定「買哪張保單、錢放哪個帳戶」的對話，正在銀行系統外面發生。</p></aside>
-<p>這直接打中銀行最依賴的利潤池。全球零售銀行約有六成營收來自淨利息收入，過去全靠客戶「懶得天天比利率」的惰性紅利；但 AI 代理能即時監測餘額、自動把閒錢掃進高息帳戶，繳費前再自動撥回支票帳戶。報告引述前一年模型指出，只要 <strong>5% 到 10%</strong> 的支票存款因此搬動，全產業存款獲利就可能掉 <strong>20%</strong>。</p>
-<p>更現實的是，部分銀行宣布要「封鎖外部 AI 代理」，但麥肯錫旗下 QuantumBlack 實測發現，現在有些代理已能模擬人類滑鼠點擊行為，連金融機構最新的防禦牆都偵測不到。面對這層新中介，目前浮現兩種早期做法：被動透過 Plaid 這類介面當外部 AI 的<strong>資料來源（Data Source）</strong>，或是像西班牙 BBVA 主動把產品查詢做進 ChatGPT 裡當成<strong>新門市（Storefront）</strong>，同時靠生成式引擎優化（GEO）與銀行系認證機制（例如報告假想的「Sign in with Zelle」）守住入口。</p>
-<p>至於穩定幣，報告則給出相對冷靜的數字對照：市場喊出 2030 年達 4 兆美元的預測，但目前全球流通量約 3,000 億美元、2025 年實質支付活動約 4,000 億美元，與全球整體金流相比仍小；不過隨著使用增加，企業未來可能不必保留那麼多用於跨境支付的現金緩衝。</p>
-<h2 id="sec-4">4. 跨產業八成受訪者變快了，為何只有 6% 認為 AI 顯著貢獻獲利？</h2>
-<p>鏡頭轉回銀行內部。麥肯錫追蹤 52 個 Agentic AI 案例，估算出的回報數字很誘人：平均投資回收期約 <strong>10 個月</strong>、三年期 ROI 約 <strong>2.9 倍</strong>——例如某銀行投 3,000 萬美元用代理做主機程式碼現代化，預計年省 2,500 萬美元；另一家投 3,200 萬美元自動化內控系統，預計年省 5,000 萬美元。</p>
-<p>但換成跨產業的「2026 State of AI」調查，卻出現一個明顯落差：<strong>80% 跨產業受訪者看到個人生產力提升，卻只有 6% 認為 AI 對息前稅前利潤（EBIT）產生顯著貢獻。</strong></p>
-<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-value-gap-zh-mobile.svg"><img src="images/fig-value-gap-zh.svg" alt="跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？" width="1100" height="600" loading="lazy" style="--ar-d:1100/600;--ar-m:720/875" tabindex="0" role="button" aria-label="放大圖片：跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？"></picture><figcaption>圖：個人省下的零碎時間若沒有接上流程重設，就進不了損益表；銀行真正的門檻在於建置機構智慧三層護城河。</figcaption></figure>
-<p>單一工作變快了，整條流程沒跟著改：</p>
-<ol class="takeaways"><li><strong>零碎時間不能變現</strong>：代理把單項作業時間壓縮約 60%，但員工每天省下一兩小時零碎時間，沒辦法直接轉成成本下降。</li><li><strong>報告變快，委員會還是禮拜四才開</strong>：授信備忘錄幾分鐘寫完，依然得卡在每週一次的人工審查會。跨產業中僅約四分之一導入生成式 AI 的企業真正重設計過營運流程。</li><li><strong>只考勤不看業務結果</strong>：許多銀行只追蹤「多少員工用了 AI」，沒有重組角色。麥肯錫 2026 年 5 月針對 334 位產品與工程主管的調查顯示，<strong>有重設角色與工作流的團隊，成為頂尖加速器的比例達 40%，沒改組織的團隊只有 27%</strong>。</li></ol>
-<p>當所有銀行都能買到同一顆前沿大模型，報告用 F1 車隊比喻：就算大家用同一具賓士引擎，決定冠軍的是底盤、遙測數據與進站換胎速度。對銀行來說，這座底盤叫做<strong>「機構智慧（Institutional Intelligence）」</strong>的三層結構：</p>
-<ul><li><strong>資料層（Data）</strong>：Customer 360、Credit 360 這類代理可直接調用的可靠資料產品（48% 受訪銀行高管把「資料就緒度」排在導入障礙第一名）。</li><li><strong>脈絡層（Context）</strong>：在資料送進模型之前，先把客戶帳戶、法律義務與存取權限映射清楚，讓所有代理看到同一套事實。</li><li><strong>判斷力編碼（Judgment, encoded）</strong>：把資深授信官沒寫進作業手冊的經驗轉成可重用規格——例如星展銀行（DBS）2026 年 8 月把這三層架構推給約 1,500 名企業金融行員，讓代理直接草擬可送審的授信報告。</li></ul>
-<p>組織節奏也得跟著改。領先銀行把兩週一次的 Sprint 與繁瑣會議儀式，縮成 1 到 2 天的短循環搭配代理夜間執行，並成立專門拆解端到端任務的<strong>「Agentic Mission Factory（代理任務工廠）」</strong>。</p>
-<p>「一人代理公司（one-person agentic company）」也得重新看待：這類靠少數人類把關、其餘交給代理運作的極簡新創，未來同時會是銀行的企金客戶、對手與內部挑戰者單位的藍圖。</p>
-<h2 id="sec-5">5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？</h2>
-<p>當代理開始夜間自動寫程式、跨系統查帳甚至發起支付，風險與成本的性質也跟著突變。</p>
-<p>首先是算力帳單。麥肯錫指出，代理式工作負載會讓 <strong>token、算力與 AI 維運支出最高達到人力成本的 20%</strong>。許多人想靠「把簡單問題導向小模型」省錢，卻容易撞上一個架構悖論：<strong>要判斷這筆查詢簡不簡單，往往得先用昂貴的前沿大模型看過才知道</strong>，這時再轉給小模型可能就不划算。所以帳要用 AI FinOps 管，路由怎麼兼顧品質和成本，得在架構設計時決定。</p>
-<p>更迫切的是安全邊界。<strong>FBI 在 2025 年首度將 AI 相關犯罪單獨列項統計，回報損失約 9 億美元。</strong>過去的對話詐騙受限於駭客人工精力，現在機器的邊際對話成本不到一美分，攻擊方可能同時發動百萬條個人化對話，防禦方卻還用人工速度回應。而在銀行內部，一個擁有帳戶或支付「寫入權限」的代理，本質上就是新型態的內部人——但現行替人類員工設計的四眼覆核（four-eyes）與事後抽樣稽核，完全追不上機器速度。</p>
-<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-worth-plane-zh-mobile.svg"><img src="images/fig-worth-plane-zh.svg" alt="機器速度風險與「WORTH」單一控制平面" width="1100" height="615" loading="lazy" style="--ar-d:1100/615;--ar-m:720/1105" tabindex="0" role="button" aria-label="放大圖片：機器速度風險與「WORTH」單一控制平面"></picture><figcaption>圖：將權限、可觀測性、負責任 AI、Token 成本與幻覺控制整合成單一控制平面 WORTH，並對照外部犯罪與金管會諮詢文件。</figcaption></figure>
-<p>報告建議用一個包覆銀行 8 層技術架構（L1–L8，涵蓋 <code>L4E Harness engineering</code>）的單一控制平面，把成本、安全與合規管起來——<strong>WORTH</strong>：</p>
-<ul><li><strong>W（Walls 權限牆）</strong>：嚴格區分讀取與寫入權限，讀帳可以自動做，動撥資金或高風險變更必須等人類簽核。</li><li><strong>O（Observability &amp; orchestration 可觀測與協調）</strong>：每一次代理執行都要留下完整日誌與可重播軌跡，中央控制台隨時能限流或復原。</li><li><strong>R（Responsible &amp; resilient AI 負責任與韌性 AI）</strong>：輸入與輸出皆經合規、偏誤與安全檢核，一旦控制失效立即切回安全備援。</li><li><strong>T（Tokenomics 經濟治理）</strong>：每條工作流按 token、模型與工具呼叫計價，在品質達標的前提下路由到最省成本的模型。</li><li><strong>H（Hallucination control 幻覺控制）</strong>：輸出前對照核准來源檢查，找不到依據與引用的回答一律攔截不放行。</li></ul>
-<h2 id="sec-6">6. 三速組織與資本配置的四個槓桿</h2>
-<p>銀行不可能、也不該把所有部門都推到新創的速度。報告從 2016–2025 年全球近 30 萬項金融產品整理出的趨勢顯示，銀行與 Fintech 約 <strong>70%</strong> 的新點子集中在熱門領域，其中約 <strong>10%</strong> 屬於動能高、滲透低且實績有限的區間，AI 與數位資產明顯偏在這一塊——如果用同一套節奏管核心帳務與高風險實驗，不是拖死創新，就是燒掉核心穩定性。</p>
-<div class="mck-zh-chart" data-chart="p6w2c9ha"></div>
-<p>因此，銀行需要<strong>「三速組織（Multispeed Banking）」</strong>：</p>
-<ul><li><strong>Fast（日常業務，報告預期成功率 &gt;90%）</strong>：核心系統現代化、客服與營運副駕，直接嵌進既有流程與合規框架內加速。</li><li><strong>Faster（孵化與加速器，預期成功率約 50%）</strong>：獨立戰情室與外部結盟，開發嵌入式金融、Agentic 商務、AI 理財顧問與代幣化商品，失敗就快速止血。</li><li><strong>Fastest（種子與研發，預期成功率約 20%）</strong>：在核心正式環境護城河之外的沙盒內進行小額多案押注，探索自主金融、主權 LLM、智慧合約與量子計算應用。</li></ul>
-<p>而在業務全面 AI 化的同時，第 3 章認為，有件事銀行能做、也該做得比 AI 新創好：<strong>資本管理</strong>。</p>
-<div class="mck-zh-chart" data-chart="u9p6w3rb"></div>
-<p>過去十年，全球銀行業 ROE 從 10% 升到 13%，營收與成本改善貢獻了 2.0 個百分點，風險密度下降貢獻 1.8 個百分點，提高資本比率則拖累 1.2 個百分點。</p>
-<p>但接下來，監管與 AI 正在重寫各產品線的風險報酬結構。麥肯錫估算，2025 到 2028 年，全球銀行業平均 ROE 光靠產業與監管順風，就有機會升至 <strong>15.3%</strong>（+2.3 個百分點）；而透過以下四個槓桿主動管理資本的銀行，可望再多拿 <strong>1.4 個百分點 ROE 溢價，達到 16.7%</strong>（報告預估區間為 15–18%）：</p>
-<ol class="takeaways"><li>修正既有投組的風險權數資產（RWA）精準度。</li><li>新承作透過定價與結構化內建資本效率。</li><li>主動把資本輪動到高報酬產品與區域。</li><li>用 AI 工具擴大報酬率。</li></ol>
-<p>主要市場裡只有英國預期下滑，而這筆溢價足以把跌幅補回來。</p>
-<details class="gh-section" style="margin:22px 0">
-<summary class="gh-section-head">
-<div class="gh-sec-main">
-<span class="gh-sec-title">📊 展開第 3 章其餘 6 張資本配置與風險密度互動圖表（Exhibit 2, 4, 5, 7, 8, 10）</span>
-<span class="gh-sec-sub">2015–25 ROE 瀑布圖、各產品線 NRoRWA 差距、風險密度離散度、2028 效率前緣與主動報酬對照</span>
-</div>
-<span class="gh-sec-badge">6 張互動圖</span>
-</summary>
-<div style="margin-top:14px">
-<div class="mck-zh-chart" data-chart="gb3rw07k"></div>
-<div class="mck-zh-chart" data-chart="gb3d4k7x"></div>
-<div class="mck-zh-chart" data-chart="gb4rq8x2"></div>
-<div class="mck-zh-chart" data-chart="gb5sl3k9"></div>
-<div class="mck-zh-chart" data-chart="gb7bx4m9"></div>
-<div class="mck-zh-chart" data-chart="gb8pp3m1"></div>
-</div>
-</details>
-<h2 id="sec-7">7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）</h2>
-<p>這份完整報告於 2026 年 11 月 17 日發布後不到一個月，市場與監理端有兩件事和報告的提醒對得上：</p>
-<ol class="takeaways"><li><strong>支付基建迅速接軌「代理商業」</strong>：主要卡組織與支付平台已把重心從研究轉向基礎建設——Visa 透過 <a href="https://usa.visa.com/about-visa/newsroom/press-releases.html" target="_blank" rel="noopener noreferrer">Visa Intelligent Commerce</a> 與 Agentic Ready 計畫讓發卡、收單與商戶測試代理發起的交易驗證與代幣化，Stripe 與 Mastercard、OpenAI 也相繼推進代理金流與錢包授權架構。</li><li><strong>監理機關開始徵詢意見</strong>：2026 年 12 月 3 日，<a href="https://www.dfs.ny.gov/industry_guidance/industry_letters" target="_blank" rel="noopener noreferrer">紐約州金融服務署（NYDFS）</a>正式發布面向消費者的 Agentic AI 徵詢意見書（<em>Request for Information Regarding Consumer-Facing Agentic AI</em>），公開徵求意見至 2027 年 2 月 16 日，要求受監理機構針對代理誤判或未經授權交易的責任歸屬、消費者授權驗證與網路安全防護提出回饋。</li></ol>
-<h2 id="sec-8">8. 延伸對照：對照台灣金融與資安合規實務</h2>
-<p>把麥肯錫這份報告拉回台灣的金融與資安現場，兩個結構對照特別值得注意：</p>
-<ul><li><strong>台灣在區域座標上的機會與壓力</strong>：從 11 月版的〈2026 全球銀行業區域業務模式圖〉來看，台灣去中介程度達 44.3%、核心成本率僅 0.79%，代表台灣銀行業底盤精簡、表外財富管理比重在東亞並不低。一旦外部通用 AI（ChatGPT／Claude／Gemini）或跨國數位平台開始替台灣用戶比價定存、換匯、信用卡回饋甚至基金費用，這群已經習慣做表外理財的客群，轉移門檻可能不高；不過這次消費者調查的 13 國不含台灣，實際轉換率仍待本地觀察。</li><li><strong>WORTH 控制平面與金管會 2026/10 諮詢文件有幾處相通</strong>：其實台灣監理端走得並不慢——<a href="https://www.fsc.gov.tw/ch/index.jsp" target="_blank" rel="noopener noreferrer">金管會於 2026 年 10 月 13 日發布《金融業運用代理AI安全諮詢文件》</a>徵求外界意見，核心方向與麥肯錫 WORTH 恰好互相呼應：</li></ul>
-<p>1. <strong>把代理 AI 視為「具行動能力的非人類身分」</strong>：對應 WORTH 的 <code>Walls</code> 與 <code>Observability</code>，參考零信任原則（不預設信任、持續驗證、最小權限、全程可追溯）。 2. <strong>三軸風險分級採「就高不就低」</strong>：從「資料敏感度」「動作影響」「能力邊界／可擴散性」三個維度定級。筆者的做法建議是：把報告裡的「消費者多數希望自動授權停在 500 美元」放進這套分級來看——唯讀查詢與草擬分析可放在低風險區；一旦代理要跨系統呼叫工具、改動資料或觸發金流，就必須拉高到強制人工覆核與獨立監控的高風險層級。</p>
-<p>台灣金融機構接下來得練的是：流程改快之後，零信任和追溯紀錄還守得住。</p>
 <div class="gh-ui" id="gh-top">
 <div class="gh-flt-anchor" id="f-exec"></div>
 <div class="gh-flt-anchor" id="f-product"></div>
@@ -578,10 +503,10 @@ body.night .gh-ui,
 <div class="gh-flt-anchor" id="f-taiwan"></div>
 <header class="gh-hero">
 <h2>報告重點與策略索引</h2>
-<p class="gh-lead">依角色或議題快速篩選麥肯錫《2026 全球銀行業年度報告》的關鍵數據、圖表與台灣對照（純 CSS 零 JS，點擊卡片直接跳轉對應章節）。</p>
+<p class="gh-lead">依角色或議題快速篩選麥肯錫《2026 全球銀行業年度報告》的關鍵數據、圖表與台灣對照，點卡片可跳到對應章節。</p>
 <div class="gh-stats">
 <div class="gh-stat"><span class="gh-stat-num">1.3 兆美元</span><span class="gh-stat-lbl">2025 全球銀行淨利</span></div>
-<div class="gh-stat"><span class="gh-stat-num">74%</span><span class="gh-stat-lbl">AI 金融用戶用外部模型</span></div>
+<div class="gh-stat"><span class="gh-stat-num">74%</span><span class="gh-stat-lbl">AI 理財用戶用外部模型</span></div>
 <div class="gh-stat"><span class="gh-stat-num">+1.4 pp</span><span class="gh-stat-lbl">主動資本配置 ROE 溢價</span></div>
 </div>
 <nav class="gh-nav" aria-label="索引主題跳轉">
@@ -596,24 +521,24 @@ body.night .gh-ui,
 <a class="gh-chip gh-chip-all" href="#gh-top"><span>全部</span><span class="gh-chip-cnt">12</span></a>
 <a class="gh-chip" href="#f-exec"><span>董事會／高階</span><span class="gh-chip-cnt">5</span></a>
 <a class="gh-chip" href="#f-product"><span>業務／產品</span><span class="gh-chip-cnt">4</span></a>
-<a class="gh-chip" href="#f-tech"><span>AI／技術架構</span><span class="gh-chip-cnt">4</span></a>
-<a class="gh-chip" href="#f-risk"><span>風控／資安法遵</span><span class="gh-chip-cnt">4</span></a>
-<a class="gh-chip" href="#f-capital"><span>資本管理</span><span class="gh-chip-cnt">3</span></a>
+<a class="gh-chip" href="#f-tech"><span>AI／技術架構</span><span class="gh-chip-cnt">5</span></a>
+<a class="gh-chip" href="#f-risk"><span>風控／資安法遵</span><span class="gh-chip-cnt">3</span></a>
+<a class="gh-chip" href="#f-capital"><span>資本管理</span><span class="gh-chip-cnt">2</span></a>
 <a class="gh-chip" href="#f-taiwan"><span>台灣／12 月後續</span><span class="gh-chip-cnt">3</span></a>
 </div>
 </div>
 </header>
 <div class="gh-fbar">
-<span class="gh-fmsg gh-fmsg-exec">🔍 目前篩選：<strong>董事會／高階</strong>（點開下方保留的主題檢視）</span>
-<span class="gh-fmsg gh-fmsg-product">🔍 目前篩選：<strong>業務／產品</strong>（點開下方保留的主題檢視）</span>
-<span class="gh-fmsg gh-fmsg-tech">🔍 目前篩選：<strong>AI／技術架構</strong>（點開下方保留的主題檢視）</span>
-<span class="gh-fmsg gh-fmsg-risk">🔍 目前篩選：<strong>風控／資安法遵</strong>（點開下方保留的主題檢視）</span>
-<span class="gh-fmsg gh-fmsg-capital">🔍 目前篩選：<strong>資本管理</strong>（點開下方保留的主題檢視）</span>
-<span class="gh-fmsg gh-fmsg-taiwan">🔍 目前篩選：<strong>台灣／12 月後續</strong>（點開下方保留的主題檢視）</span>
+<span class="gh-fmsg gh-fmsg-exec">🔍 目前篩選：<strong>董事會／高階</strong>（下方只列相關卡片）</span>
+<span class="gh-fmsg gh-fmsg-product">🔍 目前篩選：<strong>業務／產品</strong>（下方只列相關卡片）</span>
+<span class="gh-fmsg gh-fmsg-tech">🔍 目前篩選：<strong>AI／技術架構</strong>（下方只列相關卡片）</span>
+<span class="gh-fmsg gh-fmsg-risk">🔍 目前篩選：<strong>風控／資安法遵</strong>（下方只列相關卡片）</span>
+<span class="gh-fmsg gh-fmsg-capital">🔍 目前篩選：<strong>資本管理</strong>（下方只列相關卡片）</span>
+<span class="gh-fmsg gh-fmsg-taiwan">🔍 目前篩選：<strong>台灣／12 月後續</strong>（下方只列相關卡片）</span>
 <a class="gh-fclear" href="#gh-top">✕ 清除篩選</a>
 </div>
 
-<details class="gh-section t-exec t-product t-capital t-taiwan" id="idx-macro" open>
+<details class="gh-section t-exec t-product t-tech t-capital t-taiwan" id="idx-macro" open>
 <summary class="gh-section-head">
 <div class="gh-sec-main">
 <span class="gh-sec-title">🗺️ 區域版圖、寬限期與外部 AI 入口</span>
@@ -622,10 +547,10 @@ body.night .gh-ui,
 <span class="gh-sec-badge">4 筆</span>
 </summary>
 <div class="gh-grid">
-<article class="gh-card t-exec t-capital"><a class="gh-card-link" href="#sec-1">獲利創高卻估值偏低（第 1 節） ↗</a><p class="gh-card-desc">全球金融資金 468 兆美元，表內比重降為 40%；交易與分銷貢獻 57% 獲利，但全行業 P/B 仍居末段。</p></article>
-<article class="gh-card t-exec t-taiwan"><a class="gh-card-link" href="#sec-1">2026 全球銀行業區域業務模式圖（含台灣） ↗</a><p class="gh-card-desc">11 月 Exhibit 1：台灣去中介程度約 43%（東亞最高）、核心成本率約 0.8%（低於星韓、高於日中）。</p></article>
-<article class="gh-card t-exec t-product"><a class="gh-card-link" href="#sec-2">15 年寬限期結束（第 2 節） ↗</a><p class="gh-card-desc">過去靠 55 歲以上客群換取 15 年數位緩衝；GenAI 兩年內跨世代普及（45%→55%），不再有緩衝時間。</p></article>
-<article class="gh-card t-product t-tech"><a class="gh-card-link" href="#sec-3">74% 客戶先找外部 AI（第 3 節） ↗</a><p class="gh-card-desc">23% 消費者用 GenAI 處理財務，74% 用 ChatGPT/Claude/Gemini；72% 願授權代理，但多設上限 500 美元。</p></article>
+<article class="gh-card t-exec t-capital"><a class="gh-card-link" href="#sec-1">獲利創高卻估值偏低（第 1 節） ↗</a><p class="gh-card-desc">全球金融資金 468 兆美元，表內比重降為 40%；交易與分銷貢獻 57% 獲利，但銀行業 P/B 仍是各產業最低。</p></article>
+<article class="gh-card t-exec t-taiwan"><a class="gh-card-link" href="#sec-1">2026 全球銀行業區域業務模式圖（含台灣） ↗</a><p class="gh-card-desc">11 月 Exhibit 1：台灣去中介程度為 44.3%（東亞最高）、核心成本率 0.79%（低於星韓、高於日中）。</p></article>
+<article class="gh-card t-exec t-product"><a class="gh-card-link" href="#sec-2">15 年寬限期結束（第 2 節） ↗</a><p class="gh-card-desc">過去靠 55 歲以上客群換取 15 年數位緩衝；GenAI 兩年達美國勞動人口 45%，2025 年升至 55%。</p></article>
+<article class="gh-card t-product t-tech"><a class="gh-card-link" href="#sec-3">用 AI 理財的人，74% 用外部模型（第 3 節） ↗</a><p class="gh-card-desc">23% 消費者用 GenAI 處理財務，74% 用 ChatGPT/Claude/Gemini；AI 用戶裡 72% 願授權代理，多設上限 500 美元。</p></article>
 </div>
 <div class="gh-back-wrap"><a class="gh-back" href="#gh-top">↑ 回到索引頂部</a></div>
 </details>
@@ -634,13 +559,13 @@ body.night .gh-ui,
 <summary class="gh-section-head">
 <div class="gh-sec-main">
 <span class="gh-sec-title">⚙️ 機構智慧、Tokenomics 與 WORTH 控制平面</span>
-<span class="gh-sec-sub">從 80% 個人效率到 6% EBIT 的流程斷層，與機器速度資安防禦</span>
+<span class="gh-sec-sub">從跨產業 80% 個人效率到 6% EBIT 的流程斷層，與機器速度資安防禦</span>
 </div>
 <span class="gh-sec-badge">4 筆</span>
 </summary>
 <div class="gh-grid">
-<article class="gh-card t-product t-tech"><a class="gh-card-link" href="#sec-4">52 個代理案例 ROI 基準（第 4 節） ↗</a><p class="gh-card-desc">麥肯錫估算平均 10 個月回收、三年期 ROI 約 2.9 倍；但跨產業僅 6% 認為 AI 顯著貢獻 EBIT，主因未重設流程。</p></article>
-<article class="gh-card t-tech"><a class="gh-card-link" href="#sec-4">機構智慧三層護城河（第 4 節） ↗</a><p class="gh-card-desc">Data（48% 高管認最大障礙）→ Context → Judgment, encoded（如 DBS 企金系統），搭配 Agentic Mission Factory。</p></article>
+<article class="gh-card t-product t-tech"><a class="gh-card-link" href="#sec-4">52 個代理案例 ROI 基準（第 4 節） ↗</a><p class="gh-card-desc">麥肯錫估算平均 10 個月回收、三年期 ROI 約 2.9 倍；跨產業僅 6% 認為 AI 顯著貢獻 EBIT，流程沒重設是原因之一。</p></article>
+<article class="gh-card t-tech"><a class="gh-card-link" href="#sec-4">機構智慧三層護城河（第 4 節） ↗</a><p class="gh-card-desc">Data（48% 受訪銀行高管認為資料就緒度是最大障礙）→ Context → Judgment, encoded（如 DBS 企金系統），搭配 Agentic Mission Factory。</p></article>
 <article class="gh-card t-tech t-risk"><a class="gh-card-link" href="#sec-5">Tokenomics 與機器速度威脅（第 5 節） ↗</a><p class="gh-card-desc">AI 維運最高可達人力成本 20%；FBI 2025 首度統計 AI 犯罪損失約 9 億美元，寫入權限代理等同新型內部人。</p></article>
 <article class="gh-card t-risk t-tech"><a class="gh-card-link" href="#sec-5">WORTH 單一控制平面（第 5 節） ↗</a><p class="gh-card-desc">Walls 權限牆、Observability 可重播復原、Responsible AI、Tokenomics、Hallucination 無引用攔截。</p></article>
 </div>
@@ -656,7 +581,7 @@ body.night .gh-ui,
 <span class="gh-sec-badge">2 筆</span>
 </summary>
 <div class="gh-grid">
-<article class="gh-card t-exec"><a class="gh-card-link" href="#sec-6">三速組織架構（第 6 節） ↗</a><p class="gh-card-desc">依預期成功率分流：Fast（>90% 核心現代化）、Faster（~50% 戰情室孵化）、Fastest（~20% 沙盒外種子研發）。</p></article>
+<article class="gh-card t-exec"><a class="gh-card-link" href="#sec-6">三速組織架構（第 6 節） ↗</a><p class="gh-card-desc">依預期成功率分流：Fast（>90% 核心現代化）、Faster（~50% 戰情室孵化）、Fastest（~20% 沙盒內種子研發）。</p></article>
 <article class="gh-card t-capital t-exec"><a class="gh-card-link" href="#sec-6">主動資本配置 +1.4 pp ROE（第 6 節） ↗</a><p class="gh-card-desc">2025→2028 年全球平均 ROE 順風可望達 15.3%，主動優化 RWA 與組合輪動者可達 16.7%（區間 15–18%）。</p></article>
 </div>
 <div class="gh-back-wrap"><a class="gh-back" href="#gh-top">↑ 回到索引頂部</a></div>
@@ -671,16 +596,88 @@ body.night .gh-ui,
 <span class="gh-sec-badge">2 筆</span>
 </summary>
 <div class="gh-grid">
-<article class="gh-card t-product t-taiwan"><a class="gh-card-link" href="#sec-7">12 月後續：NYDFS 與支付基建（第 7 節） ↗</a><p class="gh-card-desc">NYDFS 2026-12-03 發布消費者代理 AI RFI；Visa、Stripe 與 Mastercard 同步推進代理交易代幣化與驗證。</p></article>
+<article class="gh-card t-product t-taiwan"><a class="gh-card-link" href="#sec-7">12 月後續：NYDFS 與支付基建（第 7 節） ↗</a><p class="gh-card-desc">NYDFS 2026-12-03 發布消費者代理 AI RFI；延續報告提到的布局，Visa、Stripe 與 Mastercard 同步推進代理代幣化。</p></article>
 <article class="gh-card t-risk t-taiwan"><a class="gh-card-link" href="#sec-8">台灣金管會 2026/10 諮詢文件對照（第 8 節） ↗</a><p class="gh-card-desc">將代理 AI 視為「非人類身分」納入零信任，採三軸「就高不就低」分級，與 WORTH 控制平面互相呼應。</p></article>
 </div>
 <div class="gh-back-wrap"><a class="gh-back" href="#gh-top">↑ 回到索引頂部</a></div>
 </details>
-
-<p class="gh-foot">純 CSS 零 JS 互動索引・支援手機直屏與深色模式</p>
 </div>
+<h2 id="sec-1">1. 獲利創高之後，銀行的錢從哪裡賺？</h2>
+<p>先把帳面拆開來看。截至 2025 年，全球金融系統中介的資金總量達到 468 兆美元，但<strong>停留在銀行資產負債表內的比重，已經從 2022 年的 44% 降到 2025 年的 40%</strong>。真正撐起獲利的，是交易銀行與通路分銷——這兩塊佔銀行總營收 47%，卻貢獻了 <strong>57% 的獲利</strong>；相較之下，傳統資產負債表業務佔營收 53%，僅貢獻 43% 獲利。</p>
+<p>麻煩的是，新進者切的也正是這幾塊。</p>
+<div class="mck-zh-chart" data-chart="g7q4m2xe"></div>
+<p>麥肯錫用兩個指標幫全球銀行業畫了一張新地圖（見上圖）：縱軸是「金融去中介程度」（表外零售投資、保險與機構管理資產佔表內外總業務量的比率），橫軸是「核心銀行成本率」（營業費用佔平均資產比率，越往右成本越低）。</p>
+<ul><li><strong>北美與西歐澳紐</strong>：美國去中介程度超過七成（72.0%），仰賴資本市場與財富管理；北歐的瑞典、芬蘭則把表外比重拉高到約六成到六成六，同時維持約 0.89%–0.98% 的低成本率。</li><li><strong>東亞及太平洋（含台灣）</strong>：整體高度依賴資產負債表存放款與企業融資，但營運成本極低。在 11 月版圖的精確數據中，<strong>台灣的去中介程度是東亞最高（44.3%），核心成本率僅 0.79%，低於星、韓，高於日、中</strong>，呈現「成本精簡、表外投資商品比重不低」的結構。</li><li><strong>環球全能銀行退場</strong>：過去十年花旗退出 13 個消費金融市場、匯豐縮減據點，全球前 20 大市值銀行（不含陸銀）中的「全球型全能銀行」從 2005 年 10 家、2015 年 6 家，縮水到 2025 年只剩 <strong>4 家</strong>，改由星展（DBS）、BBVA、OTP 這類區域平台銀行補上。</li></ul>
+<p>與此同時，純網銀（Neobank）與成熟金融科技公司已經跨過實驗期。全球前 1,000 大 Fintech 佔千強銀行與 Fintech 總營收的比例，從 2021 年 10% 升至 2025 年 <strong>17%</strong>，總市值卻已達千強銀行的 <strong>37%</strong>；美國 2025 年銀行執照申請件數也從前一年 1 件跳升到 <strong>21 件</strong>。依 11 月完整版數據，Revolut 客戶達 8,000 萬戶（ROE 約 35%，5 月版揭露員工約 1.2 萬人）、Nubank 客戶達 1.47 億戶（ROE 逾 30%，5 月版揭露員工約 1 萬人），客戶做到這麼大，ROE 還能有三成以上。</p>
+<div class="mck-zh-chart" data-chart="x4t9h2mf"></div>
+<h2 id="sec-2">2. 為什麼這一次，銀行沒有 15 年寬限期了？</h2>
+<p>過去二十年，銀行業在網路與智慧型手機浪潮裡總是走得比零售、媒體慢，卻沒出大事，背後有一個結構性的保護傘——報告稱之為<strong>「技術寬限期悖論（grace period paradox）」</strong>。</p>
+<p>在傳統銀行裡，貢獻最多營收與獲利的是 55 歲以上的高價值客群；這群人數位化速度同樣偏慢，讓銀行可以從容地花 <strong>15 年</strong>才讓 45% 的美國勞動人口轉進數位銀行。但這個緩衝帶把銀行拖進另一個成本泥淖：實體分行只收掉兩到三成，電話客服、網銀、App、AI 聊天機器人卻一層層疊上去。結果美國銀行業的科技支出高於接下來四個產業的總和，2010 至 2022 年的全要素生產力（TFP）卻排在所有產業後段班。</p>
+<div class="mck-zh-chart" data-chart="k3r8v5ny"></div>
+<p><strong>這一次沒有寬限期了。</strong>生成式 AI 只花兩年就讓 45% 的美國勞動人口採用（2025 年升至 55%），而且年長族群與年輕族群幾乎同步上車。歐洲 2025 年零售銀行調查（n=21,000）也顯示，Fintech 在淨滿意度領先傳統銀行 24 個百分點（39 vs. 15），連長期被銀行視為護城河的「信任分數」也被以 8.3 比 7.9 反超。</p>
+<h2 id="sec-3">3. 客戶還在銀行開戶，做決定的已經是外部 AI</h2>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/illustration-agent-intermediary-9x16.webp"><img src="images/illustration-agent-intermediary-16x9.webp" alt="外部 AI 代理站在客戶與銀行之間" width="1664" height="936" loading="lazy" style="--ar-d:1664/936;--ar-m:936/1664" tabindex="0" role="button" aria-label="放大圖片：外部 AI 代理站在客戶與銀行之間"></picture><figcaption>圖：當外部 AI 代理站在客戶與銀行之間接手比較與決策，傳統金庫正退居背景的資金軌道。</figcaption></figure>
+<p>麥肯錫在 2026 年 6 月針對 13 國、46,000 名零售銀行客戶做的調查，直接畫出入口轉移的幅度：</p>
+<div class="mck-zh-chart" data-chart="b4n8w3ct"></div>
+<ul><li>92% 受訪者知道生成式 AI，<strong>23% 已經用來處理銀行與理財問題</strong>。</li><li>在這群用 AI 處理財務的人裡面，<strong>74% 直接使用 ChatGPT、Claude 或 Gemini</strong>，是銀行自家聊天機器人（37%）的兩倍。</li><li>在受訪的 AI 使用者裡，<strong>72% 願意授權 AI 代理執行至少一項金融任務</strong>，但大多數人希望代理「動手前先詢問」，且<strong>把自動授權上限壓在 500 美元</strong>。</li><li><strong>信任還在，但耐心有限</strong>：在 AI 使用者當中，62% 仍優先想用主往來銀行提供的 AI 工具；不過約半數坦言，如果自家銀行的 AI 不夠好用，就可能改用第三方金融 App。</li></ul>
+<aside class="note"><p>重點：交易最終還是回到銀行帳上結算，但決定「錢放哪個帳戶、怎麼搬移資金」的對話，越來越常在銀行系統外面發生。</p></aside>
+<p>這直接打中銀行最依賴的利潤池。全球零售銀行約有六成營收來自淨利息收入，過去全靠客戶「懶得天天比利率」的惰性紅利；但 AI 代理能即時監測餘額、自動把閒錢掃進高息帳戶，繳費前再自動撥回支票帳戶。報告引述前一年模型指出，只要 <strong>5% 到 10%</strong> 的支票存款因此搬動，全產業存款獲利就可能掉 <strong>20%</strong>。</p>
+<p>更現實的是，許多銀行宣布要「封鎖外部 AI 代理」，但麥肯錫旗下 QuantumBlack 實測發現，現在有些代理已能模擬人類滑鼠點擊行為，連金融機構最新的防禦牆都偵測不到。面對這層新中介，目前浮現兩種早期做法：被動透過 Plaid 這類介面當外部 AI 的<strong>資料來源（Data Source）</strong>，或是像西班牙 BBVA 主動把產品查詢做進 ChatGPT 裡當成<strong>新門市（Storefront）</strong>；報告另提出生成式引擎優化（GEO）與銀行系認證機制（例如假想的「Sign in with Zelle」）等可能的守法。</p>
+<p>至於穩定幣，報告則給出相對冷靜的數字對照：市場喊出 2030 年達 4 兆美元的預測，但目前全球流通量約 3,000 億美元、2025 年實質支付活動約 4,000 億美元，與全球整體金流相比仍小；不過隨著使用增加，企業未來可能不必保留那麼多用於跨境支付的現金緩衝。</p>
+<h2 id="sec-4">4. 跨產業八成受訪者變快了，為何只有 6% 認為 AI 顯著貢獻獲利？</h2>
+<p>鏡頭轉回銀行內部。麥肯錫追蹤 52 個 Agentic AI 案例，估算出的回報數字很誘人：平均投資回收期約 <strong>10 個月</strong>、三年期 ROI 約 <strong>2.9 倍</strong>——例如某銀行投 3,000 萬美元用代理做主機程式碼現代化，預計年省 2,500 萬美元；另一家投 3,200 萬美元自動化內控系統，預計年省 5,000 萬美元。</p>
+<p>但換成跨產業的「2026 State of AI」調查，卻出現一個明顯落差：<strong>80% 跨產業受訪者看到個人生產力提升，卻只有 6% 認為 AI 對息前稅前利潤（EBIT）產生顯著貢獻。</strong></p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-value-gap-zh-mobile.svg"><img src="images/fig-value-gap-zh.svg" alt="跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？" width="1100" height="600" loading="lazy" style="--ar-d:1100/600;--ar-m:720/875" tabindex="0" role="button" aria-label="放大圖片：跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？"></picture><figcaption>圖：個人省下的零碎時間若沒有接上流程重設，就進不了損益表；銀行真正的門檻在於建置機構智慧三層護城河。</figcaption></figure>
+<p>單一工作變快了，整條流程沒跟著改：</p>
+<ol class="takeaways"><li><strong>零碎時間不能變現</strong>：代理把單項作業時間壓縮約 60%，但員工每天省下一兩小時零碎時間，沒辦法直接轉成成本下降。</li><li><strong>報告變快，委員會還是禮拜四才開</strong>：授信備忘錄幾分鐘寫完，依然得卡在每週一次的人工審查會。跨產業中僅約四分之一導入生成式 AI 的企業真正重設計過營運流程。</li><li><strong>只算使用人數，不看業務成果</strong>：許多銀行只追蹤「多少員工用了 AI」，沒有重組角色。麥肯錫 2026 年 5 月針對 334 位產品與工程主管的調查顯示，<strong>有重設角色與工作流的團隊，成為頂尖加速器的比例達 40%，沒改組織的團隊只有 27%</strong>。</li></ol>
+<p>當所有銀行都能買到同一顆前沿大模型，報告用 F1 車隊比喻：就算大家用同一具賓士引擎，決定冠軍的是底盤、遙測數據與進站換胎速度。對銀行來說，這座底盤叫做<strong>「機構智慧（Institutional Intelligence）」</strong>的三層結構：</p>
+<ul><li><strong>資料層（Data）</strong>：Customer 360、Credit 360 這類代理可直接調用的可靠資料產品（48% 受訪銀行高管把「資料就緒度」排在導入障礙第一名）。</li><li><strong>脈絡層（Context）</strong>：在資料送進模型之前，先把客戶帳戶、法律義務與存取權限映射清楚，讓所有代理看到同一套事實。</li><li><strong>判斷力編碼（Judgment, encoded）</strong>：把資深授信官沒寫進作業手冊的經驗轉成可重用規格——例如星展銀行（DBS）2026 年 8 月把這三層架構推給約 1,500 名企業金融行員，讓代理直接草擬可送審的授信報告。</li></ul>
+<p>組織節奏也得跟著改。領先銀行把兩週一次的 Sprint 與繁瑣會議儀式，縮成 1 到 2 天的短循環搭配代理夜間執行，並成立專門拆解端到端任務的<strong>「Agentic Mission Factory（代理任務工廠）」</strong>。</p>
+<p>「一人代理公司（one-person agentic company）」也值得銀行留意：這類靠少數人類把關、其餘交給代理運作的極簡新創，未來同時會是銀行的企金客戶、對手與內部挑戰者單位的藍圖。</p>
+<h2 id="sec-5">5. 業務跑進「機器速度」，WORTH 控制平面怎麼接住？</h2>
+<p>當代理開始夜間自動寫程式、跨系統查帳甚至發起支付，風險與成本的性質也跟著突變。</p>
+<p>首先是算力帳單。麥肯錫指出，代理式工作負載會讓 <strong>token、算力與 AI 維運支出最高達到人力成本的 20%</strong>。許多人想靠「把簡單問題導向小模型」省錢，卻容易撞上一個架構悖論：<strong>要判斷這筆查詢簡不簡單，往往得先用昂貴的前沿大模型看過才知道</strong>，這時再轉給小模型可能就不划算。所以帳要用 AI FinOps 管，路由怎麼兼顧品質和成本，得在架構設計時決定。</p>
+<p>更迫切的是安全邊界。<strong>FBI 在 2025 年首度將 AI 相關犯罪單獨列項統計，回報損失約 9 億美元。</strong>過去的對話詐騙受限於駭客人工精力，現在機器的邊際對話成本不到一美分，攻擊方可能同時發動百萬條個人化對話，防禦方卻還用人工速度回應。而在銀行內部，一個擁有帳戶或支付「寫入權限」的代理，本質上就是新型態的內部人——但現行替人類員工設計的四眼覆核（four-eyes）與事後抽樣稽核，完全追不上機器速度。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-worth-plane-zh-mobile.svg"><img src="images/fig-worth-plane-zh.svg" alt="機器速度風險與「WORTH」單一控制平面" width="1100" height="615" loading="lazy" style="--ar-d:1100/615;--ar-m:720/1105" tabindex="0" role="button" aria-label="放大圖片：機器速度風險與「WORTH」單一控制平面"></picture><figcaption>圖：將權限、可觀測性、負責任 AI、Token 成本與幻覺控制整合成單一控制平面 WORTH，並對照外部犯罪與金管會諮詢文件。</figcaption></figure>
+<p>報告建議用一個包覆銀行 8 層技術架構（L1–L8）的單一控制平面，把成本、安全與合規管起來——<strong>WORTH</strong>：</p>
+<ul><li><strong>W（Walls 權限牆）</strong>：嚴格區分讀取與寫入權限，讀帳可以自動做，動撥資金或高風險變更必須等人類簽核。</li><li><strong>O（Observability &amp; orchestration 可觀測與協調）</strong>：每一次代理執行都要留下完整日誌與可重播軌跡，中央控制台隨時能限流或復原。</li><li><strong>R（Responsible &amp; resilient AI 負責任與韌性 AI）</strong>：輸入與輸出皆經合規、偏誤與安全檢核，一旦控制失效立即切回安全備援。</li><li><strong>T（Tokenomics 經濟治理）</strong>：每條工作流按 token、模型與工具呼叫計價，在品質達標的前提下路由到最省成本的模型。</li><li><strong>H（Hallucination control 幻覺控制）</strong>：輸出前對照核准來源檢查，找不到依據與引用的回答一律攔截不放行。</li></ul>
+<h2 id="sec-6">6. 三速組織與資本配置的四個槓桿</h2>
+<p>銀行不可能、也不該把所有部門都推到新創的速度。報告從 2016–2025 年全球近 30 萬項金融產品整理出的趨勢顯示，銀行與 Fintech 約 <strong>70%</strong> 的新點子集中在熱門領域，其中約 <strong>10%</strong> 屬於動能高、滲透低且實績有限的區間，AI 與數位資產明顯偏在這一塊——如果用同一套節奏管核心帳務與高風險實驗，不是創新卡住，就是核心系統出事。</p>
+<div class="mck-zh-chart" data-chart="p6w2c9ha"></div>
+<p>因此，銀行需要<strong>「三速組織（Multispeed Banking）」</strong>：</p>
+<ul><li><strong>Fast（日常業務，報告預期成功率 &gt;90%）</strong>：核心系統現代化、客服與營運副駕，直接嵌進既有流程與合規框架內加速。</li><li><strong>Faster（孵化與加速器，預期成功率約 50%）</strong>：獨立戰情室與外部結盟，開發代理對代理交易、Agentic 商務、AI 理財顧問與代幣化商品。</li><li><strong>Fastest（種子與研發，預期成功率約 20%）</strong>：在實驗室／沙盒環境中進行小額多案押注，探索自主金融、主權 LLM、智慧合約與量子計算應用。</li></ul>
+<p>而在業務全面 AI 化的同時，報告第三章認為，有件事銀行能做、也該做得比 AI 新創好：<strong>資本管理</strong>。</p>
+<div class="mck-zh-chart" data-chart="u9p6w3rb"></div>
+<p>過去十年，全球銀行業 ROE 從 10% 升到 13%，營收與成本改善貢獻了 2.0 個百分點，風險密度下降貢獻 1.8 個百分點，降低備抵呆帳貢獻 0.3 個百分點，提高資本比率則拖累 1.2 個百分點。</p>
+<p>但接下來，監管與 AI 正在重寫各產品線的風險報酬結構。麥肯錫估算，2025 到 2028 年，全球銀行業平均 ROE 光靠產業與監管順風，就有機會升至 <strong>15.3%</strong>（+2.3 個百分點）；五個主要市場中只有英國的風險調整後報酬預期下滑，而主動配置資本足以把跌幅補回來。報告指出，透過以下四個槓桿主動管理資本的銀行，可望再多拿 <strong>1.4 個百分點 ROE 溢價，達到 16.7%</strong>（報告預估區間為 15–18%）：</p>
+<ol class="takeaways"><li>修正既有投組的風險權數資產（RWA）精準度。</li><li>新承作透過定價與結構化內建資本效率。</li><li>主動把資本輪動到高報酬產品與區域。</li><li>用 AI 工具擴大報酬率。</li></ol>
+<details class="gh-section" style="margin:22px 0">
+<summary class="gh-section-head">
+<div class="gh-sec-main">
+<span class="gh-sec-title">📊 展開報告第三章另外 6 張資本配置與風險密度互動圖表（Exhibit 2, 4, 5, 6, 8, 9）</span>
+<span class="gh-sec-sub">2015–25 ROE 瀑布圖、各產品線 NRoRWA 差距、風險密度離散度、2028 報酬前緣與主動報酬對照</span>
+</div>
+<span class="gh-sec-badge">6 張互動圖</span>
+</summary>
+<div style="margin-top:14px">
+<div class="mck-zh-chart" data-chart="gb3rw07k"></div>
+<div class="mck-zh-chart" data-chart="gb3d4k7x"></div>
+<div class="mck-zh-chart" data-chart="gb4rq8x2"></div>
+<div class="mck-zh-chart" data-chart="gb5sl3k9"></div>
+<div class="mck-zh-chart" data-chart="gb7bx4m9"></div>
+<div class="mck-zh-chart" data-chart="gb8pp3m1"></div>
+</div>
+</details>
+<h2 id="sec-7">7. 後續發展：報告發布後的一個月（2026-11-17 → 12-13）</h2>
+<p>這份完整報告於 2026 年 11 月 17 日發布後不到一個月，市場與監理端有兩件事和報告的提醒對得上：</p>
+<ol class="takeaways"><li><strong>支付基建延續報告提到的代理布局</strong>：延續報告裡提到的支付網標準化方向，Visa 透過 <a href="https://usa.visa.com/about-visa/newsroom/press-releases.html" target="_blank" rel="noopener noreferrer">Visa Intelligent Commerce</a> 與 Agentic Ready 計畫讓發卡、收單與商戶測試代理發起的交易驗證與代幣化，Stripe 與 Mastercard、OpenAI 也相繼推進代理金流與錢包授權架構。</li><li><strong>監理機關開始徵詢意見</strong>：2026 年 12 月 3 日，<a href="https://www.dfs.ny.gov/industry_guidance/industry_letters" target="_blank" rel="noopener noreferrer">紐約州金融服務署（NYDFS）</a>正式發布面向消費者的 Agentic AI 徵詢意見書（<em>Request for Information Regarding Consumer-Facing Agentic AI</em>），公開徵求意見至 2027 年 2 月 16 日，徵詢各界針對代理誤判或未經授權交易的責任歸屬、消費者授權驗證與網路安全防護的意見。</li></ol>
+<h2 id="sec-8">8. 延伸對照：台灣金融與資安合規實務</h2>
+<p>把麥肯錫這份報告拉回台灣的金融與資安現場，兩個結構對照特別值得注意：</p>
+<ul><li><strong>台灣在區域座標上的機會與壓力</strong>：從 11 月版的〈2026 全球銀行業區域業務模式圖〉來看，台灣去中介程度達 44.3%、核心成本率僅 0.79%，代表台灣銀行業底盤精簡、表外管理資產比重在東亞並不低；不過這次消費者調查的 13 國不含台灣，外部 AI 對本地客戶黏性的實際衝擊仍待觀察。</li><li><strong>WORTH 控制平面與金管會 2026/10 諮詢文件互相呼應</strong>：<a href="https://www.fsc.gov.tw/ch/index.jsp" target="_blank" rel="noopener noreferrer">金管會於 2026 年 10 月 13 日發布《金融業運用代理AI安全諮詢文件》</a>徵求外界意見，兩個重點與麥肯錫 WORTH 方向相近：</li></ul>
+<p>- <strong>把代理 AI 視為「具行動能力的非人類身分」</strong>：對應 WORTH 的 <code>Walls</code> 與 <code>Observability</code>，參考零信任原則（不預設信任、持續驗證、最小權限、全程可追溯）。 - <strong>三軸風險分級採「就高不就低」</strong>：從「資料敏感度」「動作影響」「能力邊界／可擴散性」三個維度定級。本文建議的做法是，唯讀查詢與草擬分析可放在低風險區；一旦代理要跨系統呼叫工具、改動資料或觸發金流，就必須拉高到強制人工覆核與獨立監控的高風險層級。</p>
+<p>台灣金融機構接下來得練的是：流程變快之後，零信任和追溯紀錄仍要守得住。</p>
 <h2 id="sec-9">製作說明</h2>
-<p>本導讀由 AI 模型完成，不是人類分析，未經人工逐句校稿：Codex（<code>gpt-6.1-terra</code>）統籌證據帳本、撰寫主文與繪圖／生圖，Claude Code（<code>sonnet</code>）與 AGY 協助事實查證與總編輯審查。內容整合 2026 年 5 月預覽版與 11 月完整版兩份英文 PDF（其中 5 月版部分 2025 財報僅涵蓋約 60% 已公布樣本），部分細節已節略；圖表係依原報告數據與視覺位置轉譯為台灣繁體中文，僅供研究導讀使用。</p>
+<p>本導讀由 AI 模型整理，未經人工逐句校稿：Codex（<code>gpt-6.1-terra</code>）整理來源、撰寫主文與繪圖／生圖，Claude Code（<code>sonnet</code>）與 AGY 協助事實查證與總編輯審查。內容整合 2026 年 5 月預覽版與 11 月完整版兩份英文報告（5 月版撰寫時，樣本銀行僅約 60% 公布 2025 年財報），部分細節已節略；圖表係依原報告數據轉譯為繁體中文，僅供研究導讀使用。</p>
 <h2 id="sec-10">來源清單</h2>
 <ul class="sources"><li><a href="https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review#/" target="_blank" rel="noopener noreferrer">Global Banking Annual Review 2026: Precision with speed</a>，McKinsey &amp; Company，2026-11-17（含 51 頁完整版報告與互動圖表）。</li><li><a href="https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf" target="_blank" rel="noopener noreferrer">Global Banking Annual Review 2026: Precision with speed (May 2026 Preview, 28 pp.)</a>，McKinsey &amp; Company，2026-05。</li><li><a href="https://www.dfs.ny.gov/industry_guidance/industry_letters" target="_blank" rel="noopener noreferrer">NYDFS Industry Letters — Request for Information Regarding Consumer-Facing Agentic AI</a>，New York State Department of Financial Services，2026-12-03。</li><li><a href="https://usa.visa.com/about-visa/newsroom/press-releases.html" target="_blank" rel="noopener noreferrer">Visa Newsroom — Visa Intelligent Commerce / Agentic Ready</a>，Visa，2026-11。</li><li><a href="https://www.fsc.gov.tw/ch/index.jsp" target="_blank" rel="noopener noreferrer">金融監督管理委員會全球資訊網（2026-10-13《金融業運用代理AI安全諮詢文件》）</a>，中華民國金融監督管理委員會，2026-10-13。</li></ul>
 </article></main>
@@ -708,7 +705,7 @@ body.night .gh-ui,
 </script>
 <script data-polish>
 (function() {
-  var D = {"g7q4m2xe": {"enclosure": {"we": "M522.63,181.95c-48.74,7-144.81,23.59-173.05,60.53-43.52,56.92-31.66,152.97,41.02,197.57,73.61,45.17,135.62,49.62,227.45,30.42,66.64-26.3,51.14-34.27,62.24-85.93,13.54-63.03-6.33-149.19-38.86-171.41-37.23-25.42-72.59-35.44-118.79-31.19Z", "see": "M236.11,670.35c-13.28,85.7,94.18,69.68,150.02,39.05,103.29-56.64,154.23-113.93,181-216.98,5.7-21.94-3.13-40.81-22.24-52.36-26.7-36.76-117.25-39.5-163.88-41.39-50.72-2.05-80.25,77.86-94.85,120.6-18.66,46.15-42.39,102.93-50.05,151.09Z", "latam": "M268.14,272.14c-79.03-24.34-151.11,35-161.37,104.87-8.07,54.97-4.61,177.58,5.25,236.59,4.89,29.26,47.93,35.33,63.83,27.96,45.88-21.27,18.04-126.38,115.71-195.88,38.05-40.42,120.59-35.88,131.53-89.38,5.35-26.19-119.09-72.48-138.93-77.9,0,0-16.02-6.27-16.02-6.27Z", "na": "M319.75,145.95c-24.06,6.8-45.54,31.74-13.12,42.88,0,0,21.34,14.6,26.21,20.62,24.54,30.33,64.71,49.6,97.98,74.37,9.51,7.08,29.27,4.6,39.28,0,24.76-11.36,21.49-33.05,16.34-53.43-7.14-12.3-48.45-57.76-61.01-68.15-19.9-16.45-65.39-22.62-105.68-16.28Z", "eap": "M606.69,364.35c-30.42,2.01-58.5,8.39-88.76,26.24-28.95,17.07-38.54,20.87-22.25,48.5,20.72,14.56,65.13,48.78,80.45,66.73,11.65,10.35,27.51,19.74,45.75,20.74,14.34.51,36.85,1.43,47.49-8.57,18.56-34.2,19.65-90.62,5.64-125.87-11.5-29.65-35.17-29.15-68.32-27.76Z", "gcc": "M569.88,548.11c-15.53,26.47-77.54,88.73-63.93,109.23,0,0,26.37,18.8,26.37,18.8,24.66,17.69,99.9,27.17,121.2,2.3,7.57-8.83,27.1-53.67,23.17-76.87-.72-14.52-2.65-46.97-17.7-56.6-16.78-10.74-68.04-20.17-89.11,3.14Z"}, "regions": [{"key": "na", "name": "北美", "color": "#7a7770"}, {"key": "latam", "name": "拉丁美洲", "color": "#2c5ea8"}, {"key": "we", "name": "西歐、澳紐", "color": "#1f8ac0"}, {"key": "eap", "name": "東亞及太平洋", "color": "#984b33"}, {"key": "see", "name": "歐亞非部分國家", "color": "#2d8a7e"}, {"key": "gcc", "name": "海灣合作委員會", "color": "#222220"}], "data": [{"en": "US", "zh": "美國", "x": 2.241, "y": 71.98, "r": "na", "solo": false}, {"en": "Canada", "zh": "加拿大", "x": 1.549, "y": 60.13, "r": "na", "solo": false}, {"en": "Brazil", "zh": "巴西", "x": 2.846, "y": 56.18, "r": "latam", "solo": false}, {"en": "Chile", "zh": "智利", "x": 1.879, "y": 47.32, "r": "latam", "solo": false}, {"en": "Colombia", "zh": "哥倫比亞", "x": 2.825, "y": 36.7, "r": "latam", "solo": false}, {"en": "Mexico", "zh": "墨西哥", "x": 3.772, "y": 44.27, "r": "latam", "solo": false}, {"en": "Peru", "zh": "秘魯", "x": 3.504, "y": 17.47, "r": "latam", "solo": false}, {"en": "Australia", "zh": "澳洲", "x": 1.091, "y": 51.42, "r": "we", "solo": false}, {"en": "Belgium", "zh": "比利時", "x": 1.031, "y": 41.73, "r": "we", "solo": false}, {"en": "Denmark", "zh": "丹麥", "x": 0.724, "y": 42.1, "r": "we", "solo": false}, {"en": "Finland", "zh": "芬蘭", "x": 0.887, "y": 59.63, "r": "we", "solo": false}, {"en": "France", "zh": "法國", "x": 1.236, "y": 40.16, "r": "we", "solo": false}, {"en": "Germany", "zh": "德國", "x": 1.14, "y": 45.58, "r": "we", "solo": false}, {"en": "Ireland", "zh": "愛爾蘭", "x": 1.466, "y": 38.1, "r": "we", "solo": false}, {"en": "Italy", "zh": "義大利", "x": 1.535, "y": 47.78, "r": "we", "solo": false}, {"en": "Netherlands", "zh": "荷蘭", "x": 1.185, "y": 58.82, "r": "we", "solo": false}, {"en": "New Zealand", "zh": "紐西蘭", "x": 1.55, "y": 54, "r": "we", "solo": false}, {"en": "Norway", "zh": "挪威", "x": 0.819, "y": 38.23, "r": "we", "solo": false}, {"en": "Sweden", "zh": "瑞典", "x": 0.98, "y": 66.06, "r": "we", "solo": false}, {"en": "Switzerland", "zh": "瑞士", "x": 1.581, "y": 59.73, "r": "we", "solo": false}, {"en": "UK", "zh": "英國", "x": 1.184, "y": 48.6, "r": "we", "solo": false}, {"en": "China", "zh": "中國", "x": 0.589, "y": 28.76, "r": "eap", "solo": false}, {"en": "Hong Kong", "zh": "香港", "x": 0.986, "y": 35.51, "r": "eap", "solo": false}, {"en": "Japan", "zh": "日本", "x": 0.621, "y": 39.43, "r": "eap", "solo": false}, {"en": "South Korea", "zh": "南韓", "x": 1.183, "y": 38.32, "r": "eap", "solo": false}, {"en": "Malaysia", "zh": "馬來西亞", "x": 1.119, "y": 40.65, "r": "eap", "solo": false}, {"en": "Singapore", "zh": "新加坡", "x": 0.982, "y": 37.78, "r": "eap", "solo": false}, {"en": "Taiwan", "zh": "台灣", "x": 0.787, "y": 44.3, "r": "eap", "solo": false}, {"en": "Austria", "zh": "奧地利", "x": 1.629, "y": 32.27, "r": "see", "solo": false}, {"en": "Czechia", "zh": "捷克", "x": 1.09, "y": 21.79, "r": "see", "solo": false}, {"en": "India", "zh": "印度", "x": 2.226, "y": 37.28, "r": "see", "solo": false}, {"en": "Indonesia", "zh": "印尼", "x": 2.664, "y": 19.4, "r": "see", "solo": false}, {"en": "Morocco", "zh": "摩洛哥", "x": 1.783, "y": 27.84, "r": "see", "solo": false}, {"en": "Philippines", "zh": "菲律賓", "x": 2.512, "y": 9.33, "r": "see", "solo": false}, {"en": "Poland", "zh": "波蘭", "x": 1.899, "y": 17.95, "r": "see", "solo": false}, {"en": "Portugal", "zh": "葡萄牙", "x": 1.359, "y": 22.9, "r": "see", "solo": false}, {"en": "Romania", "zh": "羅馬尼亞", "x": 2.364, "y": 29.17, "r": "see", "solo": false}, {"en": "Russia", "zh": "俄羅斯", "x": 1.7, "y": 13, "r": "see", "solo": false}, {"en": "Slovakia", "zh": "斯洛伐克", "x": 1.065, "y": 36.01, "r": "see", "solo": false}, {"en": "Slovenia", "zh": "斯洛維尼亞", "x": 1.919, "y": 23.01, "r": "see", "solo": false}, {"en": "Spain", "zh": "西班牙", "x": 1.331, "y": 30.73, "r": "see", "solo": false}, {"en": "Türkiye", "zh": "土耳其", "x": 2.766, "y": 2.3, "r": "see", "solo": false}, {"en": "Qatar", "zh": "卡達", "x": 0.728, "y": 22.49, "r": "gcc", "solo": false}, {"en": "Saudi Arabia", "zh": "沙烏地阿拉伯", "x": 0.99, "y": 9.5, "r": "gcc", "solo": false}, {"en": "UAE", "zh": "阿聯", "x": 0.964, "y": 11.88, "r": "gcc", "solo": false}, {"en": "South Africa", "zh": "南非", "x": 2.819, "y": 61.88, "r": "out", "solo": true}, {"en": "Vietnam", "zh": "越南", "x": 1.132, "y": 5.14, "r": "out", "solo": true}]}, "x4t9h2mf": {"named": [{"n": "Wio", "ax": 23.905, "ay": 113, "x": 24, "y": 113, "per": "2023–25"}, {"n": "微眾銀行 (WeBank)", "ax": 20.42, "ay": 60.652, "x": 20, "y": 61, "per": "2016–20"}, {"n": "Revolut", "ax": 33.007, "ay": 50, "x": 33, "y": 50, "per": "2021–25"}, {"n": "Nubank", "ax": 37.088, "ay": 38.999, "x": 37, "y": 39, "per": "2021–25"}, {"n": "Wise", "ax": 17.005, "ay": 30.999, "x": 17, "y": 31, "per": "2021–25"}, {"n": "Robinhood", "ax": 70.013, "ay": 9.999, "x": 70, "y": 10, "per": "2021–24"}], "peers": [[-4.298, 10.999], [2.734, 1], [3.424, 2], [9.443, 3.999], [-8.167, 1], [-3.908, 18.998], [2.302, -6], [11.884, 7], [1.402, 8], [-4.898, 10.999], [4.504, 9], [7.824, 15], [6.404, 1], [3.602, 13.001], [2.702, 8], [-0.037, -3.001], [0.903, 7], [7.503, 7], [8.673, 9], [1.503, 9], [9.413, 1], [-1.997, 9], [14.145, 3.999], [-0.118, 11.998], [-3.377, -8.002], [-5.399, 0], [9.304, 7], [1.402, 2.999], [5.353, -1.002], [6.203, 13.001], [3.944, 2], [-4.598, 6.001], [3.302, 11.998], [4.403, 10.999], [-2.197, 9.999], [-2.499, 7], [0.643, 2.999], [-7.398, -4.001], [13.304, 30], [-6.089, -9.002], [4.403, 13.001], [-4.197, 8], [-2.297, 0], [2.503, 3.999], [1.304, 3.999], [8.113, 8], [-0.838, 2], [6.704, 3.999], [12.083, 10.999], [2.052, 8], [0.402, 4.998], [1.402, 4.998], [7.004, 6.001], [-0.018, 4.998], [1.524, 1], [-1.637, 3.999], [2.023, 1], [4.433, 10.999], [2.002, 8], [-0.838, 2], [-1.328, 3.999], [-0.718, 2], [-0.538, 4.998], [-0.318, 1], [-1.077, 2], [-2.067, 2.999], [-1.507, 2], [-1.878, 2], [-0.838, 2], [-0.817, 2.999], [-1.597, -1.002], [6.834, 6.001], [5.104, 7], [0.423, 2.999], [3.204, 0], [-0.127, 8], [5.523, -1.002], [4.804, 2], [2.604, 4.998], [8.004, 9], [3.904, 2], [1.612, 13.001], [0.184, 4.998], [-1.408, 1], [2.604, 9], [9.304, 11.998], [-12.408, 0], [-1.098, 14], [8.944, -8.002], [8.034, 2.999], [9.703, 10.999], [4.602, 2.999], [-3.799, 7], [8.103, -3.001], [-0.297, 4.998], [3.204, 10.999], [-2.799, 7], [2.023, 4.998], [-8.298, 0], [1.903, 3.999], [3.302, 7], [2.604, 9.999], [0.993, 6.001], [-1.597, 1], [-0.148, 7], [6.503, 10.999], [-1.098, -2.002], [7.553, -3.001], [3.504, 2.999], [1.603, 9.999], [3.103, 9.999], [1.394, 2], [4.902, 11.998], [-1.597, 2], [5.624, 8], [6.704, 10.999], [-1.897, 9], [-1.979, 2], [3.904, 16.999], [5.903, 9], [-6.397, 0], [2.593, 2], [-0.097, 6.001], [-0.397, 1], [-0.347, 1], [4.623, -3.001], [2.702, 1], [1.503, 0], [1.803, 3.999], [2.604, 0], [1.004, 1], [0.603, 9], [2.514, 2.999], [3.103, 20.001], [0.542, 8], [5.154, 2], [1.004, -1.002], [1.503, 1], [-1.798, 18.998], [-0.427, 7], [-12.44, -4.001], [13.344, -1.002], [0.523, 3.999], [0.263, 7], [12.524, 8], [2.782, 3.999]]}, "k3r8v5ny": [{"n": "55 歲以上", "x": 30, "y": 45, "rev": 449, "ax": 29.233, "ay": 44.839, "color": "#984b33"}, {"n": "45–54 歲", "x": 55, "y": 20, "rev": 169, "ax": 54.458, "ay": 19.793, "color": "#2c5ea8"}, {"n": "35–44 歲", "x": 66, "y": 18, "rev": 169, "ax": 66.264, "ay": 18.452, "color": "#2d8a7e"}, {"n": "35 歲以下", "x": 76, "y": 17, "rev": 187, "ax": 75.744, "ay": 17.021, "color": "#5b4275"}], "b4n8w3ct": [{"zh": "全球平均", "aware": 92, "use": 58, "banking": 23, "sample": null, "avg": true}, {"zh": "印度", "aware": 95, "use": 81, "banking": 53, "sample": 2500, "avg": false}, {"zh": "巴西", "aware": 96, "use": 72, "banking": 36, "sample": 2700, "avg": false}, {"zh": "墨西哥", "aware": 94, "use": 70, "banking": 35, "sample": 2900, "avg": false}, {"zh": "西班牙", "aware": 95, "use": 62, "banking": 26, "sample": 3300, "avg": false}, {"zh": "英國", "aware": 94, "use": 57, "banking": 25, "sample": 3700, "avg": false}, {"zh": "澳洲", "aware": 94, "use": 57, "banking": 23, "sample": 3600, "avg": false}, {"zh": "美國", "aware": 92, "use": 55, "banking": 20, "sample": 4000, "avg": false}, {"zh": "義大利", "aware": 93, "use": 54, "banking": 20, "sample": 4000, "avg": false}, {"zh": "加拿大", "aware": 92, "use": 53, "banking": 18, "sample": 4000, "avg": false}, {"zh": "荷蘭", "aware": 91, "use": 55, "banking": 18, "sample": 3900, "avg": false}, {"zh": "葡萄牙", "aware": 95, "use": 67, "banking": 16, "sample": 3200, "avg": false}, {"zh": "法國", "aware": 88, "use": 48, "banking": 15, "sample": 4500, "avg": false}, {"zh": "德國", "aware": 87, "use": 50, "banking": 13, "sample": 4400, "avg": false}], "p6w2c9ha": [{"speed": "Fast（日常業務）", "level": "熟悉／漸進式", "rate": ">90%", "color": "#2d5a4f", "desc": "專注 ROI 明確且經實證的用例，透過敏捷小組嵌入核心流程並全行擴展，低風險、高執行確定性。", "items": ["數位資產基礎應用", "代理式營運（客服與作業副駕）", "核心系統現代化", "端到端客戶旅程優化", "全通路服務"]}, {"speed": "Faster（孵化與加速）", "level": "陌生／策略性", "rate": "~50%", "color": "#cc785c", "desc": "獨立戰情室、孵化器與加速器，在類創投節奏下於核心外快速測試新商業模式，串接外部夥伴並建立規模化路徑。", "items": ["AI 人生財務顧問", "代理式商業（Agentic commerce）", "代理對代理交易", "銀行公用事業化", "次世代代幣化", "訂閱／生活風格金融", "智慧支付軌道"]}, {"speed": "Fastest（種子／研發）", "level": "高度不確定／突破性", "rate": "~20%", "color": "#5b4275", "desc": "以小額種子資金進行實驗室測試與多案押注，失敗率高，但少數突破性成功足以改寫銀行架構。", "items": ["自主金融（Autonomous finance）", "量子計算金融應用", "無感生物辨識支付", "全原生 AI 銀行模式", "全球跨產業平台", "主權大型語言模型", "智慧合約"]}], "u9p6w3rb": {"base": 13.0, "passive": 15.3, "active": 16.7, "passiveDelta": "+2.3 pp（區間 1.0–3.5 pp）", "activeDelta": "+1.4 pp（區間 1.0–1.5 pp）"}, "gb3rw07k": [{"label": "2015 年 ROE", "type": "total", "val": 10.0}, {"label": "提高資本比率", "type": "dec", "delta": -1.2}, {"label": "降低風險密度", "type": "inc", "delta": 1.8}, {"label": "降低備抵呆帳", "type": "inc", "delta": 0.3}, {"label": "營收與成本改善", "type": "inc", "delta": 2.0}, {"label": "2025 年 ROE", "type": "total", "val": 13.0}], "gb3d4k7x": {"regions": [{"k": "uk", "n": "英國"}, {"k": "eu", "n": "歐洲"}, {"k": "jp", "n": "日本"}, {"k": "ca", "n": "加拿大"}], "products": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "data": {"consumer": {"uk": [0.1, 0.8, 0.9], "eu": [-0.6, 1.1, 0.4], "jp": [-1.3, 2, 0.7], "ca": [-0.6, 1.1, 0.5]}, "mortgages": {"uk": [-0.8, 1, 0.2], "eu": [-0.9, 1.3, 0.4], "jp": [-1, 1.6, 0.7], "ca": [-0.5, 2.5, 2.1]}, "wholesale": {"uk": [-0.7, 0.5, -0.3], "eu": [-0.6, 0.8, 0.2], "jp": [-1.5, 0.9, -0.6], "ca": [-0.5, 0.3, -0.2]}, "wealth": {"uk": [-2.6, 2.8, 0.1], "eu": [-2.2, 2.1, -0.1], "jp": [-2.6, 1.5, -1], "ca": [-2.3, 2.7, 0.4]}, "trading": {"uk": [-2, 2.5, 0.4], "eu": [-1.8, 1.9, 0.1], "jp": [-2.3, 1.5, -0.8], "ca": [-2.3, 2.5, 0.1]}}}, "gb4rq8x2": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "sectors": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "index": {"consumer": {"q1": [-7, -3, -34, -28, -10], "q3": [20, 7, 35, 42, 4]}, "mortgages": {"q1": [-11, -13, -45, -30, -8], "q3": [13, 29, 53, 26, 8]}, "wholesale": {"q1": [-4, -11, -25, -32, -18], "q3": [11, 19, 24, 53, 5]}, "wealth": {"q1": [-6, -4, -22, -1, -17], "q3": [5, 14, 14, 4, 19]}, "trading": {"q1": [-8, -14, -29, -16, -5], "q3": [9, 36, 49, 23, 0]}}, "avg": {"consumer": [85, 63, 49, 23, 48], "mortgages": [48, 23, 19, 15, 16], "wholesale": [73, 54, 48, 29, 63], "wealth": [1, 2, 1, 3, 4], "trading": [32, 22, 21, 22, 19]}}, "gb5sl3k9": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "sectors": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "data": {"consumer": {"a": [85, 63, 49, 23, 48], "b": [79, 62, 49, 23, 48]}, "mortgages": {"a": [48, 23, 19, 15, 16], "b": [38, 23, 19, 15, 16]}, "wholesale": {"a": [73, 54, 48, 29, 63], "b": [64, 63, 48, 29, 63]}, "trading": {"a": [32, 22, 21, 22, 19], "b": [37, 27, 24, 22, 19]}, "wealth": {"a": [1.1, 1.9, 0.8, 3.3, 4.1], "b": [0.9, 2.2, 0.8, 3.3, 4.1]}}}, "gb7bx4m9": {"markets": ["美國", "英國", "歐洲", "日本", "加拿大"], "products": ["消費金融", "零售房貸", "企業與批發金融", "財富與資產管理", "交易資產與衍生品"], "rows": [{"p": 0, "m": 0, "ax": 85, "ay": 2.6, "az": 1849, "bx": 79.3, "by": 3, "bz": 1708}, {"p": 0, "m": 1, "ax": 63, "ay": 3, "az": 287, "bx": 61.7, "by": 3.8, "bz": 323}, {"p": 0, "m": 2, "ax": 49, "ay": 2.5, "az": 969, "bx": 48.6, "by": 3.3, "bz": 1118}, {"p": 0, "m": 3, "ax": 23, "ay": 2.7, "az": 257, "bx": 23.4, "by": 4, "bz": 287}, {"p": 0, "m": 4, "ax": 48, "ay": 2.6, "az": 341, "bx": 48.3, "by": 3, "bz": 314}, {"p": 1, "m": 0, "ax": 48, "ay": 1.7, "az": 964, "bx": 38.1, "by": 2.1, "bz": 756}, {"p": 1, "m": 1, "ax": 23, "ay": 1.9, "az": 572, "bx": 22.7, "by": 2.2, "bz": 644}, {"p": 1, "m": 2, "ax": 19, "ay": 2.1, "az": 1272, "bx": 19.3, "by": 2.7, "bz": 1459}, {"p": 1, "m": 3, "ax": 15, "ay": 2.4, "az": 77, "bx": 15.1, "by": 2.5, "bz": 86}, {"p": 1, "m": 4, "ax": 16, "ay": 3.8, "az": 277, "bx": 16.2, "by": 3.7, "bz": 258}, {"p": 2, "m": 0, "ax": 73, "ay": 2.1, "az": 3595, "bx": 63.9, "by": 2.8, "bz": 3122}, {"p": 2, "m": 1, "ax": 54, "ay": 2.2, "az": 618, "bx": 63.3, "by": 1.9, "bz": 833}, {"p": 2, "m": 2, "ax": 48, "ay": 2.3, "az": 5707, "bx": 47.7, "by": 2.4, "bz": 6779}, {"p": 2, "m": 3, "ax": 29, "ay": 1.5, "az": 1528, "bx": 29, "by": 1.6, "bz": 1706}, {"p": 2, "m": 4, "ax": 63, "ay": 1.9, "az": 1214, "bx": 62.7, "by": 2.1, "bz": 1133}, {"p": 3, "m": 0, "ax": 1.1, "ay": 3.4, "az": 923, "bx": 0.9, "by": 4, "bz": 813}, {"p": 3, "m": 1, "ax": 1.9, "ay": 3.5, "az": 331, "bx": 2.2, "by": 3.2, "bz": 259}, {"p": 3, "m": 2, "ax": 0.8, "ay": 3.3, "az": 330, "bx": 0.8, "by": 3.6, "bz": 291}, {"p": 3, "m": 3, "ax": 3.3, "ay": 2.3, "az": 530, "bx": 3.3, "by": 2.5, "bz": 519}, {"p": 3, "m": 4, "ax": 4.1, "ay": 3.8, "az": 222, "bx": 4.1, "by": 4, "bz": 216}, {"p": 4, "m": 0, "ax": 32, "ay": 2.5, "az": 2090, "bx": 36.7, "by": 3, "bz": 3009}, {"p": 4, "m": 1, "ax": 22, "ay": 2.9, "az": 481, "bx": 26.5, "by": 3.2, "bz": 889}, {"p": 4, "m": 2, "ax": 21, "ay": 2.7, "az": 455, "bx": 24.5, "by": 3, "bz": 748}, {"p": 4, "m": 3, "ax": 22, "ay": 1.7, "az": 442, "bx": 22.2, "by": 2.4, "bz": 612}, {"p": 4, "m": 4, "ax": 19, "ay": 2.6, "az": 154, "bx": 18.6, "by": 4.2, "bz": 154}]}, "gb8pp3m1": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "data": [{"y2025": 2.3, "passive": 3, "active": 3.2}, {"y2025": 2.8, "passive": 2.6, "active": 2.9}, {"y2025": 2.6, "passive": 2.9, "active": 3.2}, {"y2025": 1.7, "passive": 2, "active": 2.2}, {"y2025": 2.7, "passive": 2.9, "active": 3.2}]}};
+  var D = {"g7q4m2xe": {"enclosure": {"we": "M522.63,181.95c-48.74,7-144.81,23.59-173.05,60.53-43.52,56.92-31.66,152.97,41.02,197.57,73.61,45.17,135.62,49.62,227.45,30.42,66.64-26.3,51.14-34.27,62.24-85.93,13.54-63.03-6.33-149.19-38.86-171.41-37.23-25.42-72.59-35.44-118.79-31.19Z", "see": "M236.11,670.35c-13.28,85.7,94.18,69.68,150.02,39.05,103.29-56.64,154.23-113.93,181-216.98,5.7-21.94-3.13-40.81-22.24-52.36-26.7-36.76-117.25-39.5-163.88-41.39-50.72-2.05-80.25,77.86-94.85,120.6-18.66,46.15-42.39,102.93-50.05,151.09Z", "latam": "M268.14,272.14c-79.03-24.34-151.11,35-161.37,104.87-8.07,54.97-4.61,177.58,5.25,236.59,4.89,29.26,47.93,35.33,63.83,27.96,45.88-21.27,18.04-126.38,115.71-195.88,38.05-40.42,120.59-35.88,131.53-89.38,5.35-26.19-119.09-72.48-138.93-77.9,0,0-16.02-6.27-16.02-6.27Z", "na": "M319.75,145.95c-24.06,6.8-45.54,31.74-13.12,42.88,0,0,21.34,14.6,26.21,20.62,24.54,30.33,64.71,49.6,97.98,74.37,9.51,7.08,29.27,4.6,39.28,0,24.76-11.36,21.49-33.05,16.34-53.43-7.14-12.3-48.45-57.76-61.01-68.15-19.9-16.45-65.39-22.62-105.68-16.28Z", "eap": "M606.69,364.35c-30.42,2.01-58.5,8.39-88.76,26.24-28.95,17.07-38.54,20.87-22.25,48.5,20.72,14.56,65.13,48.78,80.45,66.73,11.65,10.35,27.51,19.74,45.75,20.74,14.34.51,36.85,1.43,47.49-8.57,18.56-34.2,19.65-90.62,5.64-125.87-11.5-29.65-35.17-29.15-68.32-27.76Z", "gcc": "M569.88,548.11c-15.53,26.47-77.54,88.73-63.93,109.23,0,0,26.37,18.8,26.37,18.8,24.66,17.69,99.9,27.17,121.2,2.3,7.57-8.83,27.1-53.67,23.17-76.87-.72-14.52-2.65-46.97-17.7-56.6-16.78-10.74-68.04-20.17-89.11,3.14Z"}, "regions": [{"key": "na", "name": "北美", "color": "#7a7770"}, {"key": "latam", "name": "拉丁美洲", "color": "#2c5ea8"}, {"key": "we", "name": "西歐、澳紐", "color": "#1f8ac0"}, {"key": "eap", "name": "東亞及太平洋", "color": "#984b33"}, {"key": "see", "name": "歐亞非部分國家", "color": "#2d8a7e"}, {"key": "gcc", "name": "海灣合作委員會", "color": "#222220"}], "data": [{"en": "US", "zh": "美國", "x": 2.241, "y": 71.98, "r": "na", "solo": false}, {"en": "Canada", "zh": "加拿大", "x": 1.549, "y": 60.13, "r": "na", "solo": false}, {"en": "Brazil", "zh": "巴西", "x": 2.846, "y": 56.18, "r": "latam", "solo": false}, {"en": "Chile", "zh": "智利", "x": 1.879, "y": 47.32, "r": "latam", "solo": false}, {"en": "Colombia", "zh": "哥倫比亞", "x": 2.825, "y": 36.7, "r": "latam", "solo": false}, {"en": "Mexico", "zh": "墨西哥", "x": 3.772, "y": 44.27, "r": "latam", "solo": false}, {"en": "Peru", "zh": "秘魯", "x": 3.504, "y": 17.47, "r": "latam", "solo": false}, {"en": "Australia", "zh": "澳洲", "x": 1.091, "y": 51.42, "r": "we", "solo": false}, {"en": "Belgium", "zh": "比利時", "x": 1.031, "y": 41.73, "r": "we", "solo": false}, {"en": "Denmark", "zh": "丹麥", "x": 0.724, "y": 42.1, "r": "we", "solo": false}, {"en": "Finland", "zh": "芬蘭", "x": 0.887, "y": 59.63, "r": "we", "solo": false}, {"en": "France", "zh": "法國", "x": 1.236, "y": 40.16, "r": "we", "solo": false}, {"en": "Germany", "zh": "德國", "x": 1.14, "y": 45.58, "r": "we", "solo": false}, {"en": "Ireland", "zh": "愛爾蘭", "x": 1.466, "y": 38.1, "r": "we", "solo": false}, {"en": "Italy", "zh": "義大利", "x": 1.535, "y": 47.78, "r": "we", "solo": false}, {"en": "Netherlands", "zh": "荷蘭", "x": 1.185, "y": 58.82, "r": "we", "solo": false}, {"en": "New Zealand", "zh": "紐西蘭", "x": 1.55, "y": 54, "r": "we", "solo": false}, {"en": "Norway", "zh": "挪威", "x": 0.819, "y": 38.23, "r": "we", "solo": false}, {"en": "Sweden", "zh": "瑞典", "x": 0.98, "y": 66.06, "r": "we", "solo": false}, {"en": "Switzerland", "zh": "瑞士", "x": 1.581, "y": 59.73, "r": "we", "solo": false}, {"en": "UK", "zh": "英國", "x": 1.184, "y": 48.6, "r": "we", "solo": false}, {"en": "China", "zh": "中國", "x": 0.589, "y": 28.76, "r": "eap", "solo": false}, {"en": "Hong Kong", "zh": "香港", "x": 0.986, "y": 35.51, "r": "eap", "solo": false}, {"en": "Japan", "zh": "日本", "x": 0.621, "y": 39.43, "r": "eap", "solo": false}, {"en": "South Korea", "zh": "南韓", "x": 1.183, "y": 38.32, "r": "eap", "solo": false}, {"en": "Malaysia", "zh": "馬來西亞", "x": 1.119, "y": 40.65, "r": "eap", "solo": false}, {"en": "Singapore", "zh": "新加坡", "x": 0.982, "y": 37.78, "r": "eap", "solo": false}, {"en": "Taiwan", "zh": "台灣", "x": 0.787, "y": 44.3, "r": "eap", "solo": false}, {"en": "Austria", "zh": "奧地利", "x": 1.629, "y": 32.27, "r": "see", "solo": false}, {"en": "Czechia", "zh": "捷克", "x": 1.09, "y": 21.79, "r": "see", "solo": false}, {"en": "India", "zh": "印度", "x": 2.226, "y": 37.28, "r": "see", "solo": false}, {"en": "Indonesia", "zh": "印尼", "x": 2.664, "y": 19.4, "r": "see", "solo": false}, {"en": "Morocco", "zh": "摩洛哥", "x": 1.783, "y": 27.84, "r": "see", "solo": false}, {"en": "Philippines", "zh": "菲律賓", "x": 2.512, "y": 9.33, "r": "see", "solo": false}, {"en": "Poland", "zh": "波蘭", "x": 1.899, "y": 17.95, "r": "see", "solo": false}, {"en": "Portugal", "zh": "葡萄牙", "x": 1.359, "y": 22.9, "r": "see", "solo": false}, {"en": "Romania", "zh": "羅馬尼亞", "x": 2.364, "y": 29.17, "r": "see", "solo": false}, {"en": "Russia", "zh": "俄羅斯", "x": 1.7, "y": 13, "r": "see", "solo": false}, {"en": "Slovakia", "zh": "斯洛伐克", "x": 1.065, "y": 36.01, "r": "see", "solo": false}, {"en": "Slovenia", "zh": "斯洛維尼亞", "x": 1.919, "y": 23.01, "r": "see", "solo": false}, {"en": "Spain", "zh": "西班牙", "x": 1.331, "y": 30.73, "r": "see", "solo": false}, {"en": "Türkiye", "zh": "土耳其", "x": 2.766, "y": 2.3, "r": "see", "solo": false}, {"en": "Qatar", "zh": "卡達", "x": 0.728, "y": 22.49, "r": "gcc", "solo": false}, {"en": "Saudi Arabia", "zh": "沙烏地阿拉伯", "x": 0.99, "y": 9.5, "r": "gcc", "solo": false}, {"en": "UAE", "zh": "阿聯", "x": 0.964, "y": 11.88, "r": "gcc", "solo": false}, {"en": "South Africa", "zh": "南非", "x": 2.819, "y": 61.88, "r": "out", "solo": true}, {"en": "Vietnam", "zh": "越南", "x": 1.132, "y": 5.14, "r": "out", "solo": true}]}, "x4t9h2mf": {"named": [{"n": "Wio", "ax": 23.905, "ay": 113, "x": 24, "y": 113, "per": "2023–25"}, {"n": "微眾銀行 (WeBank)", "ax": 20.42, "ay": 60.652, "x": 20, "y": 61, "per": "2016–20"}, {"n": "Revolut", "ax": 33.007, "ay": 50, "x": 33, "y": 50, "per": "2021–25"}, {"n": "Nubank", "ax": 37.088, "ay": 38.999, "x": 37, "y": 39, "per": "2021–25"}, {"n": "Wise", "ax": 17.005, "ay": 30.999, "x": 17, "y": 31, "per": "2021–25"}, {"n": "Robinhood", "ax": 70.013, "ay": 9.999, "x": 70, "y": 10, "per": "2021–24"}], "peers": [[-4.298, 10.999], [2.734, 1], [3.424, 2], [9.443, 3.999], [-8.167, 1], [-3.908, 18.998], [2.302, -6], [11.884, 7], [1.402, 8], [-4.898, 10.999], [4.504, 9], [7.824, 15], [6.404, 1], [3.602, 13.001], [2.702, 8], [-0.037, -3.001], [0.903, 7], [7.503, 7], [8.673, 9], [1.503, 9], [9.413, 1], [-1.997, 9], [14.145, 3.999], [-0.118, 11.998], [-3.377, -8.002], [-5.399, 0], [9.304, 7], [1.402, 2.999], [5.353, -1.002], [6.203, 13.001], [3.944, 2], [-4.598, 6.001], [3.302, 11.998], [4.403, 10.999], [-2.197, 9.999], [-2.499, 7], [0.643, 2.999], [-7.398, -4.001], [13.304, 30], [-6.089, -9.002], [4.403, 13.001], [-4.197, 8], [-2.297, 0], [2.503, 3.999], [1.304, 3.999], [8.113, 8], [-0.838, 2], [6.704, 3.999], [12.083, 10.999], [2.052, 8], [0.402, 4.998], [1.402, 4.998], [7.004, 6.001], [-0.018, 4.998], [1.524, 1], [-1.637, 3.999], [2.023, 1], [4.433, 10.999], [2.002, 8], [-0.838, 2], [-1.328, 3.999], [-0.718, 2], [-0.538, 4.998], [-0.318, 1], [-1.077, 2], [-2.067, 2.999], [-1.507, 2], [-1.878, 2], [-0.838, 2], [-0.817, 2.999], [-1.597, -1.002], [6.834, 6.001], [5.104, 7], [0.423, 2.999], [3.204, 0], [-0.127, 8], [5.523, -1.002], [4.804, 2], [2.604, 4.998], [8.004, 9], [3.904, 2], [1.612, 13.001], [0.184, 4.998], [-1.408, 1], [2.604, 9], [9.304, 11.998], [-12.408, 0], [-1.098, 14], [8.944, -8.002], [8.034, 2.999], [9.703, 10.999], [4.602, 2.999], [-3.799, 7], [8.103, -3.001], [-0.297, 4.998], [3.204, 10.999], [-2.799, 7], [2.023, 4.998], [-8.298, 0], [1.903, 3.999], [3.302, 7], [2.604, 9.999], [0.993, 6.001], [-1.597, 1], [-0.148, 7], [6.503, 10.999], [-1.098, -2.002], [7.553, -3.001], [3.504, 2.999], [1.603, 9.999], [3.103, 9.999], [1.394, 2], [4.902, 11.998], [-1.597, 2], [5.624, 8], [6.704, 10.999], [-1.897, 9], [-1.979, 2], [3.904, 16.999], [5.903, 9], [-6.397, 0], [2.593, 2], [-0.097, 6.001], [-0.397, 1], [-0.347, 1], [4.623, -3.001], [2.702, 1], [1.503, 0], [1.803, 3.999], [2.604, 0], [1.004, 1], [0.603, 9], [2.514, 2.999], [3.103, 20.001], [0.542, 8], [5.154, 2], [1.004, -1.002], [1.503, 1], [-1.798, 18.998], [-0.427, 7], [-12.44, -4.001], [13.344, -1.002], [0.523, 3.999], [0.263, 7], [12.524, 8], [2.782, 3.999]]}, "k3r8v5ny": [{"n": "55 歲以上", "x": 30, "y": 45, "rev": 449, "ax": 29.233, "ay": 44.839, "color": "#984b33"}, {"n": "45–54 歲", "x": 55, "y": 20, "rev": 169, "ax": 54.458, "ay": 19.793, "color": "#2c5ea8"}, {"n": "35–44 歲", "x": 66, "y": 18, "rev": 169, "ax": 66.264, "ay": 18.452, "color": "#2d8a7e"}, {"n": "35 歲以下", "x": 76, "y": 17, "rev": 187, "ax": 75.744, "ay": 17.021, "color": "#5b4275"}], "b4n8w3ct": [{"zh": "全球平均", "aware": 92, "use": 58, "banking": 23, "sample": null, "avg": true}, {"zh": "印度", "aware": 95, "use": 81, "banking": 53, "sample": 2500, "avg": false}, {"zh": "巴西", "aware": 96, "use": 72, "banking": 36, "sample": 2700, "avg": false}, {"zh": "墨西哥", "aware": 94, "use": 70, "banking": 35, "sample": 2900, "avg": false}, {"zh": "西班牙", "aware": 95, "use": 62, "banking": 26, "sample": 3300, "avg": false}, {"zh": "英國", "aware": 94, "use": 57, "banking": 25, "sample": 3700, "avg": false}, {"zh": "澳洲", "aware": 94, "use": 57, "banking": 23, "sample": 3600, "avg": false}, {"zh": "美國", "aware": 92, "use": 55, "banking": 20, "sample": 4000, "avg": false}, {"zh": "義大利", "aware": 93, "use": 54, "banking": 20, "sample": 4000, "avg": false}, {"zh": "加拿大", "aware": 92, "use": 53, "banking": 18, "sample": 4000, "avg": false}, {"zh": "荷蘭", "aware": 91, "use": 55, "banking": 18, "sample": 3900, "avg": false}, {"zh": "葡萄牙", "aware": 95, "use": 67, "banking": 16, "sample": 3200, "avg": false}, {"zh": "法國", "aware": 88, "use": 48, "banking": 15, "sample": 4500, "avg": false}, {"zh": "德國", "aware": 87, "use": 50, "banking": 13, "sample": 4400, "avg": false}], "p6w2c9ha": [{"speed": "Fast（日常業務）", "level": "熟悉／漸進式", "rate": ">90%", "color": "#2d5a4f", "desc": "專注 ROI 明確且經實證的用例，透過敏捷小組嵌入核心流程並全行擴展，低風險、高執行確定性。", "items": ["數位資產基礎應用", "代理式營運（客服與作業副駕）", "核心系統現代化", "端到端客戶旅程優化", "全通路服務"]}, {"speed": "Faster（孵化與加速）", "level": "陌生／策略性", "rate": "~50%", "color": "#cc785c", "desc": "獨立戰情室、孵化器與加速器，在類創投節奏下於核心外快速測試新商業模式，串接外部夥伴並建立規模化路徑。", "items": ["AI 人生財務顧問", "代理式商業（Agentic commerce）", "代理對代理交易", "銀行公用事業化", "次世代代幣化", "訂閱／生活風格金融", "市集與生態系建置", "智慧支付軌道"]}, {"speed": "Fastest（種子／研發）", "level": "高度不確定／突破性", "rate": "~20%", "color": "#5b4275", "desc": "以小額種子資金進行實驗室測試與多案押注，失敗率高，但少數突破性成功足以改寫銀行架構。", "items": ["自主金融（Autonomous finance）", "量子計算金融應用", "免接觸生物辨識支付", "全原生 AI 銀行模式", "全球跨產業平台", "主權大型語言模型", "智慧合約"]}], "u9p6w3rb": {"base": 13.0, "passive": 15.3, "active": 16.7, "passiveDelta": "+2.3 pp（區間 1.0–3.5 pp）", "activeDelta": "+1.4 pp（區間 1.0–1.5 pp）"}, "gb3rw07k": [{"label": "2015 年 ROE", "type": "total", "val": 10.0}, {"label": "提高資本比率", "type": "dec", "delta": -1.2}, {"label": "降低風險密度", "type": "inc", "delta": 1.8}, {"label": "降低備抵呆帳", "type": "inc", "delta": 0.3}, {"label": "營收與成本改善", "type": "inc", "delta": 2.0}, {"label": "2025 年 ROE", "type": "total", "val": 13.0}], "gb3d4k7x": {"regions": [{"k": "uk", "n": "英國"}, {"k": "eu", "n": "歐洲"}, {"k": "jp", "n": "日本"}, {"k": "ca", "n": "加拿大"}], "products": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "data": {"consumer": {"uk": [0.1, 0.8, 0.9], "eu": [-0.6, 1.1, 0.4], "jp": [-1.3, 2, 0.7], "ca": [-0.6, 1.1, 0.5]}, "mortgages": {"uk": [-0.8, 1, 0.2], "eu": [-0.9, 1.3, 0.4], "jp": [-1, 1.6, 0.7], "ca": [-0.5, 2.5, 2.1]}, "wholesale": {"uk": [-0.7, 0.5, -0.3], "eu": [-0.6, 0.8, 0.2], "jp": [-1.5, 0.9, -0.6], "ca": [-0.5, 0.3, -0.2]}, "wealth": {"uk": [-2.6, 2.8, 0.1], "eu": [-2.2, 2.1, -0.1], "jp": [-2.6, 1.5, -1], "ca": [-2.3, 2.7, 0.4]}, "trading": {"uk": [-2, 2.5, 0.4], "eu": [-1.8, 1.9, 0.1], "jp": [-2.3, 1.5, -0.8], "ca": [-2.3, 2.5, 0.1]}}}, "gb4rq8x2": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "sectors": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "index": {"consumer": {"q1": [-7, -3, -34, -28, -10], "q3": [20, 7, 35, 42, 4]}, "mortgages": {"q1": [-11, -13, -45, -30, -8], "q3": [13, 29, 53, 26, 8]}, "wholesale": {"q1": [-4, -11, -25, -32, -18], "q3": [11, 19, 24, 53, 5]}, "wealth": {"q1": [-6, -4, -22, -1, -17], "q3": [5, 14, 14, 4, 19]}, "trading": {"q1": [-8, -14, -29, -16, -5], "q3": [9, 36, 49, 23, 0]}}, "avg": {"consumer": [85, 63, 49, 23, 48], "mortgages": [48, 23, 19, 15, 16], "wholesale": [73, 54, 48, 29, 63], "wealth": [1, 2, 1, 3, 4], "trading": [32, 22, 21, 22, 19]}}, "gb5sl3k9": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "sectors": [{"k": "consumer", "n": "消費金融"}, {"k": "mortgages", "n": "零售房貸"}, {"k": "wholesale", "n": "企業與批發金融"}, {"k": "wealth", "n": "財富與資產管理"}, {"k": "trading", "n": "交易資產與衍生品"}], "data": {"consumer": {"a": [85, 63, 49, 23, 48], "b": [79, 62, 49, 23, 48]}, "mortgages": {"a": [48, 23, 19, 15, 16], "b": [38, 23, 19, 15, 16]}, "wholesale": {"a": [73, 54, 48, 29, 63], "b": [64, 63, 48, 29, 63]}, "trading": {"a": [32, 22, 21, 22, 19], "b": [37, 27, 24, 22, 19]}, "wealth": {"a": [1.1, 1.9, 0.8, 3.3, 4.1], "b": [0.9, 2.2, 0.8, 3.3, 4.1]}}}, "gb7bx4m9": {"markets": ["美國", "英國", "歐洲", "日本", "加拿大"], "products": ["消費金融", "零售房貸", "企業與批發金融", "財富與資產管理", "交易資產與衍生品"], "rows": [{"p": 0, "m": 0, "ax": 85, "ay": 2.6, "az": 1849, "bx": 79.3, "by": 3, "bz": 1708}, {"p": 0, "m": 1, "ax": 63, "ay": 3, "az": 287, "bx": 61.7, "by": 3.8, "bz": 323}, {"p": 0, "m": 2, "ax": 49, "ay": 2.5, "az": 969, "bx": 48.6, "by": 3.3, "bz": 1118}, {"p": 0, "m": 3, "ax": 23, "ay": 2.7, "az": 257, "bx": 23.4, "by": 4, "bz": 287}, {"p": 0, "m": 4, "ax": 48, "ay": 2.6, "az": 341, "bx": 48.3, "by": 3, "bz": 314}, {"p": 1, "m": 0, "ax": 48, "ay": 1.7, "az": 964, "bx": 38.1, "by": 2.1, "bz": 756}, {"p": 1, "m": 1, "ax": 23, "ay": 1.9, "az": 572, "bx": 22.7, "by": 2.2, "bz": 644}, {"p": 1, "m": 2, "ax": 19, "ay": 2.1, "az": 1272, "bx": 19.3, "by": 2.7, "bz": 1459}, {"p": 1, "m": 3, "ax": 15, "ay": 2.4, "az": 77, "bx": 15.1, "by": 2.5, "bz": 86}, {"p": 1, "m": 4, "ax": 16, "ay": 3.8, "az": 277, "bx": 16.2, "by": 3.7, "bz": 258}, {"p": 2, "m": 0, "ax": 73, "ay": 2.1, "az": 3595, "bx": 63.9, "by": 2.8, "bz": 3122}, {"p": 2, "m": 1, "ax": 54, "ay": 2.2, "az": 618, "bx": 63.3, "by": 1.9, "bz": 833}, {"p": 2, "m": 2, "ax": 48, "ay": 2.3, "az": 5707, "bx": 47.7, "by": 2.4, "bz": 6779}, {"p": 2, "m": 3, "ax": 29, "ay": 1.5, "az": 1528, "bx": 29, "by": 1.6, "bz": 1706}, {"p": 2, "m": 4, "ax": 63, "ay": 1.9, "az": 1214, "bx": 62.7, "by": 2.1, "bz": 1133}, {"p": 3, "m": 0, "ax": 1.1, "ay": 3.4, "az": 923, "bx": 0.9, "by": 4, "bz": 813}, {"p": 3, "m": 1, "ax": 1.9, "ay": 3.5, "az": 331, "bx": 2.2, "by": 3.2, "bz": 259}, {"p": 3, "m": 2, "ax": 0.8, "ay": 3.3, "az": 330, "bx": 0.8, "by": 3.6, "bz": 291}, {"p": 3, "m": 3, "ax": 3.3, "ay": 2.3, "az": 530, "bx": 3.3, "by": 2.5, "bz": 519}, {"p": 3, "m": 4, "ax": 4.1, "ay": 3.8, "az": 222, "bx": 4.1, "by": 4, "bz": 216}, {"p": 4, "m": 0, "ax": 32, "ay": 2.5, "az": 2090, "bx": 36.7, "by": 3, "bz": 3009}, {"p": 4, "m": 1, "ax": 22, "ay": 2.9, "az": 481, "bx": 26.5, "by": 3.2, "bz": 889}, {"p": 4, "m": 2, "ax": 21, "ay": 2.7, "az": 455, "bx": 24.5, "by": 3, "bz": 748}, {"p": 4, "m": 3, "ax": 22, "ay": 1.7, "az": 442, "bx": 22.2, "by": 2.4, "bz": 612}, {"p": 4, "m": 4, "ax": 19, "ay": 2.6, "az": 154, "bx": 18.6, "by": 4.2, "bz": 154}]}, "gb8pp3m1": {"countries": ["美國", "英國", "歐洲", "日本", "加拿大"], "data": [{"y2025": 2.3, "passive": 3, "active": 3.2}, {"y2025": 2.8, "passive": 2.6, "active": 2.9}, {"y2025": 2.6, "passive": 2.9, "active": 3.2}, {"y2025": 1.7, "passive": 2, "active": 2.2}, {"y2025": 2.7, "passive": 2.9, "active": 3.2}]}};
   var NS = "http://www.w3.org/2000/svg";
   function el(tag, attrs, text) {
     var n = document.createElementNS(NS, tag);
@@ -744,7 +741,7 @@ body.night .gh-ui,
   // 1. g7q4m2xe: 2026 全球銀行業區域業務模式圖（47 國精確座標）
   function render_g7q4m2xe(host) {
     var ui = makeBox(host,
-      "2026 全球銀行業區域業務模式圖（47 國精確座標，含台灣）",
+      "2026 全球銀行業區域業務模式圖（47 個市場，含台灣）",
       "縱軸：金融去中介程度（%）｜橫軸：核心銀行成本率（越往右效率越高）。點選上方群組或圓點可查看各國精確數值。",
       "資料來源：S&P Capital IQ；McKinsey Panorama（11 月完整版 Exhibit 1，p.6）"
     );
@@ -758,7 +755,7 @@ body.night .gh-ui,
       b.addEventListener("click", function() { activeReg = key; draw(); });
       return b;
     }
-    ui.bar.appendChild(btn("全部區域 (47)", "all"));
+    ui.bar.appendChild(btn("全部市場 (47)", "all"));
     cfg.regions.forEach(function(r) { ui.bar.appendChild(btn(r.name, r.key)); });
     var twBtn = h("button", "mck-ch-btn", "📍 標出台灣");
     twBtn.type = "button";
@@ -933,15 +930,15 @@ body.night .gh-ui,
       var cx = px(d.ax), cy = py(d.ay);
       var c = el("circle", { cx: cx, cy: cy, r: r, fill: d.color, "fill-opacity": "0.78", stroke: "#ffffff", "stroke-width": 2, class: "mck-hit", tabindex: "0", role: "button" });
       function show() {
-        ui.info.innerHTML = "<strong>" + d.n + "</strong>｜行動銀行為主力比例：<strong>" + d.x + "%</strong>｜佔行動銀行營收：<strong>" + d.y + "%</strong>｜風險前零售營收：<strong>$" + d.rev + "B（億美元）</strong>";
+        ui.info.innerHTML = "<strong>" + d.n + "</strong>｜行動銀行為主力比例：<strong>" + d.x + "%</strong>｜佔行動銀行營收：<strong>" + d.y + "%</strong>｜風險前零售營收：<strong>" + (d.rev * 10) + " 億美元</strong>";
       }
       c.addEventListener("mouseenter", show);
       c.addEventListener("click", show);
       svg.appendChild(c);
-      svg.appendChild(el("text", { x: cx, y: cy - r - 6, "font-size": mob ? 11 : 13, "font-weight": "700", "text-anchor": "middle" }, d.n + " ($" + d.rev + "B)"));
+      svg.appendChild(el("text", { x: cx, y: cy - r - 6, "font-size": mob ? 11 : 13, "font-weight": "700", "text-anchor": "middle" }, d.n + " (" + (d.rev * 10) + " 億美元)"));
     });
     ui.wrap.appendChild(svg);
-    ui.info.innerHTML = "<strong>55 歲以上</strong>｜行動銀行為主力僅 <strong>30%</strong>，卻貢獻 <strong>45%</strong> 營收（<strong>$449B 億美元</strong>）";
+    ui.info.innerHTML = "<strong>55 歲以上</strong>｜行動銀行為主力僅 <strong>30%</strong>，卻貢獻 <strong>45%</strong> 營收（<strong>4,490 億美元</strong>）";
   }
 
   // 4. b4n8w3ct: 13 國消費者 GenAI 認知、使用與銀行財務使用
@@ -990,7 +987,7 @@ body.night .gh-ui,
   // 5. p6w2c9ha: 三速組織互動卡片
   function render_p6w2c9ha(host) {
     var ui = makeBox(host,
-      "三速銀行組織架構：依據不確定性匹配治理節奏",
+      "三速銀行組織架構：依據不確定性配合治理節奏",
       "點擊任一速度層級卡片，檢視對應的典型專案、組織機制與報告預期成功率。",
       "資料來源：McKinsey Global Banking Annual Review 2026（11 月完整版 Ch.1 Exhibit 7）"
     );
@@ -1083,11 +1080,11 @@ body.night .gh-ui,
       else if (b.type === "dec") { yTop = run; yBot = run + b.delta; run = yBot; col = "#984b33"; lblVal = b.delta.toFixed(1); }
       else { yBot = run; yTop = run + b.delta; run = yTop; col = "#2d5a4f"; lblVal = "+" + b.delta.toFixed(1); }
       var r = el("rect", { x: x, y: py(yTop), width: bw, height: Math.max(2, py(yBot) - py(yTop)), rx: 4, fill: col, class: "mck-hit" });
-      r.addEventListener("click", function() { ui.info.innerHTML = "<strong>" + b.label + "</strong>：" + lblVal + " 個百分點"; });
-      r.addEventListener("mouseenter", function() { ui.info.innerHTML = "<strong>" + b.label + "</strong>：" + lblVal + " 個百分點"; });
+      r.addEventListener("click", function() { ui.info.innerHTML = "<strong>" + b.label + "</strong>：" + (b.type === "total" ? lblVal : lblVal + " 個百分點"); });
+      r.addEventListener("mouseenter", function() { ui.info.innerHTML = "<strong>" + b.label + "</strong>：" + (b.type === "total" ? lblVal : lblVal + " 個百分點"); });
       svg.appendChild(r);
       svg.appendChild(el("text", { x: x + bw / 2, y: py(yTop) - 6, "font-size": mob ? 11 : 13, "font-weight": "700", "text-anchor": "middle" }, lblVal));
-      svg.appendChild(el("text", { x: x + bw / 2, y: pt + ph + 18, "font-size": mob ? 9.5 : 12, "text-anchor": "middle" }, b.label.slice(0, mob ? 5 : 12)));
+      svg.appendChild(el("text", { x: x + bw / 2, y: pt + ph + 18, "font-size": mob ? 9.5 : 12, "text-anchor": "middle" }, (mob ? ["2015", "資本比", "風險密度", "備抵", "營收成本", "2025"][i] : b.label)));
     });
     ui.wrap.appendChild(svg);
   }
@@ -1144,7 +1141,7 @@ body.night .gh-ui,
   // 9. gb4rq8x2: 同規則下風險密度離散度（前 25% vs 中位數）
   function render_gb4rq8x2(host) {
     var ui = makeBox(host,
-      "相同監管規則下，各市場風險密度的離散度（2025）",
+      "相同監管規則下，各市場風險密度的離散度（2025；左至右：美、英、歐、日、加）",
       "可切換檢視「相較中位數的離散度（%）」或「各市場平均風險密度（%）」，前 25% 銀行常比中位數低 20–50%。",
       "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 5）"
     );
@@ -1190,7 +1187,7 @@ body.night .gh-ui,
             svg.appendChild(r);
           }
         });
-        svg.appendChild(el("text", { x: gx + step / 2, y: H - 14, "font-size": mob ? 10 : 12, "font-weight": "600", "text-anchor": "middle" }, sec.n.slice(0, mob ? 4 : 10)));
+        svg.appendChild(el("text", { x: gx + step / 2, y: H - 14, "font-size": mob ? 10 : 12, "font-weight": "600", "text-anchor": "middle" }, (mob ? ["消金", "房貸", "企金", "財富", "交易"][si] : sec.n)));
       });
       ui.wrap.innerHTML = "";
       ui.wrap.appendChild(svg);
@@ -1203,7 +1200,7 @@ body.night .gh-ui,
     var ui = makeBox(host,
       "監管變動對各產品線標準化風險密度的影響（2025 vs. 2028 推估）",
       "切換產品線，觀察歐美英日加在 2025 與 2028 年間的風險密度變化趨勢。",
-      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 7）"
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 6）"
     );
     var cfg = D.gb5sl3k9, cur = "consumer";
     cfg.sectors.forEach(function(s) {
@@ -1243,7 +1240,7 @@ body.night .gh-ui,
   // 11. gb7bx4m9: 2028 效率前緣拉寬（NRWA 氣泡圖）
   function render_gb7bx4m9(host) {
     var ui = makeBox(host,
-      "2028 年銀行業報酬前緣拉寬：標準化風險密度 vs. 風險調整後報酬",
+      "2028 年銀行業報酬前緣拉寬：標準化風險密度 vs. 風險調整後報酬（藍:消金 淺藍:房貸 綠:企金 橘:財富 紫:交易）",
       "切換 2025 與 2028 推估，觀察多數市場與產品線報酬上升，但領先者與落後者的差距也同步拉大（氣泡大小為 NRWA 規模）。",
       "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 8）"
     );
@@ -1293,7 +1290,7 @@ body.night .gh-ui,
     var ui = makeBox(host,
       "主動資本管理在各市場帶來的額外報酬（2025 vs. 2028 推估）",
       "比較 2025 基準、2028 被動順風與 2028 主動資本配置的風險調整後報酬率（%）。",
-      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 10）"
+      "資料來源：S&P Capital IQ；McKinsey 分析（Ch.3 Exhibit 9）"
     );
     ui.bar.style.display = "none";
     var cfg = D.gb8pp3m1, mob = isMob(), W = mob ? 360 : 820, rh = 38, pt = 34, pl = 74, pr = 24, H = pt + cfg.countries.length * rh + 30, pw = W - pl - pr;

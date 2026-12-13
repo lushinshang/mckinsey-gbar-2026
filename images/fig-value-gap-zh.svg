@@ -36,7 +36,7 @@
   <rect x="0" y="0" width="1100" height="600" rx="16" fill="#faf9f5" stroke="#e6dfd8" stroke-width="2"/>
   
     <text x="40" y="54" font-size="25" font-weight="700">跨產業八成受訪者變快，為何只有 6% 認為顯著貢獻獲利？</text>
-    <text x="40" y="84" font-size="16" class="muted">信用報告幾分鐘寫完，還是要等禮拜四審查委員會開會——零碎省時無法轉成 P&amp;L</text>
+    <text x="40" y="84" font-size="16" class="muted">授信備忘錄幾分鐘寫完，還是要等禮拜四審查委員會開會——零碎省時無法轉成 P&amp;L</text>
     <g class="anim-1">
       <rect x="40" y="115" width="320" height="210" rx="12" fill="#f5f0e8" stroke="#e6dfd8" stroke-width="2"/>
       <text x="64" y="154" font-size="18" font-weight="700">個人生產力（跨產業）</text>
@@ -68,7 +68,7 @@
       <rect x="394" y="418" width="300" height="104" rx="8" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
       <text x="412" y="450" font-size="18" font-weight="700" class="teal">2. 脈絡（Context）</text>
       <text x="412" y="482" font-size="16">帳戶、義務、法規狀態與權限</text>
-      <text x="412" y="506" font-size="16" class="muted">進入模型前先強制驗證同一版本</text>
+      <text x="412" y="506" font-size="16" class="muted">資料進模型前先套用權限</text>
       <rect x="724" y="418" width="312" height="104" rx="8" fill="#fff8f4" stroke="#cc785c" stroke-width="2"/>
       <text x="742" y="450" font-size="18" font-weight="700" class="accent">3. 判斷力編碼（Judgment）</text>
       <text x="742" y="482" font-size="16">把資深授信官隱性經驗結構化</text>
