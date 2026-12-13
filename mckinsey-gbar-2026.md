@@ -153,7 +153,23 @@ sources:
 1. **支付基建延續報告提到的代理布局**：延續報告裡提到的支付網標準化方向，Visa 透過 [Visa Intelligent Commerce](https://usa.visa.com/about-visa/newsroom/press-releases.html) 與 Agentic Ready 計畫讓發卡、收單與商戶測試代理發起的交易驗證與代幣化，Stripe 與 Mastercard、OpenAI 也相繼推進代理金流與錢包授權架構。
 2. **監理機關開始徵詢意見**：2026 年 12 月 3 日，[紐約州金融服務署（NYDFS）](https://www.dfs.ny.gov/industry_guidance/industry_letters)正式發布面向消費者的 Agentic AI 徵詢意見書（*Request for Information Regarding Consumer-Facing Agentic AI*），公開徵求意見至 2027 年 2 月 16 日，徵詢各界針對代理誤判或未經授權交易的責任歸屬、消費者授權驗證與網路安全防護的意見。
 
-## 8. 延伸對照：台灣金融與資安合規實務
+## 8. 各家怎麼看這份報告：共識、工程盲點與方法論保留
+
+麥肯錫的報告發布後（包含 5 月預覽版與 11 月完整版），銀行分析師、Fintech 觀察家、系統架構廠商與亞太媒體很快給出不同角度的回應。把這些聲音擺在一起看，能幫我們抓出報告裡沒明說的限制與落地摩擦：
+
+- **商業模式共識：1.3 兆獲利掩蓋了「慣性稅」瓦解**
+  英國金融科技評論人 Chris Skinner 在 [*The Finanser*](https://thefinanser.com/2026/06/mckinseys-global-banking-review-2026-richer-than-ever-and-more-threatened-than-ever)（2026-06）直指，這份報告最大的價值在於戳破帳面假象——銀行過去的高獲利，很大一部份來自客戶懶得比價搬錢的「轉換摩擦」（customer inertia）；一旦代理式 AI 能自動跨行搬運資金、重談利率，銀行就會從「關係生意」退回「即時比價市場」。他也補了一句重話：「你不可能在笨拙的基礎設施上，蓋出智慧銀行（you cannot build intelligent banking on dumb infrastructure）。」
+
+- **方法論保留：52 個案例的 ROI，別忘了誰在賣顧問案**
+  在 [CFA Society UK 投資專業社群討論](https://connect.cfauk.org/discussion/mckinsey-co-global-banking-annual-review-nov-2026-ai-disruption-dividend)（2026-11）中，評論者肯定 74% 客戶轉向通用模型、以及 5–10% 活存搬移就可能吃掉 20% 存款獲利的風險拆解；但同時明確提醒讀者，報告中「平均 10 個月回收、三年期 ROI 2.9 倍」的數字，樣本只有 **52 個代理式 AI 案例**，且麥肯錫本身就是販售銀行轉型顧問服務的機構，存在潛在利益衝突（conflict of interest），解讀這些樂觀回報基準時，不能當成產業平均值照單全收。
+
+- **工程落地卡點：模型沒卡關，卡住的是核心整合層與資料血緣**
+  報告不斷強調「速度」，但企業軟體與架構顧問端看的是舊系統怎麼接。SAP 在 2026 年 11 月底的[銀行轉型架構評論](https://www.sap.com/belgie/blogs/why-every-banking-transformation-runs-through-the-integration-layer)指出，多數銀行 AI 專案停在試點，問題往往不在模型能力，而在老舊核心系統與資料層打不通；他們反對高風險的全面汰換核心（rip-and-replace），主張改用 API 與事件驅動整合層做混合現代化。德國資料架構顧問 [SIMO GmbH](https://simo-online.com/en/blog/future-of-banking-mckinsey)（2026-12）則從歐盟 EU AI Act 監理現場補充：銀行手上有乾淨、可稽核的歷史資料確實是先發優勢，但前提是業務架構與資料血緣先理清，否則「機器速度」只會放大合規風險。
+
+- **亞太與台灣現場：存款保衛戰、預算紀律，以及「單點百花齊放」**
+  新加坡 [*The Business Times*](https://www.businesstimes.com.sg/wealth/wealth-investing/future-of-finance-2026/banks-enter-critical-era-ai-adoption)（2026-11）與 [*Asian Banking & Finance*](https://asianbankingandfinance.net/banking-technology/in-focus/banks-lose-tech-adjustment-grace-period-ai-adoption-surges)、印度 [*Fortune India*](https://www.fortuneindia.com/technology/ais-rapid-rise-leaves-banks-with-little-time-to-protect-deposits-as-customer-behaviour-shifts/174659)（2026-12）都把焦點放在「預算紀律與存款防線」：深口袋大型銀行能直接砸資本建代理基建，但區域與中型銀行必須在有限預算下守住高利敏感存款；*The Business Times* 也並陳 BCG 的產業估計（預估到 2030 年，全球零售銀行光靠 AI 就有機會創造每年 3,700 億美元的潛在獲利），顯示兩大顧問巨頭對長期規模有共識，但執行門檻全在組織調整。回到台灣，[*TechOrange 科技報橘*](https://techorange.com/2026/12/12/global-banking-annual-review/)（2026-12-12）在解讀這份報告時點出一個貼近本土的現象：台灣金融業目前的 AI 導入多半還停在「單點百花齊放」（各自做客服、內部摘要或輔助寫程式），距離麥肯錫要求「由上而下重構端到端流程與全量即時風控」，還有一段組織治理的路要補。
+
+## 9. 延伸對照：台灣金融與資安合規實務
 
 把麥肯錫這份報告拉回台灣的金融與資安現場，兩個結構對照特別值得注意：
 
@@ -166,7 +182,7 @@ sources:
 
 ## 製作說明
 
-本導讀由 AI 模型整理，未經人工逐句校稿：Codex（`gpt-6.1-terra`）整理來源、撰寫主文與繪圖／生圖，Claude Code（`sonnet`）與 AGY 協助事實查證與總編輯審查。內容整合 2026 年 5 月預覽版與 11 月完整版兩份英文報告（5 月版撰寫時，樣本銀行僅約 60% 公布 2025 年財報），部分細節已節略；圖表係依原報告數據轉譯為繁體中文，僅供研究導讀使用。
+本導讀由 AI 模型整理，未經人工逐句校稿：Codex（`gpt-6.1-terra`）整理來源、撰寫主文與繪圖／生圖，Claude Code（`sonnet`）與 AGY 協助事實查證、外部評論彙整與總編輯審查。內容整合 2026 年 5 月預覽版與 11 月完整版兩份英文報告（5 月版撰寫時，樣本銀行僅約 60% 公布 2025 年財報），部分細節已節略；圖表係依原報告數據轉譯為繁體中文，僅供研究導讀使用。
 
 ## 來源清單
 
@@ -174,4 +190,12 @@ sources:
 - [Global Banking Annual Review 2026: Precision with speed (May 2026 Preview, 28 pp.)](https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf)，McKinsey & Company，2026-05。
 - [NYDFS Industry Letters — Request for Information Regarding Consumer-Facing Agentic AI](https://www.dfs.ny.gov/industry_guidance/industry_letters)，New York State Department of Financial Services，2026-12-03。
 - [Visa Newsroom — Visa Intelligent Commerce / Agentic Ready](https://usa.visa.com/about-visa/newsroom/press-releases.html)，Visa，2026-11。
+- [McKinsey's Global Banking Review 2026: richer than ever and more threatened than ever](https://thefinanser.com/2026/06/mckinseys-global-banking-review-2026-richer-than-ever-and-more-threatened-than-ever)，Chris Skinner（*The Finanser*），2026-06-05。
+- [McKinsey & Co - Global Banking Annual Review Nov 2026 - AI Disruption Dividend](https://connect.cfauk.org/discussion/mckinsey-co-global-banking-annual-review-nov-2026-ai-disruption-dividend)，CFA Society UK Technology and Innovation Community，2026-11。
+- [Why every banking transformation runs through the integration layer](https://www.sap.com/belgie/blogs/why-every-banking-transformation-runs-through-the-integration-layer)，SAP，2026-11-30。
+- [What McKinsey's 2026 banking review says about growth, risk, and AI](https://simo-online.com/en/blog/future-of-banking-mckinsey)，SIMO GmbH，2026-12-06。
+- [Banks enter a critical era of AI adoption](https://www.businesstimes.com.sg/wealth/wealth-investing/future-of-finance-2026/banks-enter-critical-era-ai-adoption)，*The Business Times*，2026-11-18。
+- [Banks lose tech adjustment grace period as AI adoption surges](https://asianbankingandfinance.net/banking-technology/in-focus/banks-lose-tech-adjustment-grace-period-ai-adoption-surges)，*Asian Banking & Finance*，2026-11。
+- [AI's rapid rise leaves banks with little time to protect deposits as customer behaviour shifts](https://www.fortuneindia.com/technology/ais-rapid-rise-leaves-banks-with-little-time-to-protect-deposits-as-customer-behaviour-shifts/174659)，*Fortune India*，2026-12-09。
+- [麥肯錫《2026 全球銀行業年度報告》解析](https://techorange.com/2026/12/12/global-banking-annual-review/)，*TechOrange 科技報橘*，2026-12-12。
 - [金融監督管理委員會全球資訊網（2026-10-13《金融業運用代理AI安全諮詢文件》）](https://www.fsc.gov.tw/ch/index.jsp)，中華民國金融監督管理委員會，2026-10-13。
