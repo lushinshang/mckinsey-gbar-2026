@@ -27,7 +27,7 @@ sources:
 
 投資人高興領了股利，卻不買單長期的成長故事。過去銀行靠著「高利率」與「客戶懶得搬家」賺錢；但當 AI 代理把搜尋、比價、轉帳與開發速度全部推向**機器速度（machine speed）**，銀行真正要煩惱的，是原本的審批流程、資安邊界和資本配置撐不撐得住接下來的連鎖衝擊。
 
-這篇導讀整合麥肯錫 [2026 年 5 月預覽版（28 頁）](https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf)與 [2026 年 11 月完整版（51 頁）](https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review#/)，沿著「效率加速 → 入口轉移 → 流程斷層 → 風控重寫」拆解報告的實證數據，並在文末補上報告發布後近一個月的產業動向與台灣金融資安對照。
+這篇導讀整合麥肯錫 [2026 年 5 月預覽版（28 頁）](https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf)與 [2026 年 11 月完整版（51 頁）](https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review#/)，從業務效率、客戶入口外移、內部流程斷層拆到風控重寫；後半段也補上外部專家與媒體的保留意見、報告發布後近一個月的產業動向，以及台灣金融資安對照。
 
 [[GH_INDEX_CARDS_SLOT]]
 
@@ -107,7 +107,7 @@ sources:
 
 當代理開始夜間自動寫程式、跨系統查帳甚至發起支付，風險與成本的性質也跟著突變。
 
-首先是算力帳單。麥肯錫指出，代理式工作負載會讓 **token、算力與 AI 維運支出最高達到人力成本的 20%**。許多人想靠「把簡單問題導向小模型」省錢，卻容易撞上一個架構悖論：**要判斷這筆查詢簡不簡單，往往得先用昂貴的前沿大模型看過才知道**，這時再轉給小模型可能就不划算。所以帳要用 AI FinOps 管，路由怎麼兼顧品質和成本，得在架構設計時決定。
+先看算力帳單。麥肯錫指出，代理式工作負載會讓 **token、算力與 AI 維運支出最高達到人力成本的 20%**。許多人想靠「把簡單問題導向小模型」省錢，卻容易撞上一個架構悖論：**要判斷這筆查詢簡不簡單，往往得先用昂貴的前沿大模型看過才知道**，這時再轉給小模型可能就不划算。所以帳要用 AI FinOps 管，路由怎麼兼顧品質和成本，得在架構設計時決定。
 
 更迫切的是安全邊界。**FBI 在 2025 年首度將 AI 相關犯罪單獨列項統計，回報損失約 9 億美元。**過去的對話詐騙受限於駭客人工精力，現在機器的邊際對話成本不到一美分，攻擊方可能同時發動百萬條個人化對話，防禦方卻還用人工速度回應。而在銀行內部，一個擁有帳戶或支付「寫入權限」的代理，本質上就是新型態的內部人——但現行替人類員工設計的四眼覆核（four-eyes）與事後抽樣稽核，完全追不上機器速度。
 
@@ -158,16 +158,19 @@ sources:
 麥肯錫的報告發布後（包含 5 月預覽版與 11 月完整版），銀行分析師、Fintech 觀察家、系統架構廠商與亞太媒體很快給出不同角度的回應。把這些聲音擺在一起看，能幫我們抓出報告裡沒明說的限制與落地摩擦：
 
 - **商業模式共識：1.3 兆獲利掩蓋了「慣性稅」瓦解**
-  英國金融科技評論人 Chris Skinner 在 [*The Finanser*](https://thefinanser.com/2026/06/mckinseys-global-banking-review-2026-richer-than-ever-and-more-threatened-than-ever)（2026-06）直指，這份報告最大的價值在於戳破帳面假象——銀行過去的高獲利，很大一部份來自客戶懶得比價搬錢的「轉換摩擦」（customer inertia）；一旦代理式 AI 能自動跨行搬運資金、重談利率，銀行就會從「關係生意」退回「即時比價市場」。他也補了一句重話：「你不可能在笨拙的基礎設施上，蓋出智慧銀行（you cannot build intelligent banking on dumb infrastructure）。」
+  英國金融科技評論人 Chris Skinner 在 [*The Finanser*](https://thefinanser.com/2026/06/mckinseys-global-banking-review-2026-richer-than-ever-and-more-threatened-than-ever)（2026-06）直接點破帳面假象：銀行過去的高獲利，很大一部份來自客戶懶得比價搬錢的轉換摩擦（customer inertia）；一旦代理式 AI 能自動跨行搬運資金、重談利率，銀行就會從「關係生意」退回「即時比價市場」。他也補了一句重話：「你不可能在笨拙的基礎設施上，蓋出智慧銀行（you cannot build intelligent banking on dumb infrastructure）。」
 
 - **方法論保留：52 個案例的 ROI，別忘了誰在賣顧問案**
-  在 [CFA Society UK 投資專業社群討論](https://connect.cfauk.org/discussion/mckinsey-co-global-banking-annual-review-nov-2026-ai-disruption-dividend)（2026-11）中，評論者肯定 74% 客戶轉向通用模型、以及 5–10% 活存搬移就可能吃掉 20% 存款獲利的風險拆解；但同時明確提醒讀者，報告中「平均 10 個月回收、三年期 ROI 2.9 倍」的數字，樣本只有 **52 個代理式 AI 案例**，且麥肯錫本身就是販售銀行轉型顧問服務的機構，存在潛在利益衝突（conflict of interest），解讀這些樂觀回報基準時，不能當成產業平均值照單全收。
+  在 [CFA Society UK 投資專業社群討論](https://connect.cfauk.org/discussion/mckinsey-co-global-banking-annual-review-nov-2026-ai-disruption-dividend)（2026-11）中，評論者肯定 74% 客戶轉向通用模型、以及 5–10% 活存搬移就可能吃掉 20% 存款獲利的風險拆解；但同時提醒，報告中「平均 10 個月回收、三年期 ROI 2.9 倍」的數字，樣本只有 **52 個代理式 AI 案例**，加上麥肯錫本身就是販售銀行轉型顧問服務的機構，這份亮眼基準不能直接當成產業平均值看。
 
 - **工程落地卡點：模型沒卡關，卡住的是核心整合層與資料血緣**
-  報告不斷強調「速度」，但企業軟體與架構顧問端看的是舊系統怎麼接。SAP 在 2026 年 11 月底的[銀行轉型架構評論](https://www.sap.com/belgie/blogs/why-every-banking-transformation-runs-through-the-integration-layer)指出，多數銀行 AI 專案停在試點，問題往往不在模型能力，而在老舊核心系統與資料層打不通；他們反對高風險的全面汰換核心（rip-and-replace），主張改用 API 與事件驅動整合層做混合現代化。德國資料架構顧問 [SIMO GmbH](https://simo-online.com/en/blog/future-of-banking-mckinsey)（2026-12）則從歐盟 EU AI Act 監理現場補充：銀行手上有乾淨、可稽核的歷史資料確實是先發優勢，但前提是業務架構與資料血緣先理清，否則「機器速度」只會放大合規風險。
+  報告不斷強調「速度」，但企業軟體與架構顧問看的是舊系統怎麼接。SAP 在 2026 年 11 月底的[銀行轉型架構評論](https://www.sap.com/belgie/blogs/why-every-banking-transformation-runs-through-the-integration-layer)指出，多數銀行 AI 專案停在試點，問題往往不在模型能力，而在老舊核心系統與資料層打不通；與其冒險全面汰換核心（rip-and-replace），不如用 API 與事件驅動整合層做混合現代化。德國資料架構顧問 [SIMO GmbH](https://simo-online.com/en/blog/future-of-banking-mckinsey)（2026-12）則從歐盟 EU AI Act 監理現場補充：銀行手上有乾淨、可稽核的歷史資料確實是先發優勢，但前提是業務架構與資料血緣先理清，否則「機器速度」只會放大合規風險。
 
-- **亞太與台灣現場：存款保衛戰、預算紀律，以及「單點百花齊放」**
-  新加坡 [*The Business Times*](https://www.businesstimes.com.sg/wealth/wealth-investing/future-of-finance-2026/banks-enter-critical-era-ai-adoption)（2026-11）與 [*Asian Banking & Finance*](https://asianbankingandfinance.net/banking-technology/in-focus/banks-lose-tech-adjustment-grace-period-ai-adoption-surges)、印度 [*Fortune India*](https://www.fortuneindia.com/technology/ais-rapid-rise-leaves-banks-with-little-time-to-protect-deposits-as-customer-behaviour-shifts/174659)（2026-12）都把焦點放在「預算紀律與存款防線」：深口袋大型銀行能直接砸資本建代理基建，但區域與中型銀行必須在有限預算下守住高利敏感存款；*The Business Times* 也並陳 BCG 的產業估計（預估到 2030 年，全球零售銀行光靠 AI 就有機會創造每年 3,700 億美元的潛在獲利），顯示兩大顧問巨頭對長期規模有共識，但執行門檻全在組織調整。回到台灣，[*TechOrange 科技報橘*](https://techorange.com/2026/12/12/global-banking-annual-review/)（2026-12-12）在解讀這份報告時點出一個貼近本土的現象：台灣金融業目前的 AI 導入多半還停在「單點百花齊放」（各自做客服、內部摘要或輔助寫程式），距離麥肯錫要求「由上而下重構端到端流程與全量即時風控」，還有一段組織治理的路要補。
+- **亞太財經媒體：存款保衛戰與預算紀律**
+  新加坡 [*The Business Times*](https://www.businesstimes.com.sg/wealth/wealth-investing/future-of-finance-2026/banks-enter-critical-era-ai-adoption)（2026-11）、[*Asian Banking & Finance*](https://asianbankingandfinance.net/banking-technology/in-focus/banks-lose-tech-adjustment-grace-period-ai-adoption-surges) 與印度 [*Fortune India*](https://www.fortuneindia.com/technology/ais-rapid-rise-leaves-banks-with-little-time-to-protect-deposits-as-customer-behaviour-shifts/174659)（2026-12）都盯緊同一件事：存款防線與資本紀律。深口袋大型銀行能直接砸錢建代理基建，區域與中型銀行卻得在有限預算下守住高利敏感存款；*The Business Times* 亦並陳 BCG 估計（2030 年全球零售銀行靠 AI 有機會年增 3,700 億美元潛在獲利），顯示兩大顧問巨頭對長期規模有共識，但執行門檻全卡在組織調整。
+
+- **台灣現場落差：「單點百花齊放」還沒接上端到端流程**
+  回到台灣，[*TechOrange 科技報橘*](https://techorange.com/2026/12/12/global-banking-annual-review/)（2026-12-12）解讀這份報告時點出一個貼近本土的現況：台灣金融業目前的 AI 導入多半還停在「單點百花齊放」（各自做客服、內部摘要或輔助寫程式），距離麥肯錫要求「由上而下重構端到端流程與全量即時風控」，還有一段組織治理的路要補。
 
 ## 9. 延伸對照：台灣金融與資安合規實務
 
